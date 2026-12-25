@@ -1,0 +1,2001 @@
+patient_id,month,age,sex,facility,department,condition,bmi,systolic_bp,glucose,wait_minutes,length_of_stay_days,cost_ngn,satisfaction,readmitted_30d
+P0001,2026-07,35,Male,Zonkwa General,Outpatient,Diabetes,24.2,117,61,76,0,14110,4,1
+P0002,2026-03,42,Female,Zonkwa General,Surgery,Injury,30.2,134,152,66,3,75789,4,0
+P0003,2026-07,51,Male,Kaduna Central,Emergency,Injury,32.2,154,79,26,3,72646,3,1
+P0004,2026-04,50,Male,Zonkwa General,Surgery,Hypertension,19.5,132,99,61,4,94895,4,0
+P0005,2026-04,24,Female,Kano Specialist,Maternity,Maternal Care,21.6,89,93,52,1,40513,3,0
+P0006,2026-04,32,Female,Kano Specialist,Internal Medicine,Malaria,35.2,131,132,53,5,118705,4,0
+P0007,2026-07,26,Male,Abuja Clinic,Paediatrics,Diabetes,24.7,127,84,54,0,14692,3,0
+P0008,2026-08,29,Female,Zonkwa General,Emergency,Diabetes,24.9,121,76,96,4,101968,4,0
+P0009,2026-12,35,Female,Jos Teaching,Internal Medicine,Asthma,25.5,106,101,84,7,153763,4,0
+P0010,2026-09,39,Female,Kano Specialist,Internal Medicine,Pneumonia,19.7,131,133,6,2,63866,4,0
+P0011,2026-09,41,Male,Zonkwa General,Maternity,Malaria,25.3,144,145,91,6,123847,2,0
+P0012,2026-12,13,Female,Jos Teaching,Maternity,Injury,15.8,134,72,66,0,32649,3,0
+P0013,2026-01,21,Male,Zonkwa General,Emergency,Pneumonia,25.9,115,71,49,7,136989,4,1
+P0014,2026-04,42,Female,Abuja Clinic,Maternity,Pneumonia,23.7,97,91,98,1,43258,4,0
+P0015,2026-06,45,Male,Abuja Clinic,Maternity,Injury,17.9,122,60,5,5,101780,5,0
+P0016,2026-09,38,Male,Abuja Clinic,Outpatient,Diabetes,27.9,123,131,98,0,33289,3,1
+P0017,2026-07,74,Female,Zonkwa General,Outpatient,Injury,25.0,128,106,55,0,22993,4,1
+P0018,2026-09,34,Male,Abuja Clinic,Maternity,Infection,32.8,136,140,110,2,58676,4,1
+P0019,2026-10,46,Female,Jos Teaching,Emergency,Hypertension,26.0,122,157,93,0,31201,5,1
+P0020,2026-02,25,Female,Zonkwa General,Maternity,Maternal Care,25.5,115,120,41,1,47994,5,1
+P0021,2026-09,37,Female,Zonkwa General,Surgery,Asthma,27.8,135,129,75,2,67043,5,0
+P0022,2026-02,72,Female,Jos Teaching,Internal Medicine,Asthma,24.2,144,97,84,2,52453,4,0
+P0023,2026-05,63,Male,Kano Specialist,Outpatient,Infection,24.9,169,142,80,0,22129,4,1
+P0024,2026-03,11,Male,Abuja Clinic,Outpatient,Injury,23.0,103,141,46,0,21938,4,0
+P0025,2026-07,19,Female,Kano Specialist,Maternity,Maternal Care,27.5,108,110,81,4,107798,2,0
+P0026,2026-11,62,Female,Abuja Clinic,Outpatient,Malaria,33.6,159,179,72,0,19011,3,0
+P0027,2026-04,34,Female,Kaduna Central,Paediatrics,Infection,32.9,134,171,36,4,103067,4,1
+P0028,2026-10,53,Female,Kano Specialist,Maternity,Injury,21.3,97,94,72,4,91578,3,0
+P0029,2026-05,62,Male,Kano Specialist,Internal Medicine,Injury,26.4,120,87,30,5,113488,5,1
+P0030,2026-09,38,Female,Abuja Clinic,Maternity,Hypertension,34.6,122,94,28,7,148502,5,0
+P0031,2026-09,24,Female,Abuja Clinic,Outpatient,Injury,31.2,107,63,42,0,19637,4,0
+P0032,2026-12,33,Male,Abuja Clinic,Paediatrics,Infection,29.6,116,84,89,0,14338,3,1
+P0033,2026-02,65,Male,Zonkwa General,Emergency,Asthma,25.5,146,126,69,0,31396,4,1
+P0034,2026-02,11,Male,Abuja Clinic,Paediatrics,Pneumonia,21.7,119,132,119,0,19930,4,0
+P0035,2026-06,80,Male,Jos Teaching,Emergency,Pneumonia,27.0,141,129,94,0,26262,4,0
+P0036,2026-11,14,Male,Abuja Clinic,Surgery,Diabetes,20.3,103,63,63,5,117601,3,0
+P0037,2026-12,39,Male,Kano Specialist,Emergency,Pneumonia,24.5,135,89,60,3,77994,5,1
+P0038,2026-10,18,Male,Zonkwa General,Emergency,Injury,28.1,94,141,71,3,65033,4,0
+P0039,2026-12,32,Male,Jos Teaching,Paediatrics,Pneumonia,21.4,115,70,68,1,44035,3,1
+P0040,2026-05,84,Female,Jos Teaching,Paediatrics,Malaria,18.9,152,107,79,2,54095,3,1
+P0041,2026-02,42,Male,Abuja Clinic,Maternity,Asthma,27.6,111,110,53,5,121476,4,0
+P0042,2026-08,42,Female,Kaduna Central,Outpatient,Diabetes,25.3,125,137,129,0,25247,5,0
+P0043,2026-07,50,Female,Kano Specialist,Outpatient,Hypertension,30.3,101,85,5,0,31629,3,0
+P0044,2026-11,46,Female,Kano Specialist,Emergency,Hypertension,30.7,138,81,106,4,100819,4,1
+P0045,2026-11,35,Male,Kaduna Central,Paediatrics,Injury,31.2,122,138,16,0,26274,5,0
+P0046,2026-11,41,Male,Zonkwa General,Maternity,Hypertension,20.0,114,125,65,0,11540,3,0
+P0047,2026-01,38,Male,Kano Specialist,Outpatient,Asthma,20.0,143,88,38,0,15780,5,0
+P0048,2026-05,53,Male,Zonkwa General,Surgery,Infection,21.8,110,101,50,4,94092,5,0
+P0049,2026-04,29,Female,Jos Teaching,Maternity,Maternal Care,25.9,114,85,64,4,106902,3,0
+P0050,2026-02,30,Female,Zonkwa General,Outpatient,Infection,24.0,137,105,17,0,18387,4,0
+P0051,2026-08,49,Female,Jos Teaching,Internal Medicine,Diabetes,23.1,168,60,47,7,136281,5,1
+P0052,2026-08,18,Male,Zonkwa General,Maternity,Malaria,22.7,108,156,74,4,103585,4,1
+P0053,2026-08,27,Male,Zonkwa General,Emergency,Hypertension,20.6,105,64,37,3,82764,3,0
+P0054,2026-09,54,Female,Kaduna Central,Surgery,Pneumonia,24.8,120,89,87,4,83567,3,1
+P0055,2026-11,53,Male,Kaduna Central,Maternity,Pneumonia,24.1,141,110,54,3,70642,4,0
+P0056,2026-05,16,Female,Zonkwa General,Maternity,Hypertension,27.6,140,128,11,0,23798,4,0
+P0057,2026-04,10,Male,Jos Teaching,Surgery,Infection,19.4,109,128,28,3,81968,4,0
+P0058,2026-10,34,Male,Kaduna Central,Surgery,Diabetes,24.5,96,111,84,2,63472,5,0
+P0059,2026-09,33,Male,Kano Specialist,Maternity,Hypertension,27.5,111,101,37,7,138365,4,1
+P0060,2026-11,31,Male,Kaduna Central,Surgery,Infection,28.7,114,121,26,6,118731,4,0
+P0061,2026-07,60,Male,Abuja Clinic,Paediatrics,Hypertension,31.2,144,130,12,3,66197,4,1
+P0062,2026-03,28,Female,Kano Specialist,Paediatrics,Asthma,25.5,101,122,26,3,82680,3,0
+P0063,2026-03,34,Female,Abuja Clinic,Maternity,Maternal Care,25.0,121,96,5,0,24070,4,0
+P0064,2026-07,24,Male,Kano Specialist,Paediatrics,Pneumonia,29.7,132,111,13,6,140922,3,1
+P0065,2026-02,45,Male,Zonkwa General,Paediatrics,Infection,27.3,126,134,58,7,151292,5,0
+P0066,2026-11,48,Female,Abuja Clinic,Emergency,Asthma,25.2,114,141,24,0,21412,5,0
+P0067,2026-11,30,Male,Kaduna Central,Surgery,Hypertension,25.7,143,101,89,9,176853,5,0
+P0068,2026-10,10,Female,Kano Specialist,Emergency,Malaria,27.4,106,135,91,5,107540,4,0
+P0069,2026-08,44,Male,Zonkwa General,Surgery,Infection,27.1,122,88,71,3,87043,4,0
+P0070,2026-08,30,Male,Kano Specialist,Surgery,Injury,24.5,110,75,21,12,237336,3,0
+P0071,2026-05,27,Male,Abuja Clinic,Emergency,Asthma,34.0,128,136,5,6,123740,4,0
+P0072,2026-08,24,Female,Kano Specialist,Surgery,Diabetes,22.4,87,60,46,1,39795,4,1
+P0073,2026-03,29,Male,Abuja Clinic,Maternity,Diabetes,27.4,147,128,41,1,43429,4,0
+P0074,2026-07,53,Male,Abuja Clinic,Emergency,Hypertension,24.2,154,159,100,0,30262,3,0
+P0075,2026-02,63,Female,Jos Teaching,Maternity,Hypertension,18.5,133,74,24,6,132409,3,0
+P0076,2026-02,76,Male,Zonkwa General,Surgery,Hypertension,26.5,131,84,49,0,11179,4,1
+P0077,2026-09,58,Female,Jos Teaching,Outpatient,Diabetes,21.7,137,139,48,0,34242,4,0
+P0078,2026-06,1,Female,Jos Teaching,Paediatrics,Injury,28.4,102,104,42,1,50148,4,0
+P0079,2026-11,10,Male,Abuja Clinic,Emergency,Asthma,32.2,119,132,87,1,50434,4,0
+P0080,2026-04,35,Male,Zonkwa General,Outpatient,Pneumonia,32.0,140,124,88,0,16355,4,0
+P0081,2026-06,13,Male,Zonkwa General,Outpatient,Asthma,25.7,102,116,51,0,17836,4,0
+P0082,2026-09,36,Male,Zonkwa General,Emergency,Injury,17.7,107,60,74,2,67115,4,1
+P0083,2026-12,69,Male,Kaduna Central,Paediatrics,Malaria,27.1,171,108,50,4,84408,4,0
+P0084,2026-09,28,Female,Zonkwa General,Emergency,Asthma,20.8,97,90,31,1,30489,4,0
+P0085,2026-06,40,Female,Abuja Clinic,Paediatrics,Pneumonia,22.9,94,127,19,5,120554,4,0
+P0086,2026-09,85,Male,Kaduna Central,Emergency,Hypertension,26.7,151,104,5,0,30154,4,1
+P0087,2026-11,50,Male,Kaduna Central,Internal Medicine,Asthma,27.9,119,95,43,2,49266,3,0
+P0088,2026-01,57,Female,Jos Teaching,Maternity,Pneumonia,28.1,106,162,54,0,31715,3,0
+P0089,2026-03,29,Female,Kano Specialist,Maternity,Maternal Care,21.9,146,100,32,2,46284,5,0
+P0090,2026-03,23,Female,Abuja Clinic,Maternity,Maternal Care,20.1,127,101,20,4,82430,4,0
+P0091,2026-02,31,Male,Jos Teaching,Paediatrics,Infection,21.8,105,108,32,3,85512,3,0
+P0092,2026-05,25,Male,Zonkwa General,Emergency,Injury,26.5,116,127,145,3,68053,2,0
+P0093,2026-12,17,Female,Jos Teaching,Paediatrics,Pneumonia,25.1,85,105,69,2,47374,4,1
+P0094,2026-10,39,Male,Abuja Clinic,Surgery,Injury,23.8,104,106,69,1,51357,5,0
+P0095,2026-06,45,Female,Abuja Clinic,Outpatient,Injury,24.1,108,98,53,0,12622,4,0
+P0096,2026-11,28,Female,Kano Specialist,Maternity,Diabetes,24.9,117,120,80,6,139776,3,1
+P0097,2026-06,38,Female,Jos Teaching,Maternity,Maternal Care,23.0,135,62,74,4,93131,3,0
+P0098,2026-12,32,Male,Kaduna Central,Maternity,Hypertension,25.3,105,83,21,4,95576,5,0
+P0099,2026-02,24,Female,Jos Teaching,Maternity,Infection,14,101,60,84,7,143014,2,0
+P0100,2026-11,66,Male,Jos Teaching,Surgery,Diabetes,26.7,114,155,19,6,137432,4,0
+P0101,2026-11,32,Female,Abuja Clinic,Surgery,Asthma,24.9,150,141,54,4,93622,4,0
+P0102,2026-11,27,Male,Jos Teaching,Outpatient,Hypertension,31.1,118,142,81,0,35448,3,0
+P0103,2026-08,18,Female,Abuja Clinic,Maternity,Maternal Care,24.8,105,118,83,9,177827,4,0
+P0104,2026-12,51,Female,Jos Teaching,Surgery,Malaria,20.2,94,67,33,4,86744,4,0
+P0105,2026-04,36,Male,Zonkwa General,Internal Medicine,Infection,23.7,98,72,70,1,44168,4,0
+P0106,2026-01,30,Male,Kano Specialist,Paediatrics,Injury,20.3,112,105,84,0,23523,3,0
+P0107,2026-04,29,Female,Kaduna Central,Maternity,Diabetes,24.3,111,163,87,5,112935,4,0
+P0108,2026-06,29,Male,Kano Specialist,Surgery,Pneumonia,23.6,120,106,95,6,124308,4,0
+P0109,2026-03,79,Male,Zonkwa General,Internal Medicine,Infection,27.4,143,110,88,4,107350,3,1
+P0110,2026-02,25,Male,Kano Specialist,Outpatient,Hypertension,29.5,125,122,27,0,25458,4,0
+P0111,2026-06,36,Female,Zonkwa General,Internal Medicine,Asthma,19.4,123,95,101,2,65277,3,1
+P0112,2026-02,5,Female,Abuja Clinic,Paediatrics,Malaria,22.8,85,60,64,3,88577,4,0
+P0113,2026-03,35,Female,Kaduna Central,Maternity,Maternal Care,21.6,135,118,18,6,118787,4,0
+P0114,2026-07,28,Female,Zonkwa General,Maternity,Malaria,14.5,112,60,52,5,117874,4,0
+P0115,2026-07,38,Female,Kano Specialist,Maternity,Malaria,27.7,114,129,88,6,125641,3,0
+P0116,2026-02,15,Male,Abuja Clinic,Emergency,Hypertension,25.1,85,143,77,5,122737,4,1
+P0117,2026-01,32,Female,Abuja Clinic,Maternity,Maternal Care,33.8,138,62,164,2,71450,5,1
+P0118,2026-07,19,Female,Zonkwa General,Emergency,Infection,28.0,121,113,70,1,29861,3,0
+P0119,2026-12,20,Male,Abuja Clinic,Maternity,Hypertension,20.1,98,62,95,3,82765,4,0
+P0120,2026-02,19,Male,Abuja Clinic,Maternity,Pneumonia,28.8,130,112,100,2,50426,2,1
+P0121,2026-11,40,Female,Kano Specialist,Maternity,Maternal Care,30.2,137,157,21,2,56685,3,1
+P0122,2026-09,28,Female,Zonkwa General,Outpatient,Infection,24.9,136,110,22,0,11705,5,1
+P0123,2026-08,55,Male,Abuja Clinic,Surgery,Injury,26.8,135,98,114,2,65512,3,0
+P0124,2026-12,70,Female,Abuja Clinic,Outpatient,Malaria,27.7,124,104,84,0,28363,5,1
+P0125,2026-03,15,Male,Jos Teaching,Outpatient,Asthma,27.7,123,78,56,0,29266,4,0
+P0126,2026-10,60,Male,Kaduna Central,Surgery,Malaria,34.6,163,127,37,4,97799,5,0
+P0127,2026-08,56,Male,Zonkwa General,Paediatrics,Injury,21.4,124,108,100,4,95147,3,0
+P0128,2026-04,27,Male,Kano Specialist,Internal Medicine,Injury,27.9,131,88,53,1,29778,4,0
+P0129,2026-08,36,Female,Zonkwa General,Maternity,Maternal Care,29.3,124,95,127,10,203190,3,0
+P0130,2026-08,38,Male,Abuja Clinic,Surgery,Pneumonia,25.9,137,137,77,6,119347,3,0
+P0131,2026-09,49,Male,Kano Specialist,Internal Medicine,Injury,21.1,112,118,44,2,58419,3,0
+P0132,2026-03,37,Male,Jos Teaching,Surgery,Hypertension,26.4,128,60,138,1,48202,3,0
+P0133,2026-10,33,Female,Kano Specialist,Outpatient,Infection,25.7,111,104,80,0,24076,4,0
+P0134,2026-11,69,Male,Kano Specialist,Surgery,Infection,24.6,133,81,78,1,42769,3,1
+P0135,2026-03,20,Female,Abuja Clinic,Surgery,Asthma,32.7,116,126,19,2,68391,3,0
+P0136,2026-07,11,Female,Zonkwa General,Internal Medicine,Malaria,19.1,85,74,78,6,141746,4,0
+P0137,2026-08,59,Male,Kaduna Central,Internal Medicine,Diabetes,19.3,123,125,64,0,21777,5,0
+P0138,2026-05,10,Male,Abuja Clinic,Surgery,Pneumonia,23.1,118,95,39,9,194658,4,0
+P0139,2026-03,66,Male,Kano Specialist,Paediatrics,Asthma,23.6,154,60,45,1,37225,4,1
+P0140,2026-05,45,Male,Kano Specialist,Internal Medicine,Infection,24.5,131,155,59,6,138534,4,1
+P0141,2026-01,23,Female,Jos Teaching,Internal Medicine,Pneumonia,24.0,109,64,93,6,124895,4,0
+P0142,2026-10,1,Male,Zonkwa General,Paediatrics,Asthma,30.8,100,152,77,2,71285,3,0
+P0143,2026-01,1,Female,Zonkwa General,Paediatrics,Malaria,29.5,108,60,67,9,191290,3,1
+P0144,2026-02,3,Male,Abuja Clinic,Maternity,Infection,18.8,103,82,37,3,87437,3,0
+P0145,2026-09,41,Female,Kano Specialist,Emergency,Asthma,18.1,104,116,126,7,152174,3,0
+P0146,2026-06,32,Female,Kano Specialist,Paediatrics,Pneumonia,22.5,131,101,38,4,105207,3,0
+P0147,2026-05,31,Male,Zonkwa General,Internal Medicine,Malaria,22.5,99,122,109,8,177289,3,0
+P0148,2026-09,51,Female,Zonkwa General,Outpatient,Infection,23.1,141,139,36,0,34256,4,0
+P0149,2026-02,10,Female,Jos Teaching,Outpatient,Hypertension,23.4,86,96,14,0,26505,5,0
+P0150,2026-09,48,Female,Kano Specialist,Outpatient,Infection,23.3,133,114,51,0,11863,4,0
+P0151,2026-01,16,Male,Kaduna Central,Surgery,Infection,26.6,106,86,91,3,84590,4,0
+P0152,2026-12,46,Female,Kaduna Central,Surgery,Hypertension,30.1,130,111,86,5,115214,4,0
+P0153,2026-06,9,Male,Abuja Clinic,Paediatrics,Hypertension,31.7,105,80,15,2,62204,4,0
+P0154,2026-03,44,Female,Kaduna Central,Emergency,Asthma,18.0,122,66,80,3,88957,5,1
+P0155,2026-12,38,Male,Kaduna Central,Surgery,Pneumonia,23.9,122,115,111,4,92459,4,0
+P0156,2026-11,18,Female,Zonkwa General,Surgery,Malaria,34.1,162,129,142,0,21442,3,0
+P0157,2026-11,34,Female,Kano Specialist,Paediatrics,Asthma,27.4,159,135,121,0,31054,2,0
+P0158,2026-12,39,Male,Kano Specialist,Surgery,Injury,21.8,126,112,104,3,81332,4,0
+P0159,2026-08,59,Male,Jos Teaching,Surgery,Diabetes,22.0,119,112,58,4,85349,3,0
+P0160,2026-06,30,Female,Abuja Clinic,Maternity,Malaria,27.0,113,112,8,0,8822,4,0
+P0161,2026-06,40,Female,Abuja Clinic,Internal Medicine,Pneumonia,27.8,117,69,44,4,94233,3,0
+P0162,2026-06,43,Male,Kano Specialist,Maternity,Infection,17.1,121,81,6,2,62672,5,0
+P0163,2026-04,58,Female,Jos Teaching,Maternity,Injury,19.4,122,111,70,6,140250,4,0
+P0164,2026-09,32,Male,Abuja Clinic,Internal Medicine,Infection,28.9,148,134,113,0,14444,4,0
+P0165,2026-01,2,Female,Kaduna Central,Internal Medicine,Malaria,23.7,85,130,71,7,151782,3,0
+P0166,2026-01,56,Male,Abuja Clinic,Internal Medicine,Malaria,30.7,138,150,68,2,69587,5,0
+P0167,2026-07,22,Female,Kaduna Central,Emergency,Diabetes,17.8,106,129,64,5,113864,3,1
+P0168,2026-08,41,Female,Kaduna Central,Maternity,Malaria,28.7,136,103,61,5,121572,4,0
+P0169,2026-01,43,Female,Kaduna Central,Surgery,Pneumonia,19.3,125,148,95,1,52227,5,0
+P0170,2026-07,19,Female,Kano Specialist,Outpatient,Malaria,30.8,114,117,9,0,18166,4,0
+P0171,2026-01,30,Female,Jos Teaching,Maternity,Maternal Care,25.1,109,150,60,0,18006,4,1
+P0172,2026-07,47,Male,Kaduna Central,Maternity,Asthma,21.5,125,68,71,6,141112,3,0
+P0173,2026-07,28,Male,Kaduna Central,Outpatient,Hypertension,24.5,131,107,45,0,13291,5,0
+P0174,2026-06,62,Male,Kano Specialist,Maternity,Hypertension,27.0,144,75,79,3,84720,4,0
+P0175,2026-04,24,Male,Kano Specialist,Emergency,Injury,22.7,107,108,126,0,18596,3,0
+P0176,2026-04,27,Male,Kano Specialist,Maternity,Infection,26.7,126,104,94,3,82006,3,0
+P0177,2026-06,27,Female,Kano Specialist,Outpatient,Malaria,23.3,128,93,18,0,22830,3,0
+P0178,2026-12,53,Female,Kano Specialist,Maternity,Pneumonia,16.8,109,90,40,4,97689,5,0
+P0179,2026-01,31,Male,Kano Specialist,Paediatrics,Injury,18.1,138,121,179,5,120286,4,0
+P0180,2026-03,50,Male,Kaduna Central,Internal Medicine,Injury,23.9,122,89,56,5,112593,5,0
+P0181,2026-02,64,Male,Abuja Clinic,Surgery,Injury,17.3,118,60,122,0,21014,3,1
+P0182,2026-09,31,Female,Abuja Clinic,Maternity,Maternal Care,21.5,120,105,75,7,155849,4,0
+P0183,2026-12,56,Male,Jos Teaching,Internal Medicine,Diabetes,24.4,133,126,87,4,93700,4,1
+P0184,2026-12,19,Male,Abuja Clinic,Maternity,Hypertension,31.6,97,134,52,5,111321,3,0
+P0185,2026-03,15,Female,Zonkwa General,Internal Medicine,Diabetes,21.2,101,69,82,4,97440,3,0
+P0186,2026-02,13,Female,Jos Teaching,Paediatrics,Injury,29.5,95,142,81,7,154832,4,0
+P0187,2026-08,53,Male,Kano Specialist,Emergency,Infection,18.7,117,60,37,1,49552,4,0
+P0188,2026-07,21,Female,Zonkwa General,Maternity,Maternal Care,21.4,109,111,51,4,86557,3,0
+P0189,2026-06,28,Male,Jos Teaching,Internal Medicine,Diabetes,20.1,104,110,88,2,63399,4,0
+P0190,2026-04,60,Male,Abuja Clinic,Paediatrics,Injury,31.3,136,88,87,6,128486,4,1
+P0191,2026-12,53,Male,Abuja Clinic,Surgery,Hypertension,21.8,120,60,36,0,16601,4,0
+P0192,2026-02,46,Female,Kaduna Central,Maternity,Infection,24.9,123,160,124,6,128724,4,0
+P0193,2026-05,68,Male,Jos Teaching,Internal Medicine,Injury,26.2,146,112,87,5,106997,4,0
+P0194,2026-05,24,Male,Kano Specialist,Surgery,Hypertension,31.3,140,152,54,3,68317,4,0
+P0195,2026-08,28,Female,Kano Specialist,Internal Medicine,Pneumonia,25.5,93,69,68,3,67770,5,1
+P0196,2026-08,36,Female,Abuja Clinic,Maternity,Maternal Care,29.3,153,114,58,0,33168,4,0
+P0197,2026-03,43,Male,Abuja Clinic,Outpatient,Pneumonia,21.0,120,89,108,0,28223,4,0
+P0198,2026-12,1,Female,Kaduna Central,Emergency,Infection,35.3,119,142,97,6,141179,4,0
+P0199,2026-11,25,Male,Kano Specialist,Emergency,Asthma,33.7,146,142,58,2,69239,4,0
+P0200,2026-06,17,Female,Kaduna Central,Internal Medicine,Malaria,25.4,118,77,41,3,77478,4,0
+P0201,2026-03,30,Female,Kaduna Central,Paediatrics,Hypertension,20.2,124,111,54,5,122348,4,0
+P0202,2026-04,56,Female,Zonkwa General,Surgery,Infection,23.2,137,100,5,1,29492,4,1
+P0203,2026-12,22,Female,Abuja Clinic,Maternity,Maternal Care,26.8,116,148,65,6,141225,5,0
+P0204,2026-04,44,Male,Jos Teaching,Outpatient,Pneumonia,24.9,111,161,90,0,15294,4,0
+P0205,2026-02,28,Female,Kaduna Central,Maternity,Maternal Care,31.0,147,92,51,1,30252,3,1
+P0206,2026-02,51,Female,Jos Teaching,Paediatrics,Asthma,25.3,115,81,18,5,116337,4,0
+P0207,2026-11,27,Male,Jos Teaching,Emergency,Pneumonia,27.6,118,92,106,3,89134,3,1
+P0208,2026-11,1,Female,Zonkwa General,Emergency,Hypertension,29.3,115,107,56,2,70509,4,0
+P0209,2026-12,40,Female,Kaduna Central,Internal Medicine,Diabetes,20.8,118,60,57,3,73086,5,0
+P0210,2026-08,36,Female,Abuja Clinic,Maternity,Asthma,22.8,106,97,113,2,60320,5,0
+P0211,2026-01,50,Female,Zonkwa General,Maternity,Asthma,26.4,96,101,49,3,79418,4,0
+P0212,2026-02,9,Female,Jos Teaching,Emergency,Injury,32.6,118,141,91,2,51552,2,0
+P0213,2026-05,37,Female,Jos Teaching,Outpatient,Malaria,26.6,121,85,71,0,28963,3,0
+P0214,2026-04,42,Male,Kano Specialist,Surgery,Pneumonia,19.1,121,60,67,5,114116,5,1
+P0215,2026-04,61,Female,Kaduna Central,Maternity,Injury,25.8,149,69,99,5,103922,4,0
+P0216,2026-02,36,Male,Kaduna Central,Emergency,Pneumonia,29.4,114,105,32,4,102160,4,0
+P0217,2026-12,41,Female,Zonkwa General,Paediatrics,Pneumonia,23.4,113,154,96,2,62675,4,0
+P0218,2026-09,45,Female,Jos Teaching,Outpatient,Hypertension,26.5,135,80,72,0,17683,3,0
+P0219,2026-04,44,Female,Zonkwa General,Emergency,Asthma,28.2,106,162,81,2,60224,4,0
+P0220,2026-02,9,Male,Kaduna Central,Outpatient,Injury,24.4,119,75,50,0,14580,4,0
+P0221,2026-05,42,Female,Zonkwa General,Outpatient,Injury,26.1,109,135,36,0,11897,3,0
+P0222,2026-12,21,Female,Kaduna Central,Maternity,Maternal Care,25.2,130,113,87,6,120446,3,0
+P0223,2026-04,51,Male,Zonkwa General,Outpatient,Asthma,23.3,159,139,75,0,27347,3,0
+P0224,2026-01,50,Female,Kano Specialist,Emergency,Injury,27.0,138,134,36,0,32815,3,0
+P0225,2026-05,30,Female,Jos Teaching,Maternity,Maternal Care,29.4,122,120,58,3,79776,3,1
+P0226,2026-01,32,Female,Kaduna Central,Outpatient,Pneumonia,23.0,106,126,5,0,15389,2,0
+P0227,2026-06,13,Male,Zonkwa General,Maternity,Diabetes,25.3,123,103,32,0,27748,3,0
+P0228,2026-09,67,Male,Kano Specialist,Surgery,Diabetes,33.5,139,122,67,5,111550,4,0
+P0229,2026-02,19,Female,Zonkwa General,Maternity,Maternal Care,30.9,122,158,34,6,139056,3,0
+P0230,2026-06,31,Male,Zonkwa General,Maternity,Diabetes,26.3,118,77,39,1,45974,3,0
+P0231,2026-01,1,Male,Jos Teaching,Outpatient,Diabetes,19.7,115,89,86,0,30210,2,0
+P0232,2026-06,37,Female,Jos Teaching,Maternity,Maternal Care,26.1,143,121,57,3,67187,3,0
+P0233,2026-12,50,Male,Kaduna Central,Paediatrics,Asthma,19.0,126,134,28,7,147766,3,1
+P0234,2026-04,45,Female,Abuja Clinic,Paediatrics,Injury,22.4,134,123,10,0,10815,4,1
+P0235,2026-09,39,Female,Kano Specialist,Maternity,Hypertension,23.9,129,110,24,6,120010,3,0
+P0236,2026-04,84,Male,Kaduna Central,Internal Medicine,Injury,27.5,144,122,51,4,100197,4,1
+P0237,2026-03,32,Male,Kano Specialist,Internal Medicine,Asthma,17.8,110,99,5,1,26325,4,1
+P0238,2026-02,44,Male,Kaduna Central,Outpatient,Malaria,26.7,149,139,59,0,23384,2,0
+P0239,2026-04,45,Male,Jos Teaching,Emergency,Injury,28.7,160,91,92,3,84169,4,0
+P0240,2026-09,67,Female,Kano Specialist,Emergency,Injury,27.8,160,103,5,1,43747,4,1
+P0241,2026-10,1,Female,Kano Specialist,Paediatrics,Hypertension,18.0,114,126,74,0,35771,4,0
+P0242,2026-11,1,Female,Zonkwa General,Outpatient,Diabetes,28.5,113,114,55,0,29698,3,0
+P0243,2026-01,35,Female,Abuja Clinic,Emergency,Injury,34.9,102,107,5,2,64616,3,0
+P0244,2026-05,20,Female,Zonkwa General,Paediatrics,Diabetes,19.6,97,106,61,6,129707,5,0
+P0245,2026-12,48,Male,Jos Teaching,Surgery,Infection,22.6,136,105,94,6,132729,4,0
+P0246,2026-12,27,Female,Abuja Clinic,Emergency,Asthma,25.7,115,116,37,2,52949,5,0
+P0247,2026-07,72,Male,Kano Specialist,Maternity,Injury,34.1,144,115,5,5,123087,3,0
+P0248,2026-04,36,Female,Zonkwa General,Surgery,Hypertension,23.0,136,136,116,3,73217,3,0
+P0249,2026-02,45,Male,Kano Specialist,Emergency,Pneumonia,22.1,117,150,15,3,70527,3,0
+P0250,2026-03,29,Female,Jos Teaching,Maternity,Maternal Care,29.9,152,114,11,2,51462,5,0
+P0251,2026-03,55,Female,Abuja Clinic,Maternity,Malaria,19.9,151,60,48,0,29618,4,0
+P0252,2026-10,25,Male,Kano Specialist,Internal Medicine,Injury,32.0,104,100,71,2,50192,5,0
+P0253,2026-11,95,Male,Jos Teaching,Surgery,Asthma,25.8,149,119,161,6,131512,3,1
+P0254,2026-11,67,Male,Zonkwa General,Outpatient,Pneumonia,31.6,127,130,20,0,13385,4,1
+P0255,2026-04,10,Male,Abuja Clinic,Maternity,Injury,24.1,109,93,20,4,101716,5,0
+P0256,2026-03,46,Male,Kano Specialist,Surgery,Diabetes,15.4,132,60,71,4,106602,4,0
+P0257,2026-10,7,Female,Kano Specialist,Internal Medicine,Hypertension,25.6,118,126,38,5,103379,4,0
+P0258,2026-03,1,Female,Zonkwa General,Paediatrics,Hypertension,26.7,116,88,61,4,89003,3,0
+P0259,2026-11,84,Male,Kano Specialist,Outpatient,Diabetes,25.9,127,94,48,0,24732,4,1
+P0260,2026-08,69,Female,Zonkwa General,Surgery,Infection,26.7,112,128,92,1,30916,4,1
+P0261,2026-06,7,Female,Jos Teaching,Maternity,Pneumonia,23.5,106,102,62,1,31845,3,0
+P0262,2026-03,54,Female,Kaduna Central,Emergency,Asthma,29.7,130,80,59,0,26422,4,1
+P0263,2026-03,30,Male,Zonkwa General,Emergency,Pneumonia,27.2,119,94,60,0,33701,4,1
+P0264,2026-08,33,Male,Jos Teaching,Surgery,Malaria,23.8,115,144,106,4,102173,4,0
+P0265,2026-12,37,Female,Kaduna Central,Internal Medicine,Asthma,32.0,123,125,16,3,66077,3,1
+P0266,2026-05,36,Male,Kaduna Central,Emergency,Infection,26.0,132,104,107,4,102241,5,1
+P0267,2026-08,25,Male,Zonkwa General,Maternity,Malaria,25.1,122,106,100,5,104951,4,0
+P0268,2026-05,30,Female,Zonkwa General,Maternity,Infection,28.8,121,100,68,3,86896,4,0
+P0269,2026-10,26,Female,Kaduna Central,Emergency,Diabetes,31.8,119,103,41,5,123661,5,0
+P0270,2026-03,57,Female,Abuja Clinic,Emergency,Injury,28.5,132,70,109,4,107172,3,1
+P0271,2026-06,30,Female,Abuja Clinic,Emergency,Infection,14,112,60,79,5,123588,5,0
+P0272,2026-09,17,Female,Abuja Clinic,Paediatrics,Hypertension,28.7,104,150,84,8,174255,4,0
+P0273,2026-11,35,Male,Jos Teaching,Surgery,Hypertension,21.8,93,117,13,3,80815,5,0
+P0274,2026-01,21,Female,Zonkwa General,Internal Medicine,Infection,30.4,94,144,83,3,83358,5,0
+P0275,2026-02,26,Female,Abuja Clinic,Emergency,Infection,21.4,117,68,88,1,53939,4,0
+P0276,2026-11,30,Male,Jos Teaching,Emergency,Malaria,28.7,97,151,53,5,111289,3,0
+P0277,2026-11,33,Female,Kano Specialist,Paediatrics,Infection,26.1,117,81,49,3,75145,3,0
+P0278,2026-05,40,Female,Jos Teaching,Maternity,Maternal Care,32.5,153,68,68,3,70865,3,0
+P0279,2026-02,21,Female,Zonkwa General,Maternity,Maternal Care,31.1,121,108,30,0,23962,3,0
+P0280,2026-12,44,Female,Kaduna Central,Paediatrics,Malaria,20.5,114,60,24,4,104896,3,0
+P0281,2026-06,41,Male,Abuja Clinic,Surgery,Injury,23.1,156,93,67,1,43518,4,0
+P0282,2026-11,40,Female,Jos Teaching,Maternity,Maternal Care,24.5,102,107,88,2,70798,3,1
+P0283,2026-12,35,Female,Kaduna Central,Maternity,Maternal Care,15.8,88,91,46,1,45334,4,0
+P0284,2026-11,73,Female,Kaduna Central,Surgery,Malaria,23.9,141,123,74,5,102992,2,1
+P0285,2026-11,32,Female,Abuja Clinic,Maternity,Hypertension,21.5,96,69,41,2,53425,3,0
+P0286,2026-05,35,Male,Kaduna Central,Internal Medicine,Injury,16.4,136,111,60,3,78918,4,0
+P0287,2026-11,58,Male,Jos Teaching,Surgery,Pneumonia,16.3,128,60,59,5,106054,4,1
+P0288,2026-03,28,Female,Kano Specialist,Paediatrics,Asthma,29.1,137,112,96,3,85398,3,0
+P0289,2026-02,20,Female,Jos Teaching,Maternity,Maternal Care,28.3,119,87,69,5,105982,3,0
+P0290,2026-09,49,Female,Zonkwa General,Maternity,Pneumonia,22.9,112,82,147,1,53156,3,0
+P0291,2026-02,66,Male,Jos Teaching,Outpatient,Pneumonia,25.4,159,94,31,0,26942,5,1
+P0292,2026-02,37,Male,Jos Teaching,Surgery,Infection,24.0,106,104,47,1,33365,5,0
+P0293,2026-12,32,Female,Kaduna Central,Internal Medicine,Pneumonia,21.3,90,117,37,5,123773,5,0
+P0294,2026-05,42,Female,Zonkwa General,Internal Medicine,Malaria,18.6,102,98,74,3,83800,4,0
+P0295,2026-12,1,Male,Abuja Clinic,Paediatrics,Injury,24.2,103,87,26,1,50006,3,0
+P0296,2026-01,48,Female,Kano Specialist,Maternity,Hypertension,21.5,115,160,17,6,134160,4,0
+P0297,2026-09,68,Male,Zonkwa General,Internal Medicine,Asthma,20.6,99,108,10,0,13032,5,0
+P0298,2026-07,39,Male,Jos Teaching,Surgery,Hypertension,25.3,113,149,91,2,64435,4,0
+P0299,2026-09,47,Male,Kaduna Central,Outpatient,Diabetes,22.2,104,143,84,0,29371,5,0
+P0300,2026-04,50,Male,Zonkwa General,Emergency,Infection,29.0,128,103,42,3,78446,4,1
+P0301,2026-12,28,Female,Jos Teaching,Maternity,Maternal Care,30.8,133,112,41,7,149930,4,0
+P0302,2026-03,55,Male,Abuja Clinic,Paediatrics,Infection,22.6,138,83,58,0,16756,3,0
+P0303,2026-10,34,Female,Kaduna Central,Internal Medicine,Malaria,34.4,144,91,82,0,12481,3,1
+P0304,2026-07,30,Female,Zonkwa General,Maternity,Maternal Care,26.3,146,105,36,0,9787,4,0
+P0305,2026-03,18,Female,Zonkwa General,Surgery,Infection,17.5,114,120,5,1,42043,4,0
+P0306,2026-06,35,Male,Kaduna Central,Outpatient,Asthma,24.1,122,119,138,0,28417,4,0
+P0307,2026-11,34,Male,Jos Teaching,Emergency,Asthma,26.8,111,91,59,2,48910,3,0
+P0308,2026-03,29,Female,Abuja Clinic,Maternity,Maternal Care,24.5,98,106,32,1,34816,5,0
+P0309,2026-06,50,Female,Zonkwa General,Outpatient,Diabetes,20.4,141,110,82,0,27058,3,0
+P0310,2026-03,18,Female,Abuja Clinic,Internal Medicine,Malaria,25.1,120,92,54,0,18622,4,1
+P0311,2026-04,58,Male,Jos Teaching,Surgery,Malaria,22.5,147,68,101,0,27487,4,0
+P0312,2026-02,29,Male,Zonkwa General,Surgery,Diabetes,21.2,99,118,111,6,133070,3,0
+P0313,2026-09,40,Male,Jos Teaching,Outpatient,Hypertension,25.6,138,160,6,0,12090,3,0
+P0314,2026-08,61,Female,Abuja Clinic,Internal Medicine,Injury,28.6,134,118,40,3,76092,3,0
+P0315,2026-04,65,Female,Zonkwa General,Paediatrics,Asthma,21.8,133,113,42,5,124047,3,1
+P0316,2026-03,44,Female,Kaduna Central,Surgery,Injury,19.3,104,60,51,5,119221,4,0
+P0317,2026-09,75,Male,Kano Specialist,Surgery,Asthma,29.5,145,124,107,2,56595,3,0
+P0318,2026-04,62,Male,Zonkwa General,Internal Medicine,Hypertension,24.6,133,73,58,2,57409,4,0
+P0319,2026-02,13,Female,Abuja Clinic,Outpatient,Malaria,27.8,85,73,73,0,18186,3,1
+P0320,2026-04,56,Male,Jos Teaching,Paediatrics,Asthma,23.5,108,150,43,1,44698,3,0
+P0321,2026-05,36,Female,Zonkwa General,Surgery,Malaria,26.1,107,138,79,3,76731,3,0
+P0322,2026-05,21,Female,Kaduna Central,Surgery,Hypertension,30.0,109,109,20,1,33174,4,0
+P0323,2026-02,19,Female,Zonkwa General,Maternity,Injury,26.3,93,106,33,3,71764,5,0
+P0324,2026-10,13,Male,Abuja Clinic,Internal Medicine,Injury,17.9,90,94,5,0,23993,4,0
+P0325,2026-04,31,Female,Zonkwa General,Maternity,Maternal Care,26.1,138,97,131,3,80312,3,0
+P0326,2026-04,6,Female,Zonkwa General,Surgery,Infection,23.8,114,86,55,3,70742,2,0
+P0327,2026-02,39,Male,Zonkwa General,Outpatient,Pneumonia,28.3,141,65,27,0,31225,5,0
+P0328,2026-10,59,Female,Kaduna Central,Surgery,Infection,23.6,121,119,122,0,28962,4,0
+P0329,2026-11,67,Male,Zonkwa General,Paediatrics,Diabetes,32.6,155,85,70,0,25781,4,0
+P0330,2026-05,67,Male,Kaduna Central,Maternity,Malaria,24.0,128,78,91,4,92253,4,1
+P0331,2026-10,59,Male,Zonkwa General,Maternity,Infection,20.8,135,96,31,1,46110,4,1
+P0332,2026-08,24,Male,Jos Teaching,Outpatient,Injury,17.4,112,75,82,0,17067,3,0
+P0333,2026-01,29,Male,Kano Specialist,Paediatrics,Asthma,26.1,99,93,21,5,107172,3,0
+P0334,2026-11,41,Male,Kano Specialist,Internal Medicine,Asthma,21.3,134,117,53,4,88639,4,0
+P0335,2026-10,39,Female,Kano Specialist,Maternity,Maternal Care,22.0,91,95,51,3,84739,5,0
+P0336,2026-05,27,Male,Jos Teaching,Paediatrics,Injury,26.0,112,117,86,2,60398,4,0
+P0337,2026-11,35,Male,Jos Teaching,Internal Medicine,Infection,29.8,117,123,120,4,109175,3,0
+P0338,2026-02,30,Female,Kaduna Central,Paediatrics,Hypertension,33.5,141,115,62,0,30733,5,1
+P0339,2026-03,53,Male,Zonkwa General,Maternity,Pneumonia,30.4,134,85,95,5,123543,3,1
+P0340,2026-12,71,Male,Jos Teaching,Paediatrics,Asthma,22.7,133,133,51,1,46520,3,0
+P0341,2026-05,13,Male,Abuja Clinic,Maternity,Pneumonia,27.6,118,81,46,4,98988,4,1
+P0342,2026-10,4,Male,Abuja Clinic,Maternity,Malaria,23.0,85,101,35,3,63636,3,0
+P0343,2026-02,26,Male,Zonkwa General,Paediatrics,Diabetes,24.1,109,63,76,1,36889,3,0
+P0344,2026-05,34,Male,Jos Teaching,Maternity,Asthma,17.5,127,99,91,1,45761,3,0
+P0345,2026-01,39,Female,Kaduna Central,Surgery,Diabetes,25.8,136,102,91,5,106577,4,0
+P0346,2026-07,32,Female,Abuja Clinic,Maternity,Maternal Care,24.6,114,145,93,4,99125,4,1
+P0347,2026-04,54,Male,Kaduna Central,Paediatrics,Hypertension,33.7,165,115,5,7,135298,5,0
+P0348,2026-09,67,Female,Zonkwa General,Surgery,Infection,16.2,152,102,56,2,54540,3,0
+P0349,2026-10,22,Male,Zonkwa General,Emergency,Hypertension,25.4,115,135,126,3,75005,4,1
+P0350,2026-11,38,Male,Jos Teaching,Internal Medicine,Diabetes,23.7,125,109,77,0,22729,3,1
+P0351,2026-08,19,Female,Abuja Clinic,Outpatient,Pneumonia,19.5,97,126,45,0,10499,3,0
+P0352,2026-10,31,Female,Kaduna Central,Maternity,Infection,21.1,108,62,25,2,56392,4,0
+P0353,2026-12,57,Female,Jos Teaching,Emergency,Diabetes,17.1,131,60,55,3,64813,3,1
+P0354,2026-05,24,Female,Kaduna Central,Maternity,Injury,22.1,120,138,66,2,67641,4,0
+P0355,2026-11,45,Female,Zonkwa General,Emergency,Diabetes,27.1,120,96,66,0,31086,3,0
+P0356,2026-02,33,Male,Jos Teaching,Outpatient,Hypertension,21.7,151,103,20,0,29736,3,0
+P0357,2026-04,60,Male,Kaduna Central,Maternity,Asthma,27.1,109,100,72,2,50062,4,0
+P0358,2026-12,46,Male,Zonkwa General,Outpatient,Pneumonia,15.1,97,60,48,0,30846,3,1
+P0359,2026-06,24,Male,Zonkwa General,Emergency,Diabetes,19.9,103,75,28,0,19758,3,0
+P0360,2026-05,48,Male,Kano Specialist,Internal Medicine,Pneumonia,21.2,112,89,72,0,25704,3,0
+P0361,2026-01,44,Female,Jos Teaching,Maternity,Malaria,14,106,75,93,4,106320,5,0
+P0362,2026-04,56,Female,Kaduna Central,Emergency,Infection,15.9,114,98,33,5,109160,5,1
+P0363,2026-05,33,Female,Kaduna Central,Maternity,Maternal Care,28.9,150,99,22,6,135763,4,1
+P0364,2026-10,13,Male,Abuja Clinic,Maternity,Injury,30.3,123,109,72,0,31651,4,0
+P0365,2026-08,35,Female,Kaduna Central,Maternity,Maternal Care,21.3,110,92,45,0,28649,2,0
+P0366,2026-05,24,Male,Zonkwa General,Paediatrics,Diabetes,24.9,105,132,63,0,26963,3,1
+P0367,2026-02,49,Female,Jos Teaching,Paediatrics,Pneumonia,18.5,121,104,110,3,80492,3,1
+P0368,2026-05,18,Female,Abuja Clinic,Emergency,Injury,34.2,116,137,36,6,128899,2,1
+P0369,2026-02,1,Male,Zonkwa General,Surgery,Infection,33.0,121,129,97,3,73844,2,0
+P0370,2026-04,79,Male,Kano Specialist,Emergency,Hypertension,21.8,132,128,36,7,152586,4,1
+P0371,2026-10,14,Female,Kaduna Central,Internal Medicine,Injury,19.2,91,109,70,2,62035,5,0
+P0372,2026-07,21,Female,Kano Specialist,Maternity,Maternal Care,24.5,144,110,50,2,69255,4,0
+P0373,2026-05,47,Female,Zonkwa General,Outpatient,Infection,18.4,109,153,84,0,24250,4,0
+P0374,2026-01,34,Male,Kano Specialist,Maternity,Pneumonia,37.5,133,128,77,3,74261,4,0
+P0375,2026-11,40,Male,Zonkwa General,Internal Medicine,Hypertension,29.1,125,79,33,0,17196,3,0
+P0376,2026-05,29,Male,Kano Specialist,Surgery,Infection,22.0,111,121,98,5,119084,2,0
+P0377,2026-06,54,Female,Jos Teaching,Internal Medicine,Diabetes,22.4,118,132,81,3,70008,4,0
+P0378,2026-03,5,Male,Kano Specialist,Paediatrics,Infection,24.8,85,74,21,4,105823,4,0
+P0379,2026-09,64,Female,Zonkwa General,Surgery,Pneumonia,24.5,128,79,49,0,25320,4,0
+P0380,2026-04,20,Male,Abuja Clinic,Paediatrics,Diabetes,26.7,124,60,115,8,163246,3,0
+P0381,2026-07,32,Female,Abuja Clinic,Maternity,Maternal Care,23.3,129,82,72,0,23795,3,0
+P0382,2026-01,17,Female,Kaduna Central,Surgery,Infection,16.1,109,102,46,0,26752,3,0
+P0383,2026-05,42,Female,Abuja Clinic,Maternity,Injury,14,131,60,60,4,84187,3,0
+P0384,2026-07,1,Male,Abuja Clinic,Internal Medicine,Hypertension,24.6,95,116,5,3,63016,4,0
+P0385,2026-12,48,Female,Kaduna Central,Paediatrics,Asthma,30.4,123,151,59,2,50100,4,1
+P0386,2026-03,12,Female,Abuja Clinic,Surgery,Diabetes,21.8,115,105,5,0,12938,4,0
+P0387,2026-01,50,Male,Kano Specialist,Maternity,Infection,31.4,133,134,136,0,21733,4,0
+P0388,2026-04,39,Male,Kaduna Central,Surgery,Infection,25.5,144,77,70,6,127913,4,0
+P0389,2026-10,20,Female,Zonkwa General,Emergency,Diabetes,21.1,122,105,70,4,92579,4,0
+P0390,2026-08,45,Female,Zonkwa General,Paediatrics,Diabetes,22.1,102,85,21,3,74642,4,0
+P0391,2026-08,45,Male,Kano Specialist,Maternity,Injury,24.2,136,60,72,2,69641,4,1
+P0392,2026-12,24,Male,Zonkwa General,Surgery,Pneumonia,23.3,107,96,16,6,139800,4,0
+P0393,2026-03,22,Female,Jos Teaching,Maternity,Maternal Care,31.0,107,95,59,0,17985,3,0
+P0394,2026-06,1,Female,Kaduna Central,Emergency,Infection,23.4,95,130,13,6,137409,4,0
+P0395,2026-06,44,Male,Kaduna Central,Maternity,Asthma,31.3,126,151,66,2,70377,2,0
+P0396,2026-09,39,Female,Kano Specialist,Maternity,Maternal Care,19.9,118,109,69,5,115914,4,0
+P0397,2026-06,35,Female,Kano Specialist,Maternity,Maternal Care,20.5,104,91,40,0,14492,4,1
+P0398,2026-06,42,Male,Jos Teaching,Internal Medicine,Diabetes,21.0,112,60,25,3,71896,3,0
+P0399,2026-04,18,Female,Abuja Clinic,Maternity,Asthma,27.7,118,133,111,6,134981,2,0
+P0400,2026-02,36,Female,Kano Specialist,Outpatient,Infection,24.4,100,106,45,0,26713,4,0
+P0401,2026-01,28,Female,Abuja Clinic,Paediatrics,Hypertension,35.4,130,111,21,5,120433,4,1
+P0402,2026-02,24,Female,Zonkwa General,Maternity,Maternal Care,24.0,118,124,49,5,105120,4,0
+P0403,2026-10,35,Female,Jos Teaching,Maternity,Maternal Care,24.0,127,96,37,3,81193,4,0
+P0404,2026-10,28,Male,Kaduna Central,Internal Medicine,Hypertension,25.8,112,114,22,5,121494,4,0
+P0405,2026-08,13,Male,Zonkwa General,Maternity,Hypertension,32.5,114,105,68,5,110890,2,0
+P0406,2026-03,26,Male,Zonkwa General,Paediatrics,Pneumonia,18.5,129,138,63,5,122316,3,0
+P0407,2026-10,71,Male,Abuja Clinic,Paediatrics,Malaria,27.0,144,60,74,3,68332,4,1
+P0408,2026-10,13,Female,Jos Teaching,Maternity,Hypertension,29.0,119,79,35,5,104610,5,0
+P0409,2026-04,34,Male,Jos Teaching,Outpatient,Injury,26.0,104,115,22,0,30821,5,0
+P0410,2026-11,58,Male,Jos Teaching,Emergency,Infection,24.1,137,80,75,0,23416,4,0
+P0411,2026-03,25,Female,Zonkwa General,Emergency,Diabetes,30.7,148,77,64,3,79403,3,0
+P0412,2026-06,27,Female,Zonkwa General,Maternity,Maternal Care,16.0,90,64,143,0,32814,4,0
+P0413,2026-06,93,Male,Kano Specialist,Outpatient,Malaria,25.7,136,132,116,0,21887,4,1
+P0414,2026-03,47,Male,Kano Specialist,Internal Medicine,Injury,22.5,109,116,70,4,95402,4,0
+P0415,2026-08,23,Male,Kano Specialist,Outpatient,Diabetes,26.2,120,151,70,0,15249,5,0
+P0416,2026-07,51,Male,Jos Teaching,Paediatrics,Injury,21.5,111,60,94,2,66697,4,0
+P0417,2026-08,19,Female,Jos Teaching,Maternity,Maternal Care,25.1,133,100,60,2,49023,5,0
+P0418,2026-11,61,Male,Jos Teaching,Paediatrics,Hypertension,18.9,122,93,114,1,49553,3,0
+P0419,2026-06,35,Male,Kaduna Central,Surgery,Infection,26.4,88,125,36,2,55094,4,0
+P0420,2026-10,42,Male,Jos Teaching,Internal Medicine,Asthma,29.7,136,118,74,8,170844,4,1
+P0421,2026-10,57,Male,Zonkwa General,Maternity,Asthma,27.6,132,131,62,0,32079,3,0
+P0422,2026-03,49,Male,Zonkwa General,Internal Medicine,Infection,27.3,148,188,85,6,144066,4,0
+P0423,2026-02,70,Female,Abuja Clinic,Internal Medicine,Diabetes,24.7,143,148,36,6,132644,4,1
+P0424,2026-06,47,Female,Abuja Clinic,Paediatrics,Infection,24.6,145,83,76,4,105416,3,0
+P0425,2026-07,46,Male,Jos Teaching,Paediatrics,Asthma,24.4,118,122,106,5,124367,4,0
+P0426,2026-11,7,Female,Kano Specialist,Surgery,Diabetes,24.7,108,114,65,0,17789,4,0
+P0427,2026-10,35,Female,Jos Teaching,Emergency,Hypertension,21.6,136,111,84,2,70562,4,0
+P0428,2026-05,35,Female,Jos Teaching,Paediatrics,Diabetes,30.5,112,115,104,6,142842,3,0
+P0429,2026-05,64,Male,Zonkwa General,Maternity,Hypertension,20.6,128,106,5,8,160872,4,0
+P0430,2026-08,44,Female,Abuja Clinic,Surgery,Diabetes,23.7,117,73,55,2,49584,4,0
+P0431,2026-05,45,Male,Kaduna Central,Paediatrics,Infection,25.4,139,138,112,1,41287,4,1
+P0432,2026-08,23,Male,Abuja Clinic,Paediatrics,Injury,29.4,96,121,22,9,188420,4,0
+P0433,2026-05,54,Male,Kaduna Central,Paediatrics,Hypertension,23.3,107,142,29,7,140947,2,0
+P0434,2026-04,21,Female,Abuja Clinic,Maternity,Hypertension,22.1,98,133,90,3,85029,3,1
+P0435,2026-12,39,Male,Jos Teaching,Paediatrics,Infection,29.5,130,112,48,5,103792,4,1
+P0436,2026-10,64,Male,Jos Teaching,Internal Medicine,Diabetes,24.8,123,145,89,3,88540,4,1
+P0437,2026-02,36,Female,Kaduna Central,Maternity,Infection,24.4,97,69,124,5,123132,4,0
+P0438,2026-10,21,Female,Abuja Clinic,Maternity,Maternal Care,30.8,117,151,115,4,86671,2,0
+P0439,2026-11,45,Male,Kano Specialist,Outpatient,Diabetes,26.7,93,132,80,0,16369,4,0
+P0440,2026-08,59,Female,Zonkwa General,Emergency,Hypertension,25.5,127,69,53,7,142875,4,0
+P0441,2026-05,49,Male,Zonkwa General,Paediatrics,Diabetes,24.0,123,117,102,6,120229,3,0
+P0442,2026-02,26,Female,Kano Specialist,Surgery,Pneumonia,24.0,92,111,68,4,105174,5,0
+P0443,2026-10,3,Male,Zonkwa General,Outpatient,Malaria,29.0,114,118,90,0,36451,3,0
+P0444,2026-06,40,Female,Zonkwa General,Surgery,Diabetes,26.1,106,151,114,2,73040,3,0
+P0445,2026-02,30,Female,Zonkwa General,Maternity,Hypertension,21.4,115,126,87,8,171353,4,0
+P0446,2026-03,44,Female,Abuja Clinic,Surgery,Diabetes,23.1,128,93,16,5,117274,4,1
+P0447,2026-11,47,Male,Abuja Clinic,Paediatrics,Diabetes,25.9,128,87,59,4,87928,3,0
+P0448,2026-04,26,Female,Abuja Clinic,Emergency,Infection,27.0,109,78,71,6,133069,4,1
+P0449,2026-01,2,Female,Kaduna Central,Surgery,Injury,20.5,103,95,6,4,93161,3,0
+P0450,2026-04,42,Female,Abuja Clinic,Paediatrics,Pneumonia,31.5,145,107,31,3,66213,5,0
+P0451,2026-03,66,Female,Abuja Clinic,Internal Medicine,Malaria,25.7,154,101,100,6,132137,3,0
+P0452,2026-09,16,Female,Kaduna Central,Internal Medicine,Injury,28.2,105,140,72,2,53667,5,0
+P0453,2026-03,19,Female,Kaduna Central,Maternity,Maternal Care,23.2,122,118,40,1,50697,5,0
+P0454,2026-12,50,Female,Kano Specialist,Outpatient,Pneumonia,18.7,114,88,6,0,32652,4,1
+P0455,2026-09,21,Male,Abuja Clinic,Surgery,Asthma,29.1,123,81,77,4,100540,3,0
+P0456,2026-05,54,Male,Kaduna Central,Internal Medicine,Pneumonia,22.1,140,79,130,6,123721,4,0
+P0457,2026-06,47,Female,Zonkwa General,Paediatrics,Pneumonia,18.7,116,72,154,2,74333,3,0
+P0458,2026-11,31,Female,Zonkwa General,Maternity,Maternal Care,22.1,94,79,74,0,28932,3,0
+P0459,2026-03,43,Female,Zonkwa General,Maternity,Asthma,25.6,140,93,130,4,90468,4,0
+P0460,2026-05,34,Female,Zonkwa General,Internal Medicine,Diabetes,21.4,116,105,57,4,89002,4,0
+P0461,2026-03,32,Female,Zonkwa General,Maternity,Maternal Care,22.4,113,79,139,1,42052,4,0
+P0462,2026-11,66,Male,Kano Specialist,Internal Medicine,Infection,34.9,181,79,67,0,29201,4,1
+P0463,2026-08,1,Male,Kaduna Central,Internal Medicine,Infection,27.0,100,86,55,0,20894,5,0
+P0464,2026-09,63,Female,Zonkwa General,Maternity,Malaria,27.2,164,136,26,0,25111,4,0
+P0465,2026-08,61,Female,Kano Specialist,Internal Medicine,Injury,30.3,165,97,89,2,50430,4,0
+P0466,2026-03,46,Male,Kano Specialist,Paediatrics,Diabetes,34.2,151,60,5,5,117793,5,0
+P0467,2026-03,44,Male,Kano Specialist,Surgery,Hypertension,30.5,122,113,67,2,69953,3,0
+P0468,2026-05,1,Female,Abuja Clinic,Outpatient,Asthma,20.9,94,94,95,0,36043,2,0
+P0469,2026-05,33,Female,Kano Specialist,Outpatient,Asthma,25.2,148,90,14,0,24678,4,0
+P0470,2026-10,60,Female,Kano Specialist,Emergency,Infection,21.4,134,97,63,0,18971,3,1
+P0471,2026-03,22,Female,Jos Teaching,Maternity,Malaria,26.5,107,130,76,4,94874,4,1
+P0472,2026-03,1,Male,Kano Specialist,Emergency,Asthma,29.8,85,102,5,3,81820,4,0
+P0473,2026-09,14,Male,Kano Specialist,Internal Medicine,Asthma,22.3,85,129,91,3,81529,4,0
+P0474,2026-12,1,Female,Zonkwa General,Emergency,Diabetes,30.3,85,114,77,0,28304,4,0
+P0475,2026-08,13,Female,Abuja Clinic,Paediatrics,Hypertension,26.8,117,134,68,3,84303,3,0
+P0476,2026-12,1,Female,Kano Specialist,Internal Medicine,Malaria,23.3,101,87,102,6,124187,4,0
+P0477,2026-10,89,Male,Kaduna Central,Internal Medicine,Hypertension,30.1,155,98,74,7,140856,4,1
+P0478,2026-03,42,Male,Kaduna Central,Internal Medicine,Hypertension,24.3,130,60,85,8,156358,5,0
+P0479,2026-01,23,Female,Kano Specialist,Maternity,Maternal Care,29.8,98,89,37,7,158935,5,0
+P0480,2026-03,43,Female,Kaduna Central,Internal Medicine,Pneumonia,28.4,155,85,11,4,83956,4,0
+P0481,2026-06,54,Male,Zonkwa General,Paediatrics,Pneumonia,18.6,137,79,101,0,30296,4,0
+P0482,2026-04,36,Male,Abuja Clinic,Emergency,Asthma,23.2,93,113,39,0,19082,5,0
+P0483,2026-02,36,Female,Kano Specialist,Paediatrics,Diabetes,31.7,130,105,33,0,22447,4,1
+P0484,2026-07,20,Female,Kano Specialist,Emergency,Pneumonia,14,88,114,82,3,74406,4,0
+P0485,2026-02,33,Female,Abuja Clinic,Maternity,Maternal Care,19.5,85,127,61,5,116734,4,0
+P0486,2026-06,43,Female,Kaduna Central,Emergency,Hypertension,35.7,133,126,85,6,139780,3,1
+P0487,2026-01,15,Male,Zonkwa General,Paediatrics,Asthma,22.3,91,97,97,5,105783,3,0
+P0488,2026-12,25,Male,Abuja Clinic,Paediatrics,Malaria,27.6,138,117,84,1,43472,4,0
+P0489,2026-07,60,Male,Jos Teaching,Emergency,Infection,21.3,108,68,47,5,119247,3,1
+P0490,2026-12,63,Male,Kano Specialist,Maternity,Malaria,23.9,137,104,81,1,49725,4,0
+P0491,2026-05,19,Female,Abuja Clinic,Maternity,Maternal Care,23.2,100,78,27,4,86643,4,0
+P0492,2026-07,54,Male,Abuja Clinic,Internal Medicine,Injury,25.5,128,148,5,0,18765,3,0
+P0493,2026-08,33,Female,Zonkwa General,Maternity,Maternal Care,17.3,109,68,105,1,32668,4,0
+P0494,2026-02,50,Male,Kaduna Central,Maternity,Asthma,20.3,138,94,73,7,155866,4,0
+P0495,2026-11,47,Female,Jos Teaching,Surgery,Infection,21.3,128,143,95,1,36356,4,0
+P0496,2026-08,25,Male,Jos Teaching,Internal Medicine,Diabetes,26.8,134,81,42,3,88000,4,0
+P0497,2026-06,32,Male,Kaduna Central,Surgery,Pneumonia,23.3,123,126,108,2,50431,4,0
+P0498,2026-01,13,Male,Zonkwa General,Maternity,Asthma,18.5,97,73,66,4,92815,3,0
+P0499,2026-01,43,Male,Kaduna Central,Paediatrics,Pneumonia,26.3,133,104,128,2,65040,3,0
+P0500,2026-11,39,Female,Jos Teaching,Maternity,Asthma,23.5,143,60,37,4,94485,5,0
+P0501,2026-05,27,Female,Kaduna Central,Outpatient,Hypertension,16.6,102,149,39,0,12517,4,0
+P0502,2026-05,47,Male,Jos Teaching,Maternity,Injury,27.6,104,128,55,4,90533,4,0
+P0503,2026-03,35,Female,Kaduna Central,Maternity,Maternal Care,23.8,97,122,135,2,72851,3,0
+P0504,2026-09,50,Female,Kaduna Central,Internal Medicine,Pneumonia,24.9,143,76,23,6,131416,3,0
+P0505,2026-03,6,Male,Kano Specialist,Maternity,Hypertension,31.4,138,99,44,8,174448,3,0
+P0506,2026-02,69,Male,Kano Specialist,Emergency,Hypertension,29.7,109,85,71,5,123727,3,0
+P0507,2026-08,32,Female,Jos Teaching,Maternity,Maternal Care,26.7,111,63,50,2,50459,4,0
+P0508,2026-10,38,Male,Jos Teaching,Maternity,Hypertension,27.6,132,99,6,2,54706,4,0
+P0509,2026-10,27,Female,Zonkwa General,Maternity,Maternal Care,27.7,124,137,94,8,156512,5,0
+P0510,2026-06,25,Female,Abuja Clinic,Emergency,Pneumonia,24.3,145,140,79,2,65747,4,1
+P0511,2026-05,60,Male,Abuja Clinic,Paediatrics,Hypertension,29.8,140,133,125,1,47192,3,1
+P0512,2026-04,51,Female,Zonkwa General,Surgery,Asthma,24.6,117,125,121,10,200976,4,0
+P0513,2026-12,18,Male,Kaduna Central,Emergency,Infection,30.0,127,133,46,0,23710,4,0
+P0514,2026-10,23,Female,Kaduna Central,Surgery,Malaria,23.4,122,181,5,9,171691,3,0
+P0515,2026-09,22,Female,Abuja Clinic,Maternity,Maternal Care,25.2,134,98,41,2,56754,4,0
+P0516,2026-12,30,Male,Jos Teaching,Internal Medicine,Injury,26.4,125,121,70,6,132893,3,0
+P0517,2026-03,30,Male,Kano Specialist,Surgery,Injury,34.0,139,107,124,3,88502,3,0
+P0518,2026-02,22,Female,Kaduna Central,Outpatient,Pneumonia,27.1,132,125,98,0,28137,4,0
+P0519,2026-03,42,Male,Abuja Clinic,Paediatrics,Hypertension,30.1,103,124,75,4,91938,3,0
+P0520,2026-06,12,Female,Kaduna Central,Surgery,Diabetes,22.4,100,105,71,0,33165,4,1
+P0521,2026-11,22,Female,Kaduna Central,Maternity,Maternal Care,29.9,123,106,26,2,46476,4,1
+P0522,2026-01,12,Male,Jos Teaching,Internal Medicine,Diabetes,15.8,99,95,45,1,45729,5,0
+P0523,2026-05,32,Male,Zonkwa General,Maternity,Pneumonia,33.8,122,168,101,5,123472,5,0
+P0524,2026-08,47,Male,Kano Specialist,Internal Medicine,Diabetes,28.1,125,120,49,4,97571,4,0
+P0525,2026-11,63,Female,Kano Specialist,Paediatrics,Diabetes,20.7,136,121,73,1,45150,4,0
+P0526,2026-11,10,Female,Abuja Clinic,Maternity,Injury,23.9,131,126,33,10,197467,3,0
+P0527,2026-06,35,Female,Kaduna Central,Surgery,Malaria,19.6,112,67,85,2,50079,2,0
+P0528,2026-12,38,Male,Zonkwa General,Outpatient,Injury,24.2,136,111,56,0,32203,3,0
+P0529,2026-07,5,Male,Zonkwa General,Outpatient,Diabetes,27.5,148,147,61,0,10631,5,0
+P0530,2026-12,35,Male,Abuja Clinic,Paediatrics,Infection,25.5,111,154,25,0,18917,4,0
+P0531,2026-09,43,Female,Kaduna Central,Emergency,Pneumonia,27.0,118,84,24,0,18820,4,1
+P0532,2026-01,39,Male,Kaduna Central,Emergency,Diabetes,22.5,140,73,27,4,100256,4,0
+P0533,2026-12,53,Male,Kano Specialist,Emergency,Malaria,32.0,156,92,80,0,20728,4,0
+P0534,2026-07,56,Male,Kaduna Central,Outpatient,Malaria,26.0,119,118,133,0,17151,4,0
+P0535,2026-09,1,Male,Abuja Clinic,Paediatrics,Malaria,25.3,117,143,28,4,103565,4,0
+P0536,2026-08,59,Male,Kano Specialist,Outpatient,Injury,33.2,134,100,14,0,13869,4,0
+P0537,2026-04,27,Female,Abuja Clinic,Internal Medicine,Diabetes,26.2,126,60,68,6,120261,4,0
+P0538,2026-07,55,Male,Zonkwa General,Maternity,Diabetes,25.0,146,60,77,3,72508,4,1
+P0539,2026-02,47,Male,Kano Specialist,Maternity,Malaria,25.7,107,150,23,5,113266,3,0
+P0540,2026-04,52,Female,Jos Teaching,Emergency,Hypertension,14.0,117,75,103,5,107265,3,0
+P0541,2026-01,8,Male,Kaduna Central,Internal Medicine,Diabetes,22.6,92,135,116,1,46161,4,0
+P0542,2026-07,25,Female,Kano Specialist,Maternity,Injury,29.5,105,145,98,6,124441,4,0
+P0543,2026-07,18,Female,Jos Teaching,Maternity,Maternal Care,17.8,113,83,23,5,104304,4,0
+P0544,2026-05,20,Female,Zonkwa General,Internal Medicine,Malaria,26.8,159,97,86,0,33750,3,0
+P0545,2026-10,1,Male,Kaduna Central,Maternity,Asthma,30.0,96,132,93,0,33085,3,0
+P0546,2026-03,21,Male,Kano Specialist,Outpatient,Hypertension,26.5,129,113,56,0,27960,3,0
+P0547,2026-05,36,Male,Kano Specialist,Surgery,Diabetes,26.9,156,117,38,3,80076,4,0
+P0548,2026-04,21,Female,Jos Teaching,Maternity,Maternal Care,31.2,127,134,85,3,84457,3,0
+P0549,2026-07,1,Female,Kano Specialist,Maternity,Asthma,21.2,85,60,47,2,53994,5,0
+P0550,2026-04,52,Female,Abuja Clinic,Maternity,Hypertension,27.9,145,100,73,2,59021,4,0
+P0551,2026-12,29,Male,Jos Teaching,Maternity,Infection,20.9,85,60,33,0,14656,4,0
+P0552,2026-09,45,Male,Jos Teaching,Outpatient,Hypertension,23.3,106,117,69,0,14651,3,0
+P0553,2026-03,26,Female,Jos Teaching,Maternity,Asthma,27.5,121,60,142,2,69000,4,0
+P0554,2026-01,1,Male,Zonkwa General,Maternity,Diabetes,30.0,117,85,88,5,120298,3,0
+P0555,2026-06,57,Male,Abuja Clinic,Paediatrics,Diabetes,25.4,113,76,74,0,31432,4,1
+P0556,2026-03,28,Female,Kano Specialist,Paediatrics,Malaria,21.0,144,81,60,0,29143,3,0
+P0557,2026-08,14,Male,Kaduna Central,Surgery,Hypertension,27.2,133,101,59,2,46971,4,0
+P0558,2026-09,70,Female,Kano Specialist,Emergency,Pneumonia,32.2,147,163,93,1,42886,3,1
+P0559,2026-03,26,Female,Abuja Clinic,Maternity,Diabetes,17.3,122,80,89,4,89545,4,0
+P0560,2026-07,37,Male,Zonkwa General,Paediatrics,Malaria,26.9,113,92,76,3,69708,3,1
+P0561,2026-05,46,Male,Kaduna Central,Emergency,Pneumonia,25.4,148,108,106,0,27471,4,1
+P0562,2026-09,31,Female,Zonkwa General,Paediatrics,Malaria,24.5,112,175,53,1,32234,4,0
+P0563,2026-09,56,Female,Jos Teaching,Internal Medicine,Pneumonia,25.5,122,89,59,3,64392,5,0
+P0564,2026-11,56,Male,Zonkwa General,Internal Medicine,Malaria,14.4,151,107,61,5,111955,4,0
+P0565,2026-07,27,Male,Zonkwa General,Emergency,Hypertension,23.6,130,113,78,1,45661,4,0
+P0566,2026-10,54,Male,Kano Specialist,Internal Medicine,Infection,24.0,125,143,54,5,122830,5,0
+P0567,2026-11,69,Male,Kaduna Central,Emergency,Diabetes,16.8,145,74,8,0,25970,4,0
+P0568,2026-12,30,Female,Kaduna Central,Maternity,Maternal Care,26.6,126,84,91,7,141728,2,0
+P0569,2026-12,48,Male,Zonkwa General,Emergency,Malaria,25.4,103,101,42,4,97861,3,1
+P0570,2026-05,43,Male,Jos Teaching,Internal Medicine,Pneumonia,24.7,170,108,54,2,62347,4,0
+P0571,2026-05,48,Female,Jos Teaching,Emergency,Diabetes,24.9,118,155,37,6,139696,3,1
+P0572,2026-06,87,Male,Jos Teaching,Internal Medicine,Infection,26.7,165,108,41,0,22972,4,1
+P0573,2026-04,66,Male,Kano Specialist,Paediatrics,Malaria,27.4,131,104,100,3,84737,4,0
+P0574,2026-11,58,Female,Abuja Clinic,Internal Medicine,Hypertension,14,127,73,58,4,98047,4,1
+P0575,2026-02,39,Male,Zonkwa General,Maternity,Hypertension,14,115,108,8,1,46621,4,0
+P0576,2026-12,30,Male,Kaduna Central,Surgery,Hypertension,25.8,154,96,12,7,138659,5,1
+P0577,2026-07,50,Female,Jos Teaching,Maternity,Injury,31.2,145,95,54,2,65806,4,1
+P0578,2026-01,44,Male,Abuja Clinic,Paediatrics,Injury,18.9,133,66,20,8,163554,4,0
+P0579,2026-03,33,Female,Kaduna Central,Surgery,Pneumonia,26.9,117,82,63,0,11964,4,0
+P0580,2026-10,53,Male,Kano Specialist,Surgery,Asthma,26.4,113,90,89,5,113645,5,0
+P0581,2026-11,33,Female,Zonkwa General,Emergency,Malaria,22.4,121,118,137,4,108150,3,0
+P0582,2026-01,37,Female,Jos Teaching,Maternity,Maternal Care,24.3,116,127,121,6,120961,3,0
+P0583,2026-01,15,Male,Zonkwa General,Surgery,Pneumonia,17.4,104,109,6,1,28656,5,0
+P0584,2026-04,22,Female,Abuja Clinic,Maternity,Pneumonia,29.5,95,68,5,8,157906,4,0
+P0585,2026-07,52,Female,Jos Teaching,Maternity,Pneumonia,25.4,132,139,5,7,137836,4,0
+P0586,2026-07,39,Female,Kano Specialist,Maternity,Maternal Care,27.6,134,140,79,0,13302,5,0
+P0587,2026-01,64,Female,Zonkwa General,Outpatient,Injury,23.7,120,66,86,0,30685,4,0
+P0588,2026-12,59,Female,Zonkwa General,Maternity,Malaria,22.5,120,123,94,0,27182,3,1
+P0589,2026-08,33,Female,Abuja Clinic,Maternity,Maternal Care,19.0,102,90,55,0,26413,3,0
+P0590,2026-07,42,Female,Zonkwa General,Outpatient,Pneumonia,21.9,123,104,101,0,24298,4,0
+P0591,2026-08,25,Female,Abuja Clinic,Maternity,Maternal Care,20.6,101,74,39,0,22089,4,0
+P0592,2026-05,20,Female,Kaduna Central,Maternity,Maternal Care,25.8,108,138,51,3,67264,4,0
+P0593,2026-12,26,Female,Zonkwa General,Maternity,Maternal Care,22.3,140,90,39,1,36116,2,0
+P0594,2026-07,54,Male,Abuja Clinic,Paediatrics,Malaria,25.2,111,111,66,2,70342,4,0
+P0595,2026-09,20,Female,Abuja Clinic,Maternity,Maternal Care,23.9,121,108,11,4,84993,5,1
+P0596,2026-09,25,Female,Kano Specialist,Maternity,Maternal Care,23.9,92,123,15,5,117833,5,0
+P0597,2026-04,42,Female,Kano Specialist,Outpatient,Injury,28.0,126,84,92,0,22455,3,0
+P0598,2026-07,29,Male,Zonkwa General,Emergency,Hypertension,23.7,107,120,22,5,106516,4,0
+P0599,2026-02,32,Male,Kano Specialist,Emergency,Malaria,30.3,140,164,47,4,95590,4,1
+P0600,2026-05,38,Female,Zonkwa General,Outpatient,Asthma,18.6,124,60,72,0,27345,4,0
+P0601,2026-08,17,Female,Zonkwa General,Emergency,Infection,29.2,122,125,25,7,136280,3,0
+P0602,2026-10,36,Male,Kano Specialist,Maternity,Injury,21.3,94,64,77,5,116082,3,0
+P0603,2026-12,56,Female,Kaduna Central,Paediatrics,Pneumonia,27.0,127,134,35,3,70519,4,0
+P0604,2026-04,54,Female,Kaduna Central,Maternity,Hypertension,22.5,99,98,47,4,97024,5,0
+P0605,2026-12,42,Male,Kano Specialist,Paediatrics,Injury,27.8,114,124,66,5,115757,4,0
+P0606,2026-10,59,Female,Abuja Clinic,Internal Medicine,Diabetes,27.4,122,113,100,7,147638,4,1
+P0607,2026-12,59,Female,Kaduna Central,Emergency,Asthma,27.4,147,111,74,2,67760,3,1
+P0608,2026-04,48,Female,Kano Specialist,Paediatrics,Infection,19.0,121,93,73,0,18736,4,0
+P0609,2026-12,41,Female,Kano Specialist,Emergency,Pneumonia,24.3,117,115,60,5,114021,3,1
+P0610,2026-02,3,Male,Zonkwa General,Surgery,Pneumonia,24.4,118,92,42,4,87369,5,0
+P0611,2026-07,40,Female,Zonkwa General,Paediatrics,Infection,26.2,147,100,113,8,176143,4,0
+P0612,2026-06,38,Female,Kaduna Central,Maternity,Maternal Care,25.0,114,65,118,2,73679,4,0
+P0613,2026-01,26,Male,Kano Specialist,Emergency,Malaria,20.4,97,66,98,3,86116,5,0
+P0614,2026-03,38,Female,Abuja Clinic,Internal Medicine,Pneumonia,22.7,115,93,44,4,102798,5,0
+P0615,2026-05,48,Male,Kano Specialist,Internal Medicine,Diabetes,23.9,148,105,22,7,142384,4,0
+P0616,2026-12,47,Female,Jos Teaching,Outpatient,Malaria,21.7,142,75,65,0,23100,5,0
+P0617,2026-03,26,Female,Abuja Clinic,Emergency,Hypertension,24.6,120,101,147,3,87299,2,1
+P0618,2026-07,27,Female,Jos Teaching,Outpatient,Hypertension,20.5,119,105,84,0,19518,3,0
+P0619,2026-07,61,Female,Abuja Clinic,Maternity,Hypertension,29.0,133,90,92,0,27474,4,0
+P0620,2026-05,56,Female,Jos Teaching,Maternity,Diabetes,25.5,122,100,43,4,101578,3,0
+P0621,2026-07,40,Male,Zonkwa General,Outpatient,Pneumonia,33.9,134,119,31,0,22171,5,0
+P0622,2026-07,34,Male,Jos Teaching,Maternity,Hypertension,23.9,121,127,48,1,52547,4,0
+P0623,2026-01,34,Male,Kano Specialist,Internal Medicine,Malaria,19.7,92,60,62,1,40322,3,0
+P0624,2026-02,17,Female,Jos Teaching,Maternity,Infection,27.4,111,110,110,2,69515,3,0
+P0625,2026-09,33,Female,Zonkwa General,Surgery,Injury,20.7,122,121,50,0,22543,3,0
+P0626,2026-08,22,Female,Jos Teaching,Maternity,Maternal Care,24.6,124,103,10,5,100688,4,1
+P0627,2026-03,40,Male,Kano Specialist,Internal Medicine,Injury,20.4,124,119,58,1,31932,3,0
+P0628,2026-08,48,Female,Kaduna Central,Outpatient,Diabetes,26.1,118,163,57,0,30741,5,0
+P0629,2026-01,55,Female,Kaduna Central,Maternity,Injury,26.2,136,127,69,0,35394,4,1
+P0630,2026-08,65,Female,Zonkwa General,Emergency,Malaria,23.2,119,125,91,3,76683,3,0
+P0631,2026-12,39,Female,Zonkwa General,Maternity,Maternal Care,20.0,129,151,54,3,68710,4,0
+P0632,2026-04,32,Female,Zonkwa General,Maternity,Maternal Care,25.4,102,78,29,3,84068,5,1
+P0633,2026-02,28,Female,Kano Specialist,Internal Medicine,Malaria,32.2,120,110,42,0,25281,4,0
+P0634,2026-12,75,Female,Abuja Clinic,Internal Medicine,Asthma,24.3,119,76,113,0,16709,3,0
+P0635,2026-11,38,Male,Abuja Clinic,Outpatient,Hypertension,19.4,117,94,86,0,14896,3,0
+P0636,2026-09,49,Female,Abuja Clinic,Maternity,Asthma,25.6,140,60,76,4,99160,4,0
+P0637,2026-07,62,Female,Jos Teaching,Surgery,Hypertension,28.7,128,90,53,0,28532,5,0
+P0638,2026-04,33,Female,Kano Specialist,Outpatient,Hypertension,24.4,126,83,104,0,15964,3,0
+P0639,2026-11,33,Male,Jos Teaching,Paediatrics,Malaria,22.8,136,110,97,0,16018,4,0
+P0640,2026-04,12,Female,Abuja Clinic,Emergency,Malaria,24.2,90,95,116,8,171575,4,0
+P0641,2026-04,50,Female,Kano Specialist,Surgery,Asthma,18.1,119,83,132,0,36353,3,0
+P0642,2026-08,44,Male,Zonkwa General,Outpatient,Pneumonia,24.7,123,95,79,0,20960,3,0
+P0643,2026-07,65,Female,Jos Teaching,Emergency,Injury,24.4,122,139,123,3,90734,3,1
+P0644,2026-05,66,Female,Jos Teaching,Internal Medicine,Injury,28.3,148,125,5,9,175563,5,0
+P0645,2026-12,19,Male,Zonkwa General,Maternity,Pneumonia,22.7,115,145,64,3,67900,3,0
+P0646,2026-11,1,Female,Abuja Clinic,Paediatrics,Diabetes,26.8,102,125,61,10,204655,4,0
+P0647,2026-11,64,Male,Kaduna Central,Outpatient,Hypertension,23.8,134,134,31,0,31908,2,0
+P0648,2026-02,66,Female,Abuja Clinic,Paediatrics,Asthma,24.6,123,81,82,3,87194,4,0
+P0649,2026-12,30,Male,Kaduna Central,Maternity,Diabetes,14,152,76,36,5,117053,4,0
+P0650,2026-11,51,Female,Jos Teaching,Paediatrics,Infection,32.6,165,141,5,2,68873,4,1
+P0651,2026-10,64,Female,Jos Teaching,Outpatient,Diabetes,29.9,141,111,74,0,16242,4,1
+P0652,2026-09,45,Female,Kaduna Central,Emergency,Asthma,21.3,136,60,104,5,111774,4,0
+P0653,2026-04,37,Female,Kano Specialist,Maternity,Maternal Care,20.9,105,92,117,6,125322,3,1
+P0654,2026-11,72,Female,Jos Teaching,Surgery,Pneumonia,22.0,128,95,28,1,40229,4,0
+P0655,2026-04,1,Male,Zonkwa General,Internal Medicine,Pneumonia,28.0,130,130,119,3,85229,3,0
+P0656,2026-07,31,Female,Zonkwa General,Maternity,Maternal Care,16.6,136,88,92,0,32657,3,1
+P0657,2026-02,73,Male,Zonkwa General,Outpatient,Asthma,30.2,161,117,98,0,15966,4,0
+P0658,2026-10,51,Male,Abuja Clinic,Surgery,Hypertension,31.5,111,110,94,1,31331,4,1
+P0659,2026-03,78,Male,Kano Specialist,Outpatient,Injury,22.7,140,133,67,0,15355,3,0
+P0660,2026-05,59,Female,Kano Specialist,Internal Medicine,Pneumonia,23.0,115,71,74,1,42977,4,1
+P0661,2026-12,8,Female,Kaduna Central,Maternity,Asthma,24.1,94,116,77,4,86148,4,0
+P0662,2026-11,43,Male,Abuja Clinic,Surgery,Malaria,29.6,126,68,61,0,33308,4,0
+P0663,2026-09,40,Female,Kaduna Central,Internal Medicine,Injury,25.5,115,61,67,7,138067,2,0
+P0664,2026-11,22,Female,Kaduna Central,Maternity,Maternal Care,14,97,60,80,2,64865,4,0
+P0665,2026-05,60,Male,Abuja Clinic,Maternity,Asthma,17.8,124,92,41,1,48708,2,0
+P0666,2026-03,34,Male,Abuja Clinic,Surgery,Malaria,21.2,132,85,93,8,156010,4,0
+P0667,2026-05,55,Female,Jos Teaching,Surgery,Diabetes,28.1,104,144,124,3,79915,3,1
+P0668,2026-12,50,Female,Kano Specialist,Surgery,Hypertension,31.6,134,103,72,3,71091,4,1
+P0669,2026-05,35,Male,Kano Specialist,Internal Medicine,Malaria,27.4,129,125,13,3,78545,3,1
+P0670,2026-11,27,Female,Abuja Clinic,Maternity,Injury,32.7,155,124,47,3,86106,4,0
+P0671,2026-12,47,Female,Abuja Clinic,Paediatrics,Asthma,20.8,120,107,21,4,89014,4,0
+P0672,2026-10,47,Male,Zonkwa General,Internal Medicine,Injury,27.2,152,125,14,1,31433,4,0
+P0673,2026-07,39,Female,Zonkwa General,Maternity,Diabetes,27.4,105,127,74,3,87902,3,0
+P0674,2026-07,27,Male,Abuja Clinic,Paediatrics,Malaria,18.5,107,84,91,3,67198,4,0
+P0675,2026-08,38,Male,Kano Specialist,Outpatient,Infection,25.1,118,142,40,0,19573,4,0
+P0676,2026-04,41,Female,Kano Specialist,Maternity,Maternal Care,29.3,132,79,29,6,120018,4,0
+P0677,2026-08,31,Female,Jos Teaching,Emergency,Pneumonia,26.7,136,162,113,1,37139,3,0
+P0678,2026-06,27,Female,Abuja Clinic,Outpatient,Asthma,24.5,136,74,90,0,26295,3,0
+P0679,2026-05,31,Male,Abuja Clinic,Emergency,Injury,23.4,85,91,70,2,51024,3,0
+P0680,2026-09,83,Female,Zonkwa General,Internal Medicine,Injury,19.5,138,82,63,0,23655,4,0
+P0681,2026-09,27,Female,Jos Teaching,Outpatient,Pneumonia,23.1,112,99,102,0,29285,3,0
+P0682,2026-03,35,Male,Kano Specialist,Internal Medicine,Hypertension,33.8,133,130,65,4,91701,4,0
+P0683,2026-12,31,Female,Zonkwa General,Internal Medicine,Pneumonia,24.8,118,82,104,2,56812,4,0
+P0684,2026-01,34,Male,Kaduna Central,Maternity,Malaria,20.5,119,78,86,3,84552,5,0
+P0685,2026-03,57,Male,Kano Specialist,Internal Medicine,Pneumonia,26.3,122,103,110,4,108314,2,0
+P0686,2026-12,35,Male,Abuja Clinic,Emergency,Diabetes,20.7,86,109,85,6,128642,4,1
+P0687,2026-09,39,Female,Jos Teaching,Paediatrics,Pneumonia,26.6,127,110,141,4,110230,3,1
+P0688,2026-04,47,Male,Kaduna Central,Paediatrics,Hypertension,19.3,132,60,58,2,55090,4,0
+P0689,2026-08,40,Female,Kaduna Central,Maternity,Maternal Care,27.1,129,112,5,4,82030,4,1
+P0690,2026-01,23,Female,Kaduna Central,Emergency,Hypertension,24.0,106,99,92,1,30466,4,0
+P0691,2026-02,56,Male,Kano Specialist,Internal Medicine,Pneumonia,31.0,126,99,13,5,107754,4,1
+P0692,2026-11,21,Female,Kaduna Central,Maternity,Malaria,29.9,111,104,18,2,66585,4,0
+P0693,2026-01,13,Male,Kaduna Central,Maternity,Asthma,30.7,104,163,38,3,68390,4,0
+P0694,2026-03,39,Female,Abuja Clinic,Paediatrics,Infection,22.5,122,87,14,5,102739,4,1
+P0695,2026-04,55,Male,Abuja Clinic,Paediatrics,Infection,23.4,113,108,34,4,99360,3,0
+P0696,2026-02,14,Female,Kaduna Central,Paediatrics,Injury,25.1,85,97,74,1,29053,4,0
+P0697,2026-05,73,Male,Abuja Clinic,Surgery,Diabetes,26.4,138,75,120,6,138871,3,0
+P0698,2026-12,79,Female,Zonkwa General,Outpatient,Malaria,23.2,140,87,58,0,24236,4,1
+P0699,2026-10,17,Female,Jos Teaching,Paediatrics,Diabetes,30.0,132,120,77,3,78727,4,0
+P0700,2026-01,47,Female,Jos Teaching,Internal Medicine,Asthma,17.9,122,60,82,4,84332,4,0
+P0701,2026-10,28,Female,Abuja Clinic,Emergency,Injury,23.3,101,60,5,1,49444,4,0
+P0702,2026-12,81,Male,Jos Teaching,Emergency,Injury,27.3,145,118,112,3,86307,4,0
+P0703,2026-04,57,Male,Kano Specialist,Paediatrics,Injury,18.1,127,76,81,0,14660,5,0
+P0704,2026-04,50,Male,Zonkwa General,Emergency,Asthma,26.1,135,108,70,4,83860,4,0
+P0705,2026-05,38,Female,Abuja Clinic,Surgery,Malaria,26.9,131,112,29,10,205551,4,0
+P0706,2026-08,31,Female,Kaduna Central,Maternity,Maternal Care,29.2,112,65,64,7,137785,4,0
+P0707,2026-03,35,Male,Kaduna Central,Emergency,Pneumonia,27.5,145,76,31,0,25677,3,0
+P0708,2026-04,27,Female,Zonkwa General,Maternity,Maternal Care,19.3,133,60,95,3,85686,3,0
+P0709,2026-02,47,Male,Kaduna Central,Emergency,Diabetes,26.2,129,83,107,0,27183,3,0
+P0710,2026-08,29,Female,Kano Specialist,Maternity,Maternal Care,27.4,125,112,38,1,32122,4,0
+P0711,2026-06,85,Male,Kano Specialist,Emergency,Asthma,20.6,114,128,80,2,67667,4,1
+P0712,2026-12,32,Male,Abuja Clinic,Surgery,Asthma,34.9,96,199,90,7,137860,4,0
+P0713,2026-06,43,Male,Jos Teaching,Outpatient,Injury,26.8,133,92,101,0,33092,3,0
+P0714,2026-06,3,Female,Zonkwa General,Emergency,Hypertension,23.2,133,70,67,1,39900,5,1
+P0715,2026-10,37,Male,Kano Specialist,Emergency,Infection,27.5,126,70,74,3,67004,4,0
+P0716,2026-05,54,Male,Zonkwa General,Paediatrics,Malaria,23.3,128,107,66,0,13379,4,0
+P0717,2026-06,49,Female,Abuja Clinic,Maternity,Injury,18.4,115,88,130,8,166928,4,0
+P0718,2026-01,47,Male,Abuja Clinic,Paediatrics,Diabetes,28.6,147,105,103,1,49686,4,0
+P0719,2026-07,66,Female,Kano Specialist,Maternity,Malaria,27.9,153,144,120,8,180467,5,1
+P0720,2026-03,58,Female,Abuja Clinic,Internal Medicine,Hypertension,25.1,157,115,85,7,144482,3,0
+P0721,2026-07,76,Female,Kano Specialist,Maternity,Malaria,23.8,152,108,48,0,21461,4,1
+P0722,2026-07,47,Male,Zonkwa General,Emergency,Infection,20.8,112,104,28,1,48733,4,1
+P0723,2026-08,19,Male,Jos Teaching,Internal Medicine,Hypertension,33.1,121,153,95,1,50241,3,0
+P0724,2026-09,45,Male,Jos Teaching,Surgery,Malaria,24.1,108,60,79,7,143568,5,0
+P0725,2026-07,1,Male,Abuja Clinic,Paediatrics,Injury,29.4,109,117,93,4,83856,3,0
+P0726,2026-07,34,Female,Zonkwa General,Maternity,Maternal Care,22.3,125,65,19,8,165584,4,0
+P0727,2026-04,63,Female,Abuja Clinic,Surgery,Diabetes,29.2,133,109,29,2,49299,4,1
+P0728,2026-11,11,Male,Kano Specialist,Internal Medicine,Diabetes,24.8,118,98,96,4,88855,5,0
+P0729,2026-04,43,Female,Abuja Clinic,Surgery,Malaria,24.9,115,66,79,2,64704,4,0
+P0730,2026-02,54,Male,Kaduna Central,Maternity,Asthma,18.9,130,100,165,4,106126,4,1
+P0731,2026-08,45,Male,Kaduna Central,Outpatient,Hypertension,20.7,120,111,35,0,22957,5,0
+P0732,2026-05,59,Female,Abuja Clinic,Outpatient,Injury,29.9,123,98,71,0,16694,3,1
+P0733,2026-10,33,Female,Kano Specialist,Maternity,Maternal Care,31.1,126,151,66,3,65394,4,1
+P0734,2026-03,6,Female,Kaduna Central,Maternity,Pneumonia,24.1,113,106,111,5,118220,4,0
+P0735,2026-05,45,Male,Abuja Clinic,Paediatrics,Injury,20.5,118,102,85,1,32771,2,0
+P0736,2026-06,9,Male,Zonkwa General,Outpatient,Infection,21.1,86,109,42,0,29579,4,0
+P0737,2026-05,28,Male,Kaduna Central,Maternity,Infection,27.0,121,115,18,3,83858,5,0
+P0738,2026-03,30,Male,Kaduna Central,Emergency,Diabetes,26.7,104,116,89,4,87567,4,0
+P0739,2026-02,25,Female,Abuja Clinic,Maternity,Maternal Care,25.4,101,95,30,1,50670,3,0
+P0740,2026-07,13,Female,Abuja Clinic,Surgery,Injury,23.4,120,118,124,0,27796,4,0
+P0741,2026-08,46,Male,Jos Teaching,Outpatient,Malaria,28.5,125,151,129,0,26359,2,0
+P0742,2026-06,60,Female,Kaduna Central,Maternity,Hypertension,26.3,104,117,39,4,94678,5,0
+P0743,2026-10,53,Male,Kaduna Central,Surgery,Injury,21.1,168,60,67,7,144020,3,1
+P0744,2026-09,40,Female,Abuja Clinic,Maternity,Pneumonia,25.2,128,121,92,2,70232,4,0
+P0745,2026-03,27,Female,Kaduna Central,Emergency,Asthma,28.6,127,73,23,3,66848,4,0
+P0746,2026-05,64,Male,Abuja Clinic,Internal Medicine,Hypertension,31.4,130,114,24,3,86908,4,1
+P0747,2026-08,35,Female,Kaduna Central,Maternity,Maternal Care,26.7,112,75,10,3,62830,4,1
+P0748,2026-06,27,Male,Abuja Clinic,Outpatient,Hypertension,20.6,95,139,68,0,20937,3,0
+P0749,2026-04,30,Female,Zonkwa General,Maternity,Maternal Care,18.7,142,83,5,3,76063,4,1
+P0750,2026-01,51,Female,Abuja Clinic,Outpatient,Hypertension,24.9,116,118,51,0,27436,3,0
+P0751,2026-11,42,Female,Abuja Clinic,Maternity,Pneumonia,28.1,143,101,64,3,78407,4,0
+P0752,2026-02,42,Female,Kano Specialist,Surgery,Infection,27.7,119,108,90,4,85341,4,1
+P0753,2026-12,22,Female,Jos Teaching,Emergency,Hypertension,23.5,144,93,31,2,51980,4,0
+P0754,2026-08,44,Male,Jos Teaching,Internal Medicine,Asthma,27.7,127,98,10,3,84942,4,0
+P0755,2026-02,32,Female,Zonkwa General,Maternity,Maternal Care,25.5,121,81,70,4,107712,4,0
+P0756,2026-11,53,Male,Kaduna Central,Surgery,Infection,20.2,136,72,71,3,72320,3,0
+P0757,2026-05,36,Female,Kaduna Central,Emergency,Asthma,26.4,109,81,66,0,11084,4,0
+P0758,2026-07,45,Male,Jos Teaching,Surgery,Infection,21.6,139,125,64,2,68166,5,0
+P0759,2026-11,37,Female,Jos Teaching,Outpatient,Injury,20.3,136,119,146,0,22815,4,1
+P0760,2026-04,18,Male,Zonkwa General,Surgery,Asthma,28.5,108,93,105,5,119241,3,1
+P0761,2026-11,27,Female,Abuja Clinic,Maternity,Maternal Care,16.9,108,91,82,2,56775,3,0
+P0762,2026-05,18,Male,Kano Specialist,Paediatrics,Hypertension,25.2,109,127,72,2,58422,4,1
+P0763,2026-02,37,Male,Kano Specialist,Outpatient,Asthma,24.9,125,72,108,0,16994,3,0
+P0764,2026-07,50,Female,Zonkwa General,Maternity,Malaria,24.9,113,109,83,0,14535,5,0
+P0765,2026-04,11,Male,Jos Teaching,Outpatient,Injury,23.3,93,64,39,0,23201,3,0
+P0766,2026-06,32,Female,Jos Teaching,Maternity,Infection,20.8,109,117,38,5,121971,5,0
+P0767,2026-02,33,Male,Abuja Clinic,Paediatrics,Injury,20.1,85,110,123,4,105079,5,0
+P0768,2026-08,19,Male,Jos Teaching,Outpatient,Asthma,33.2,132,150,102,0,29054,3,0
+P0769,2026-11,37,Female,Kaduna Central,Maternity,Maternal Care,28.1,132,86,68,7,160213,4,0
+P0770,2026-05,50,Female,Abuja Clinic,Surgery,Diabetes,26.0,133,148,82,1,29491,4,0
+P0771,2026-09,13,Female,Kaduna Central,Emergency,Malaria,30.3,142,94,61,3,66263,4,0
+P0772,2026-07,52,Male,Zonkwa General,Outpatient,Asthma,23.3,137,63,95,0,12509,3,1
+P0773,2026-08,51,Female,Jos Teaching,Outpatient,Pneumonia,32.6,124,123,21,0,17857,3,1
+P0774,2026-10,15,Female,Abuja Clinic,Paediatrics,Injury,29.4,123,132,90,5,122738,3,0
+P0775,2026-09,15,Male,Kano Specialist,Emergency,Diabetes,17.9,107,77,162,0,37621,4,0
+P0776,2026-05,38,Female,Zonkwa General,Maternity,Maternal Care,24.2,118,78,51,0,31615,4,0
+P0777,2026-10,55,Male,Abuja Clinic,Paediatrics,Diabetes,15.8,102,92,22,5,119113,5,0
+P0778,2026-04,41,Female,Zonkwa General,Internal Medicine,Pneumonia,23.5,127,109,101,2,72047,4,0
+P0779,2026-06,29,Female,Abuja Clinic,Internal Medicine,Injury,26.4,116,107,74,3,65925,3,0
+P0780,2026-12,52,Male,Zonkwa General,Paediatrics,Pneumonia,23.2,133,132,54,1,45478,4,1
+P0781,2026-06,26,Female,Kaduna Central,Internal Medicine,Pneumonia,27.4,120,158,66,0,34559,3,0
+P0782,2026-02,67,Male,Zonkwa General,Outpatient,Infection,23.1,119,101,120,0,33295,3,0
+P0783,2026-01,32,Female,Jos Teaching,Outpatient,Asthma,26.2,135,126,106,0,21739,4,0
+P0784,2026-09,50,Male,Zonkwa General,Emergency,Asthma,23.4,144,118,113,0,32791,5,1
+P0785,2026-04,48,Female,Abuja Clinic,Surgery,Asthma,24.3,122,87,76,4,107087,4,0
+P0786,2026-01,22,Female,Abuja Clinic,Outpatient,Hypertension,31.6,128,84,13,0,10838,3,0
+P0787,2026-11,62,Female,Abuja Clinic,Surgery,Diabetes,23.1,131,109,105,4,99849,3,0
+P0788,2026-09,72,Female,Kaduna Central,Emergency,Malaria,26.2,111,60,50,1,40685,3,1
+P0789,2026-06,40,Male,Abuja Clinic,Internal Medicine,Diabetes,18.1,120,100,8,0,22624,5,0
+P0790,2026-12,31,Female,Kaduna Central,Surgery,Pneumonia,18.6,124,104,24,7,136823,4,0
+P0791,2026-07,29,Female,Kaduna Central,Maternity,Maternal Care,26.1,91,71,83,3,69330,4,0
+P0792,2026-05,31,Female,Kano Specialist,Paediatrics,Pneumonia,21.4,118,74,97,4,101621,3,0
+P0793,2026-04,31,Male,Jos Teaching,Internal Medicine,Infection,25.0,116,123,127,8,175199,4,0
+P0794,2026-07,55,Female,Zonkwa General,Emergency,Infection,22.1,112,123,92,5,104448,4,1
+P0795,2026-07,72,Male,Kaduna Central,Paediatrics,Injury,28.2,139,116,71,5,122480,4,0
+P0796,2026-07,26,Female,Jos Teaching,Maternity,Maternal Care,27.2,98,110,33,4,105418,3,0
+P0797,2026-07,38,Male,Kano Specialist,Internal Medicine,Infection,16.8,89,109,68,1,36526,4,0
+P0798,2026-10,40,Male,Zonkwa General,Emergency,Asthma,22.6,133,80,42,1,37736,3,1
+P0799,2026-11,22,Male,Abuja Clinic,Outpatient,Infection,23.3,114,102,97,0,19018,4,0
+P0800,2026-08,20,Female,Jos Teaching,Maternity,Maternal Care,28.2,105,119,71,1,49494,4,0
+P0801,2026-09,72,Female,Kaduna Central,Outpatient,Malaria,27.1,158,86,76,0,13032,5,0
+P0802,2026-06,20,Male,Kano Specialist,Emergency,Malaria,21.6,100,125,82,1,51595,4,0
+P0803,2026-08,37,Female,Kaduna Central,Maternity,Maternal Care,28.2,128,86,22,5,108515,4,0
+P0804,2026-12,30,Female,Zonkwa General,Maternity,Malaria,27.4,127,92,116,3,73680,2,0
+P0805,2026-11,19,Female,Kaduna Central,Paediatrics,Hypertension,29.1,165,90,5,0,21899,4,0
+P0806,2026-06,35,Female,Abuja Clinic,Surgery,Infection,23.8,128,60,29,1,37475,5,0
+P0807,2026-10,20,Female,Abuja Clinic,Maternity,Maternal Care,22.8,99,127,108,1,44044,4,0
+P0808,2026-07,73,Female,Zonkwa General,Surgery,Injury,21.9,114,60,26,2,49902,4,0
+P0809,2026-08,14,Female,Abuja Clinic,Outpatient,Malaria,22.1,114,124,70,0,14941,3,0
+P0810,2026-06,62,Female,Zonkwa General,Internal Medicine,Hypertension,18.8,148,134,131,0,36076,2,1
+P0811,2026-08,27,Female,Kano Specialist,Maternity,Hypertension,26.4,118,105,32,1,41556,4,0
+P0812,2026-08,32,Female,Zonkwa General,Internal Medicine,Hypertension,30.0,126,117,21,1,41211,5,0
+P0813,2026-05,65,Male,Zonkwa General,Emergency,Asthma,23.6,134,68,60,0,20839,4,1
+P0814,2026-05,40,Female,Zonkwa General,Internal Medicine,Injury,14,89,78,53,2,55552,4,0
+P0815,2026-01,58,Female,Kano Specialist,Maternity,Hypertension,30.9,128,128,83,5,102622,3,0
+P0816,2026-08,60,Female,Abuja Clinic,Emergency,Malaria,23.6,122,118,99,2,62831,4,0
+P0817,2026-02,46,Female,Abuja Clinic,Paediatrics,Infection,24.3,157,148,62,5,107768,4,0
+P0818,2026-12,35,Male,Abuja Clinic,Maternity,Hypertension,21.0,111,73,98,2,58324,4,0
+P0819,2026-03,60,Female,Kaduna Central,Internal Medicine,Pneumonia,27.9,148,150,46,3,73100,4,0
+P0820,2026-01,56,Female,Zonkwa General,Surgery,Malaria,29.7,119,127,22,0,17500,3,0
+P0821,2026-08,20,Female,Kano Specialist,Internal Medicine,Infection,14.0,92,121,18,6,129571,3,0
+P0822,2026-08,18,Male,Zonkwa General,Emergency,Hypertension,21.8,141,84,68,0,32426,3,0
+P0823,2026-11,40,Female,Kaduna Central,Maternity,Maternal Care,23.1,125,140,19,5,108293,3,0
+P0824,2026-05,26,Female,Jos Teaching,Maternity,Maternal Care,28.1,112,85,78,1,37912,3,0
+P0825,2026-10,39,Female,Abuja Clinic,Maternity,Injury,26.6,156,60,51,8,173863,5,0
+P0826,2026-06,29,Female,Kaduna Central,Maternity,Maternal Care,22.3,116,64,41,1,32784,4,0
+P0827,2026-09,28,Female,Zonkwa General,Maternity,Maternal Care,20.1,121,95,70,5,113839,3,0
+P0828,2026-07,39,Male,Kaduna Central,Maternity,Pneumonia,23.7,104,70,121,4,89138,4,0
+P0829,2026-07,2,Female,Kaduna Central,Emergency,Injury,32.4,116,60,44,6,137607,4,0
+P0830,2026-08,59,Male,Kaduna Central,Surgery,Asthma,18.9,123,111,60,7,150474,5,0
+P0831,2026-08,65,Male,Kano Specialist,Paediatrics,Pneumonia,14.5,156,74,5,3,63015,3,1
+P0832,2026-02,26,Male,Jos Teaching,Paediatrics,Hypertension,27.0,109,89,99,0,18765,4,0
+P0833,2026-05,21,Female,Zonkwa General,Emergency,Injury,21.2,96,91,20,3,87065,5,0
+P0834,2026-08,32,Male,Jos Teaching,Internal Medicine,Injury,27.2,130,93,76,6,129296,4,0
+P0835,2026-02,34,Male,Abuja Clinic,Internal Medicine,Hypertension,29.2,117,126,73,6,133259,4,0
+P0836,2026-02,44,Male,Zonkwa General,Paediatrics,Infection,23.4,143,145,60,3,74041,4,0
+P0837,2026-09,36,Female,Kano Specialist,Maternity,Maternal Care,23.5,112,83,61,0,25910,3,0
+P0838,2026-01,1,Female,Jos Teaching,Outpatient,Infection,27.4,122,111,72,0,17029,4,0
+P0839,2026-04,40,Male,Kaduna Central,Maternity,Malaria,26.9,110,82,110,4,84862,4,0
+P0840,2026-02,37,Female,Kano Specialist,Maternity,Maternal Care,26.1,85,70,46,4,91014,5,0
+P0841,2026-12,48,Female,Jos Teaching,Surgery,Injury,30.2,119,157,41,2,67545,4,0
+P0842,2026-01,30,Female,Zonkwa General,Outpatient,Hypertension,30.6,115,135,96,0,13550,4,0
+P0843,2026-05,27,Female,Abuja Clinic,Maternity,Maternal Care,22.8,113,75,52,1,38466,4,0
+P0844,2026-11,1,Female,Kano Specialist,Outpatient,Diabetes,23.2,112,71,5,0,22467,4,0
+P0845,2026-07,31,Male,Kano Specialist,Paediatrics,Injury,22.7,120,135,147,3,92378,4,0
+P0846,2026-05,37,Male,Zonkwa General,Surgery,Malaria,21.6,110,151,23,3,71929,4,1
+P0847,2026-08,25,Male,Kaduna Central,Maternity,Malaria,21.5,135,60,114,3,91133,4,0
+P0848,2026-02,15,Female,Kano Specialist,Emergency,Malaria,19.6,87,89,44,4,102648,4,1
+P0849,2026-03,33,Male,Jos Teaching,Outpatient,Malaria,21.2,103,133,125,0,32229,3,0
+P0850,2026-09,34,Female,Abuja Clinic,Internal Medicine,Injury,20.8,127,61,124,5,111697,4,0
+P0851,2026-06,48,Male,Zonkwa General,Surgery,Injury,28.5,154,113,62,3,87296,4,0
+P0852,2026-03,75,Female,Kaduna Central,Emergency,Diabetes,30.3,145,97,5,0,15327,4,0
+P0853,2026-04,21,Female,Zonkwa General,Maternity,Diabetes,23.4,126,96,92,1,36208,3,0
+P0854,2026-11,45,Male,Kaduna Central,Maternity,Infection,28.4,120,132,70,0,16386,5,0
+P0855,2026-05,46,Male,Jos Teaching,Outpatient,Pneumonia,29.8,131,88,22,0,31806,5,1
+P0856,2026-03,33,Male,Jos Teaching,Emergency,Pneumonia,24.7,137,117,68,2,57303,3,0
+P0857,2026-03,18,Female,Kaduna Central,Maternity,Maternal Care,28.2,125,138,25,8,163036,5,0
+P0858,2026-10,58,Female,Jos Teaching,Paediatrics,Infection,19.2,111,89,25,3,85234,5,1
+P0859,2026-03,33,Female,Kaduna Central,Surgery,Injury,25.7,109,116,23,1,36769,5,0
+P0860,2026-06,5,Female,Zonkwa General,Surgery,Diabetes,20.9,85,108,70,3,70217,3,0
+P0861,2026-04,10,Female,Kano Specialist,Outpatient,Asthma,26.6,120,118,69,0,28957,4,0
+P0862,2026-11,48,Male,Kano Specialist,Outpatient,Hypertension,21.4,98,105,40,0,24787,3,0
+P0863,2026-11,42,Female,Zonkwa General,Maternity,Maternal Care,17.7,130,79,51,5,113953,3,0
+P0864,2026-10,24,Male,Jos Teaching,Paediatrics,Malaria,26.1,137,110,31,1,40287,5,0
+P0865,2026-07,61,Female,Zonkwa General,Paediatrics,Malaria,21.7,133,127,37,6,127673,3,1
+P0866,2026-02,61,Female,Abuja Clinic,Maternity,Diabetes,28.5,158,127,31,6,130493,5,0
+P0867,2026-07,38,Male,Jos Teaching,Outpatient,Injury,24.3,120,99,35,0,19327,3,0
+P0868,2026-03,42,Female,Abuja Clinic,Maternity,Maternal Care,28.4,113,115,32,2,62703,4,0
+P0869,2026-05,40,Female,Kaduna Central,Maternity,Maternal Care,22.5,114,117,12,2,60523,4,1
+P0870,2026-06,39,Female,Abuja Clinic,Maternity,Maternal Care,25.4,114,155,43,3,78359,4,0
+P0871,2026-05,62,Female,Kaduna Central,Maternity,Injury,25.0,140,142,96,1,44848,3,0
+P0872,2026-02,29,Female,Kaduna Central,Maternity,Maternal Care,21.9,135,107,54,0,33929,5,0
+P0873,2026-02,58,Male,Abuja Clinic,Paediatrics,Malaria,28.0,159,102,8,8,171027,5,0
+P0874,2026-03,36,Female,Kaduna Central,Maternity,Maternal Care,28.8,98,120,11,5,120441,5,0
+P0875,2026-11,43,Female,Kano Specialist,Internal Medicine,Asthma,28.1,128,119,14,3,69812,5,0
+P0876,2026-10,42,Female,Jos Teaching,Emergency,Asthma,32.0,129,80,29,4,93908,3,1
+P0877,2026-07,32,Female,Kano Specialist,Maternity,Maternal Care,30.1,150,80,65,4,101320,4,1
+P0878,2026-10,27,Female,Zonkwa General,Maternity,Maternal Care,23.7,111,125,61,2,66895,3,0
+P0879,2026-07,54,Female,Jos Teaching,Maternity,Infection,29.4,134,87,57,4,85905,4,1
+P0880,2026-06,27,Female,Abuja Clinic,Internal Medicine,Injury,23.8,108,118,87,2,69245,5,0
+P0881,2026-03,6,Male,Jos Teaching,Surgery,Injury,25.7,122,107,36,4,81549,4,0
+P0882,2026-11,21,Male,Zonkwa General,Internal Medicine,Hypertension,24.2,95,130,100,3,73346,4,1
+P0883,2026-06,58,Female,Jos Teaching,Surgery,Injury,28.8,131,112,110,2,68104,4,1
+P0884,2026-06,41,Female,Abuja Clinic,Maternity,Maternal Care,20.6,125,83,137,1,33603,4,1
+P0885,2026-06,30,Male,Zonkwa General,Paediatrics,Infection,33.0,125,153,57,6,123498,4,0
+P0886,2026-07,38,Female,Kaduna Central,Emergency,Injury,32.2,165,60,73,2,70381,3,0
+P0887,2026-09,30,Female,Abuja Clinic,Paediatrics,Malaria,23.8,132,123,11,0,22859,5,0
+P0888,2026-04,29,Female,Jos Teaching,Maternity,Hypertension,26.0,116,80,54,2,53044,4,0
+P0889,2026-05,54,Female,Abuja Clinic,Paediatrics,Pneumonia,25.2,115,96,35,1,52347,4,0
+P0890,2026-08,40,Female,Kano Specialist,Maternity,Maternal Care,29.2,118,178,92,6,141741,3,0
+P0891,2026-10,68,Female,Jos Teaching,Outpatient,Asthma,27.2,130,116,132,0,32424,4,1
+P0892,2026-08,39,Male,Jos Teaching,Paediatrics,Diabetes,31.4,126,89,43,1,44930,4,0
+P0893,2026-02,25,Female,Kaduna Central,Maternity,Maternal Care,25.6,112,124,54,7,147841,3,0
+P0894,2026-05,38,Female,Jos Teaching,Internal Medicine,Pneumonia,24.8,106,143,75,6,136522,4,0
+P0895,2026-04,51,Female,Abuja Clinic,Emergency,Pneumonia,20.4,123,145,98,8,179427,3,1
+P0896,2026-04,39,Male,Kano Specialist,Surgery,Hypertension,24.7,96,157,27,4,100271,4,0
+P0897,2026-02,38,Female,Kaduna Central,Maternity,Maternal Care,19.9,132,108,27,4,88124,4,0
+P0898,2026-01,28,Female,Abuja Clinic,Surgery,Hypertension,24.1,98,79,28,0,22462,3,0
+P0899,2026-04,20,Female,Jos Teaching,Maternity,Infection,21.9,85,92,43,8,175931,3,0
+P0900,2026-11,31,Male,Zonkwa General,Emergency,Infection,34.5,131,91,62,5,115002,5,1
+P0901,2026-02,22,Female,Kaduna Central,Outpatient,Pneumonia,30.7,125,148,46,0,29812,5,0
+P0902,2026-09,45,Male,Zonkwa General,Outpatient,Injury,31.5,140,64,49,0,31373,4,0
+P0903,2026-12,21,Male,Kano Specialist,Outpatient,Infection,22.4,138,78,44,0,34179,4,0
+P0904,2026-08,31,Male,Kaduna Central,Paediatrics,Injury,28.5,138,121,53,2,46758,4,0
+P0905,2026-09,26,Male,Kano Specialist,Maternity,Malaria,21.5,137,81,104,4,93137,4,0
+P0906,2026-12,49,Male,Abuja Clinic,Internal Medicine,Infection,27.1,167,89,71,1,38019,5,0
+P0907,2026-12,26,Female,Kaduna Central,Maternity,Maternal Care,20.3,106,88,103,4,89093,3,0
+P0908,2026-09,55,Female,Kaduna Central,Surgery,Infection,20.7,125,132,67,1,51275,5,0
+P0909,2026-11,42,Female,Kano Specialist,Maternity,Maternal Care,16.2,124,100,101,1,38527,4,0
+P0910,2026-01,36,Female,Kaduna Central,Outpatient,Injury,32.5,103,142,84,0,28145,2,0
+P0911,2026-02,20,Female,Kano Specialist,Surgery,Infection,29.1,114,137,77,3,68760,3,0
+P0912,2026-12,31,Female,Abuja Clinic,Surgery,Pneumonia,25.1,91,84,76,0,21867,4,1
+P0913,2026-07,62,Male,Jos Teaching,Paediatrics,Injury,27.9,149,92,51,6,125420,4,1
+P0914,2026-10,47,Female,Kano Specialist,Surgery,Infection,23.3,115,129,5,6,121058,3,1
+P0915,2026-06,41,Female,Jos Teaching,Surgery,Malaria,27.7,130,76,94,2,69326,4,0
+P0916,2026-01,53,Male,Zonkwa General,Maternity,Pneumonia,25.1,125,153,6,7,158617,5,0
+P0917,2026-03,45,Female,Abuja Clinic,Paediatrics,Injury,22.6,131,145,49,2,64909,4,0
+P0918,2026-09,41,Female,Abuja Clinic,Maternity,Maternal Care,29.7,128,117,79,0,26133,4,1
+P0919,2026-05,29,Female,Kaduna Central,Maternity,Maternal Care,25.4,146,87,5,5,121177,5,0
+P0920,2026-09,51,Male,Kaduna Central,Paediatrics,Asthma,23.8,93,154,84,3,88136,4,1
+P0921,2026-03,37,Female,Kano Specialist,Maternity,Maternal Care,25.2,113,113,103,8,178030,4,0
+P0922,2026-10,73,Female,Kaduna Central,Outpatient,Infection,26.3,156,70,113,0,13366,3,1
+P0923,2026-04,72,Female,Zonkwa General,Internal Medicine,Injury,29.2,148,85,40,3,65773,4,1
+P0924,2026-05,54,Male,Abuja Clinic,Surgery,Diabetes,28.3,152,71,104,3,87668,2,1
+P0925,2026-12,26,Female,Abuja Clinic,Paediatrics,Pneumonia,28.8,134,117,46,1,47992,3,0
+P0926,2026-05,40,Female,Kano Specialist,Maternity,Maternal Care,27.0,148,102,19,3,67075,4,0
+P0927,2026-04,54,Female,Kaduna Central,Surgery,Injury,19.6,102,98,64,0,21128,3,1
+P0928,2026-02,59,Male,Jos Teaching,Outpatient,Injury,25.4,122,111,33,0,30798,3,0
+P0929,2026-09,33,Female,Kano Specialist,Maternity,Maternal Care,14.9,109,60,121,6,132814,3,0
+P0930,2026-09,39,Female,Zonkwa General,Emergency,Infection,26.1,116,103,47,1,30598,5,0
+P0931,2026-12,87,Female,Jos Teaching,Paediatrics,Pneumonia,22.5,158,132,68,1,48411,4,1
+P0932,2026-10,13,Female,Kano Specialist,Surgery,Pneumonia,19.7,85,102,82,1,53892,3,0
+P0933,2026-07,32,Male,Kano Specialist,Outpatient,Malaria,19.5,150,76,43,0,25055,5,0
+P0934,2026-10,24,Male,Kaduna Central,Emergency,Asthma,31.5,116,77,79,7,139100,4,0
+P0935,2026-06,27,Male,Zonkwa General,Outpatient,Injury,26.5,95,93,79,0,20211,4,1
+P0936,2026-05,52,Female,Abuja Clinic,Outpatient,Diabetes,21.4,100,111,66,0,31236,3,0
+P0937,2026-01,29,Male,Kaduna Central,Maternity,Infection,30.3,150,116,9,7,142730,3,0
+P0938,2026-10,54,Female,Abuja Clinic,Internal Medicine,Asthma,28.3,135,124,112,3,74386,4,0
+P0939,2026-07,17,Male,Kaduna Central,Paediatrics,Hypertension,27.4,104,106,37,3,71712,5,0
+P0940,2026-12,45,Female,Abuja Clinic,Internal Medicine,Pneumonia,24.8,115,94,39,4,101438,4,0
+P0941,2026-06,22,Male,Jos Teaching,Emergency,Hypertension,18.3,90,126,51,6,141282,5,0
+P0942,2026-07,38,Female,Kaduna Central,Maternity,Maternal Care,22.3,126,60,26,2,65622,4,0
+P0943,2026-01,17,Female,Jos Teaching,Outpatient,Diabetes,35.7,130,177,110,0,20707,3,0
+P0944,2026-03,60,Male,Kano Specialist,Outpatient,Infection,25.8,120,94,17,0,26613,3,1
+P0945,2026-04,12,Male,Abuja Clinic,Outpatient,Hypertension,21.9,124,95,5,0,18221,5,0
+P0946,2026-08,56,Male,Jos Teaching,Maternity,Infection,20.2,104,111,130,1,55932,4,0
+P0947,2026-09,44,Female,Zonkwa General,Emergency,Asthma,27.3,148,86,10,1,46666,4,1
+P0948,2026-12,26,Female,Jos Teaching,Internal Medicine,Injury,26.5,110,93,92,5,111310,4,0
+P0949,2026-04,1,Male,Abuja Clinic,Outpatient,Malaria,17.2,94,105,73,0,18095,4,0
+P0950,2026-07,38,Female,Kaduna Central,Outpatient,Asthma,28.2,125,117,14,0,27175,3,0
+P0951,2026-05,42,Male,Jos Teaching,Internal Medicine,Injury,27.7,126,66,127,2,61024,5,0
+P0952,2026-03,11,Male,Kano Specialist,Surgery,Hypertension,27.3,109,161,5,3,78828,5,0
+P0953,2026-05,40,Female,Zonkwa General,Maternity,Maternal Care,19.6,103,60,75,1,30743,3,0
+P0954,2026-11,43,Male,Zonkwa General,Emergency,Malaria,19.6,110,118,76,4,106595,3,0
+P0955,2026-11,35,Female,Jos Teaching,Internal Medicine,Infection,28.4,99,131,88,5,119162,4,0
+P0956,2026-12,22,Female,Jos Teaching,Surgery,Injury,28.5,133,101,37,6,136729,4,0
+P0957,2026-03,76,Female,Abuja Clinic,Surgery,Diabetes,33.5,149,100,17,0,9646,4,0
+P0958,2026-03,20,Female,Kaduna Central,Maternity,Hypertension,30.5,112,142,54,0,16156,4,0
+P0959,2026-11,52,Male,Abuja Clinic,Maternity,Hypertension,27.4,138,135,79,10,205962,4,1
+P0960,2026-05,14,Female,Kaduna Central,Surgery,Malaria,24.2,102,184,66,5,119254,4,1
+P0961,2026-03,3,Female,Jos Teaching,Outpatient,Infection,21.5,104,115,25,0,27808,5,0
+P0962,2026-02,47,Female,Zonkwa General,Surgery,Infection,29.3,136,115,5,2,54412,4,0
+P0963,2026-11,34,Female,Jos Teaching,Surgery,Diabetes,29.3,114,60,5,8,164941,3,0
+P0964,2026-06,22,Female,Zonkwa General,Maternity,Maternal Care,14.4,103,135,78,5,116862,4,1
+P0965,2026-03,34,Female,Kaduna Central,Maternity,Maternal Care,18.5,102,60,57,2,52769,3,0
+P0966,2026-07,30,Male,Abuja Clinic,Paediatrics,Hypertension,31.1,106,119,47,6,127290,4,0
+P0967,2026-06,8,Female,Kaduna Central,Outpatient,Asthma,30.8,97,101,55,0,27707,5,0
+P0968,2026-03,46,Male,Kano Specialist,Outpatient,Malaria,28.1,107,80,81,0,33559,3,0
+P0969,2026-07,1,Female,Zonkwa General,Paediatrics,Pneumonia,24.6,96,109,87,3,88069,4,0
+P0970,2026-01,49,Female,Kano Specialist,Internal Medicine,Diabetes,27.5,160,105,18,6,136339,4,1
+P0971,2026-07,66,Male,Jos Teaching,Internal Medicine,Asthma,27.6,170,108,37,2,51689,3,1
+P0972,2026-11,46,Female,Abuja Clinic,Internal Medicine,Malaria,20.2,114,66,52,1,33287,5,1
+P0973,2026-05,25,Female,Kano Specialist,Surgery,Diabetes,28.2,115,84,5,1,34768,5,0
+P0974,2026-02,45,Female,Jos Teaching,Emergency,Infection,26.4,133,140,103,4,96836,4,1
+P0975,2026-04,32,Female,Abuja Clinic,Maternity,Maternal Care,24.6,101,109,13,0,9953,4,0
+P0976,2026-05,32,Female,Zonkwa General,Maternity,Maternal Care,20.4,120,134,49,4,89340,4,0
+P0977,2026-02,49,Male,Abuja Clinic,Emergency,Hypertension,28.4,113,107,85,1,42832,4,0
+P0978,2026-10,19,Female,Kano Specialist,Maternity,Maternal Care,24.9,117,115,68,5,113418,4,1
+P0979,2026-07,28,Female,Kaduna Central,Internal Medicine,Hypertension,33.3,130,85,71,0,35352,5,0
+P0980,2026-03,39,Male,Abuja Clinic,Maternity,Infection,30.2,136,107,32,2,69232,5,0
+P0981,2026-09,82,Male,Kano Specialist,Outpatient,Malaria,21.5,145,125,74,0,24140,4,0
+P0982,2026-03,56,Female,Abuja Clinic,Paediatrics,Injury,20.2,129,125,53,1,34867,5,0
+P0983,2026-04,32,Female,Jos Teaching,Maternity,Maternal Care,32.1,101,105,22,5,114288,5,0
+P0984,2026-08,55,Male,Abuja Clinic,Surgery,Malaria,26.3,145,139,32,5,106045,4,1
+P0985,2026-06,16,Male,Jos Teaching,Internal Medicine,Diabetes,29.4,103,85,71,2,71038,5,0
+P0986,2026-02,70,Male,Jos Teaching,Surgery,Malaria,21.5,108,101,67,4,94368,4,1
+P0987,2026-12,37,Female,Kaduna Central,Maternity,Maternal Care,27.5,142,89,83,0,21256,4,0
+P0988,2026-08,52,Female,Abuja Clinic,Outpatient,Hypertension,18.9,117,112,102,0,21295,3,0
+P0989,2026-10,1,Female,Zonkwa General,Internal Medicine,Infection,26.0,107,130,37,0,21354,4,0
+P0990,2026-06,60,Female,Kaduna Central,Paediatrics,Infection,22.5,149,88,143,0,18141,3,1
+P0991,2026-10,27,Female,Zonkwa General,Maternity,Maternal Care,22.4,85,132,88,3,71059,4,0
+P0992,2026-05,28,Male,Kaduna Central,Surgery,Infection,27.6,116,125,32,0,23466,4,0
+P0993,2026-04,35,Female,Kaduna Central,Maternity,Maternal Care,33.9,137,126,62,1,40932,4,0
+P0994,2026-06,29,Female,Abuja Clinic,Maternity,Maternal Care,29.5,133,62,72,1,40225,4,1
+P0995,2026-02,14,Male,Kano Specialist,Maternity,Hypertension,33.6,101,157,91,2,51851,4,1
+P0996,2026-01,41,Female,Kano Specialist,Outpatient,Hypertension,23.0,137,142,77,0,35213,2,0
+P0997,2026-01,51,Female,Jos Teaching,Outpatient,Infection,16.5,108,69,40,0,16137,3,0
+P0998,2026-07,75,Female,Kaduna Central,Emergency,Malaria,19.9,112,112,78,7,154465,4,1
+P0999,2026-03,70,Male,Zonkwa General,Surgery,Infection,23.4,159,108,55,3,72826,4,0
+P1000,2026-07,52,Female,Kaduna Central,Internal Medicine,Hypertension,29.4,146,164,65,1,48008,4,0
+P1001,2026-11,56,Male,Abuja Clinic,Outpatient,Asthma,28.3,111,71,55,0,34916,4,1
+P1002,2026-10,43,Male,Kaduna Central,Maternity,Injury,31.7,145,117,59,3,76204,4,0
+P1003,2026-08,32,Female,Kano Specialist,Maternity,Maternal Care,19.2,93,133,44,5,124171,4,0
+P1004,2026-08,61,Female,Kano Specialist,Internal Medicine,Injury,20.1,131,143,33,6,121975,4,0
+P1005,2026-11,36,Female,Kano Specialist,Outpatient,Injury,20.6,138,93,60,0,15349,4,0
+P1006,2026-05,27,Female,Abuja Clinic,Emergency,Infection,23.4,123,122,99,3,83960,4,0
+P1007,2026-10,50,Male,Abuja Clinic,Paediatrics,Diabetes,18.4,121,83,78,7,144825,3,0
+P1008,2026-10,15,Female,Abuja Clinic,Paediatrics,Malaria,24.4,131,93,49,5,103952,3,0
+P1009,2026-06,24,Male,Kano Specialist,Internal Medicine,Diabetes,16.8,136,116,79,2,57401,4,0
+P1010,2026-11,36,Female,Jos Teaching,Maternity,Maternal Care,17.8,119,60,139,0,21061,3,0
+P1011,2026-09,12,Female,Jos Teaching,Paediatrics,Infection,28.0,103,131,41,4,101385,4,0
+P1012,2026-01,75,Male,Abuja Clinic,Emergency,Injury,18.6,137,60,61,4,89758,3,1
+P1013,2026-04,25,Male,Zonkwa General,Surgery,Asthma,30.0,116,92,131,4,104821,5,0
+P1014,2026-05,25,Female,Zonkwa General,Internal Medicine,Asthma,22.7,112,127,44,0,14480,4,0
+P1015,2026-06,42,Male,Kano Specialist,Emergency,Infection,27.3,85,83,76,4,92003,4,1
+P1016,2026-08,25,Male,Zonkwa General,Maternity,Diabetes,25.8,115,111,94,4,94090,4,0
+P1017,2026-01,30,Female,Abuja Clinic,Maternity,Maternal Care,27.7,141,113,14,1,28390,5,0
+P1018,2026-06,32,Male,Kaduna Central,Emergency,Diabetes,18.0,121,118,88,2,58600,4,0
+P1019,2026-08,46,Female,Abuja Clinic,Paediatrics,Malaria,18.6,114,79,77,5,126074,3,1
+P1020,2026-04,50,Female,Jos Teaching,Emergency,Malaria,23.2,154,118,66,4,87641,4,0
+P1021,2026-01,35,Male,Abuja Clinic,Maternity,Injury,32.6,132,78,67,2,47859,3,0
+P1022,2026-11,34,Female,Kaduna Central,Maternity,Maternal Care,30.8,134,106,75,6,128221,4,0
+P1023,2026-05,56,Male,Zonkwa General,Outpatient,Asthma,23.0,140,100,82,0,25879,3,0
+P1024,2026-04,21,Male,Zonkwa General,Outpatient,Hypertension,32.9,130,118,5,0,32307,4,0
+P1025,2026-05,32,Female,Kano Specialist,Maternity,Maternal Care,30.9,133,63,35,3,69328,5,1
+P1026,2026-09,46,Male,Kano Specialist,Internal Medicine,Infection,22.6,144,96,85,6,141257,4,0
+P1027,2026-03,26,Female,Kaduna Central,Emergency,Malaria,31.8,93,140,52,1,40140,5,1
+P1028,2026-02,40,Male,Kano Specialist,Internal Medicine,Hypertension,27.9,122,150,62,4,91088,2,0
+P1029,2026-05,49,Female,Kaduna Central,Emergency,Infection,26.0,135,102,26,6,140071,3,1
+P1030,2026-07,31,Female,Kaduna Central,Outpatient,Injury,24.4,116,97,5,0,8634,4,0
+P1031,2026-04,32,Female,Kano Specialist,Maternity,Infection,24.4,121,124,22,0,23559,5,0
+P1032,2026-08,1,Female,Abuja Clinic,Surgery,Infection,26.9,85,107,36,5,111671,4,0
+P1033,2026-05,28,Female,Kano Specialist,Maternity,Injury,21.4,120,123,33,3,85361,4,0
+P1034,2026-11,15,Male,Abuja Clinic,Maternity,Hypertension,17.5,85,76,93,0,13121,4,0
+P1035,2026-12,14,Female,Kano Specialist,Surgery,Diabetes,33.4,132,92,126,2,62769,5,0
+P1036,2026-08,1,Female,Kaduna Central,Surgery,Malaria,24.8,123,147,44,1,51741,3,0
+P1037,2026-04,47,Male,Abuja Clinic,Surgery,Pneumonia,21.3,98,75,25,0,23865,5,0
+P1038,2026-04,62,Female,Kaduna Central,Internal Medicine,Hypertension,15.0,123,76,36,3,66604,3,0
+P1039,2026-08,49,Female,Kano Specialist,Emergency,Hypertension,24.1,134,153,59,2,60185,5,0
+P1040,2026-10,28,Female,Jos Teaching,Internal Medicine,Asthma,22.6,127,87,110,6,136500,3,1
+P1041,2026-12,60,Male,Kano Specialist,Emergency,Infection,24.2,142,82,49,3,75463,5,0
+P1042,2026-11,28,Female,Kaduna Central,Paediatrics,Infection,25.1,110,105,80,3,80099,5,0
+P1043,2026-02,25,Male,Kano Specialist,Emergency,Asthma,27.8,95,96,18,4,84926,3,1
+P1044,2026-01,22,Female,Abuja Clinic,Surgery,Hypertension,20.0,107,85,32,6,121135,4,0
+P1045,2026-02,30,Male,Zonkwa General,Maternity,Malaria,20.0,108,119,80,4,99133,4,0
+P1046,2026-12,56,Female,Kaduna Central,Paediatrics,Asthma,26.7,146,86,5,3,66004,5,0
+P1047,2026-09,40,Female,Abuja Clinic,Maternity,Maternal Care,26.5,102,126,91,2,63160,4,1
+P1048,2026-03,42,Male,Kaduna Central,Emergency,Hypertension,24.1,161,85,92,8,160988,3,1
+P1049,2026-07,35,Female,Jos Teaching,Maternity,Maternal Care,26.5,121,118,70,1,30102,4,1
+P1050,2026-05,48,Female,Abuja Clinic,Internal Medicine,Malaria,21.3,136,131,68,3,69211,5,0
+P1051,2026-11,31,Male,Zonkwa General,Outpatient,Infection,28.0,111,113,85,0,13723,5,0
+P1052,2026-06,44,Female,Abuja Clinic,Emergency,Hypertension,26.9,116,100,66,0,19240,3,0
+P1053,2026-03,55,Female,Abuja Clinic,Maternity,Malaria,27.6,157,88,92,4,100376,3,0
+P1054,2026-09,58,Female,Jos Teaching,Outpatient,Asthma,20.8,120,96,35,0,14169,4,1
+P1055,2026-10,38,Male,Kano Specialist,Paediatrics,Infection,23.7,92,60,28,7,145217,5,0
+P1056,2026-05,21,Male,Jos Teaching,Paediatrics,Diabetes,23.1,112,75,67,0,19568,4,0
+P1057,2026-09,56,Female,Kano Specialist,Maternity,Pneumonia,20.7,112,85,42,7,144806,4,0
+P1058,2026-09,57,Female,Zonkwa General,Surgery,Asthma,27.5,157,101,21,4,104583,5,1
+P1059,2026-12,23,Female,Jos Teaching,Maternity,Maternal Care,21.3,132,64,40,5,118218,3,0
+P1060,2026-05,42,Male,Kaduna Central,Surgery,Asthma,28.1,138,84,54,7,151061,4,0
+P1061,2026-10,60,Male,Jos Teaching,Surgery,Injury,22.7,131,109,5,6,130525,4,1
+P1062,2026-12,44,Female,Kano Specialist,Emergency,Malaria,26.7,128,135,92,4,90393,4,0
+P1063,2026-10,37,Female,Kaduna Central,Maternity,Maternal Care,26.6,120,85,66,5,109380,4,0
+P1064,2026-02,42,Female,Kaduna Central,Maternity,Maternal Care,26.5,154,116,43,0,29843,3,0
+P1065,2026-03,52,Male,Kaduna Central,Emergency,Pneumonia,24.5,134,87,44,3,72917,4,0
+P1066,2026-07,46,Male,Jos Teaching,Paediatrics,Injury,21.9,126,115,35,2,69998,4,0
+P1067,2026-10,20,Male,Abuja Clinic,Outpatient,Injury,28.8,122,79,46,0,24329,5,0
+P1068,2026-04,23,Female,Abuja Clinic,Surgery,Diabetes,22.3,113,81,50,5,107565,3,0
+P1069,2026-01,64,Female,Jos Teaching,Internal Medicine,Pneumonia,24.0,129,101,57,1,52009,4,0
+P1070,2026-04,19,Male,Kano Specialist,Maternity,Pneumonia,26.6,110,169,63,4,103655,3,0
+P1071,2026-02,19,Female,Abuja Clinic,Maternity,Maternal Care,25.1,105,115,57,3,72640,4,0
+P1072,2026-10,22,Male,Zonkwa General,Maternity,Pneumonia,26.1,107,116,129,5,124610,4,1
+P1073,2026-02,1,Female,Jos Teaching,Maternity,Infection,33.9,102,127,128,4,93936,5,0
+P1074,2026-06,41,Female,Jos Teaching,Maternity,Maternal Care,22.4,128,130,88,7,146443,4,0
+P1075,2026-05,37,Female,Zonkwa General,Paediatrics,Diabetes,27.5,127,147,116,5,117547,3,0
+P1076,2026-08,42,Female,Jos Teaching,Outpatient,Malaria,26.9,140,119,103,0,25063,4,0
+P1077,2026-07,37,Female,Jos Teaching,Maternity,Maternal Care,22.7,91,75,42,4,98055,4,0
+P1078,2026-01,41,Female,Kano Specialist,Surgery,Asthma,32.3,155,102,84,6,140280,4,1
+P1079,2026-08,38,Female,Kano Specialist,Internal Medicine,Injury,20.1,116,100,70,6,142159,2,0
+P1080,2026-06,46,Male,Abuja Clinic,Outpatient,Malaria,25.1,135,96,52,0,25320,5,1
+P1081,2026-06,16,Male,Jos Teaching,Emergency,Asthma,21.7,122,60,76,5,111209,3,0
+P1082,2026-08,48,Female,Jos Teaching,Outpatient,Asthma,23.7,143,114,42,0,29764,3,0
+P1083,2026-11,12,Male,Kaduna Central,Maternity,Hypertension,26.5,130,76,26,4,104916,4,0
+P1084,2026-05,15,Female,Kano Specialist,Paediatrics,Infection,24.3,87,132,111,4,85812,4,0
+P1085,2026-05,40,Female,Abuja Clinic,Outpatient,Pneumonia,25.2,97,131,90,0,18501,4,0
+P1086,2026-02,45,Female,Abuja Clinic,Maternity,Hypertension,25.0,132,166,91,6,134700,4,1
+P1087,2026-10,38,Female,Kano Specialist,Maternity,Maternal Care,22.2,101,73,7,0,16317,4,0
+P1088,2026-05,38,Male,Kano Specialist,Maternity,Asthma,25.9,97,107,5,6,124642,4,0
+P1089,2026-07,44,Female,Zonkwa General,Outpatient,Infection,33.5,114,111,25,0,22739,4,0
+P1090,2026-01,31,Female,Jos Teaching,Outpatient,Infection,31.3,118,127,5,0,22361,5,0
+P1091,2026-07,55,Female,Kano Specialist,Maternity,Hypertension,23.1,145,165,63,2,55906,4,0
+P1092,2026-01,36,Female,Jos Teaching,Maternity,Maternal Care,33.1,125,129,119,5,116802,3,1
+P1093,2026-06,38,Female,Kaduna Central,Emergency,Infection,26.1,131,133,61,1,31307,3,0
+P1094,2026-03,76,Male,Kaduna Central,Emergency,Hypertension,27.4,165,106,74,2,63028,5,0
+P1095,2026-10,53,Female,Kano Specialist,Surgery,Diabetes,30.6,144,113,115,3,75896,3,1
+P1096,2026-07,74,Female,Abuja Clinic,Internal Medicine,Infection,26.8,130,134,50,7,143704,4,1
+P1097,2026-02,2,Male,Zonkwa General,Outpatient,Infection,26.6,113,140,87,0,26190,5,0
+P1098,2026-10,59,Male,Kano Specialist,Maternity,Pneumonia,24.1,114,132,100,6,143236,3,1
+P1099,2026-05,43,Female,Zonkwa General,Maternity,Injury,29.9,132,124,132,4,101585,2,0
+P1100,2026-01,41,Female,Zonkwa General,Maternity,Maternal Care,29.6,125,89,136,0,18819,3,0
+P1101,2026-04,56,Male,Zonkwa General,Maternity,Malaria,23.7,138,88,5,0,21892,4,0
+P1102,2026-11,28,Female,Kano Specialist,Maternity,Maternal Care,30.2,123,130,28,4,105501,5,0
+P1103,2026-08,14,Female,Kaduna Central,Paediatrics,Infection,24.8,130,96,35,11,218298,5,1
+P1104,2026-05,40,Female,Abuja Clinic,Paediatrics,Infection,30.3,118,118,95,1,31068,3,0
+P1105,2026-07,49,Male,Kano Specialist,Paediatrics,Malaria,18.9,115,91,101,2,49605,5,1
+P1106,2026-11,29,Male,Jos Teaching,Surgery,Injury,34.0,131,117,5,4,99211,3,1
+P1107,2026-11,44,Male,Zonkwa General,Emergency,Injury,31.4,119,108,42,3,74453,3,0
+P1108,2026-06,1,Female,Zonkwa General,Emergency,Asthma,26.8,117,107,85,0,20862,4,0
+P1109,2026-05,29,Female,Zonkwa General,Emergency,Hypertension,30.2,124,113,68,7,140434,4,0
+P1110,2026-04,20,Male,Kaduna Central,Surgery,Infection,23.2,99,144,95,2,56001,4,0
+P1111,2026-11,31,Female,Zonkwa General,Emergency,Diabetes,15.2,96,113,56,1,39387,5,0
+P1112,2026-12,11,Male,Jos Teaching,Emergency,Injury,25.7,119,75,19,3,84289,4,0
+P1113,2026-01,24,Female,Kano Specialist,Maternity,Maternal Care,21.8,114,94,82,6,131487,3,0
+P1114,2026-09,22,Female,Abuja Clinic,Maternity,Hypertension,26.3,120,60,57,1,52066,3,0
+P1115,2026-01,38,Female,Kano Specialist,Internal Medicine,Pneumonia,22.7,107,148,46,8,175624,4,0
+P1116,2026-05,35,Male,Zonkwa General,Paediatrics,Asthma,22.5,131,130,84,5,102216,4,0
+P1117,2026-02,54,Female,Jos Teaching,Outpatient,Hypertension,24.5,124,113,62,0,17436,4,1
+P1118,2026-05,31,Female,Kano Specialist,Maternity,Hypertension,24.1,125,70,17,1,48238,4,0
+P1119,2026-02,76,Female,Abuja Clinic,Maternity,Hypertension,23.1,128,111,69,6,120153,4,0
+P1120,2026-02,20,Female,Zonkwa General,Maternity,Pneumonia,25.8,122,114,37,0,10031,3,0
+P1121,2026-12,43,Female,Jos Teaching,Outpatient,Pneumonia,25.5,124,83,60,0,16545,3,0
+P1122,2026-10,38,Male,Jos Teaching,Outpatient,Injury,26.9,142,92,94,0,30710,4,0
+P1123,2026-03,51,Female,Abuja Clinic,Internal Medicine,Asthma,21.9,109,127,60,4,103398,4,0
+P1124,2026-03,1,Female,Kaduna Central,Outpatient,Pneumonia,19.3,123,93,58,0,19381,3,0
+P1125,2026-11,62,Female,Kaduna Central,Internal Medicine,Malaria,23.5,119,115,46,3,75923,4,0
+P1126,2026-05,55,Male,Zonkwa General,Paediatrics,Diabetes,26.1,146,145,14,1,34821,3,0
+P1127,2026-03,59,Female,Abuja Clinic,Emergency,Asthma,25.1,134,118,58,5,100771,3,0
+P1128,2026-03,27,Female,Abuja Clinic,Maternity,Maternal Care,22.0,99,90,38,1,41876,4,0
+P1129,2026-02,40,Female,Abuja Clinic,Internal Medicine,Injury,24.5,129,170,5,3,74351,3,0
+P1130,2026-04,33,Male,Jos Teaching,Internal Medicine,Asthma,25.0,116,60,35,3,85303,5,0
+P1131,2026-07,71,Female,Abuja Clinic,Internal Medicine,Malaria,21.3,135,102,71,0,10887,3,0
+P1132,2026-10,39,Male,Abuja Clinic,Internal Medicine,Asthma,23.8,109,111,98,5,114369,3,0
+P1133,2026-09,29,Female,Kaduna Central,Maternity,Maternal Care,25.5,106,109,52,5,102579,5,1
+P1134,2026-12,62,Female,Kaduna Central,Paediatrics,Pneumonia,19.6,131,93,48,6,142103,4,1
+P1135,2026-04,42,Female,Kaduna Central,Maternity,Injury,29.2,138,128,32,2,53036,4,1
+P1136,2026-08,32,Male,Jos Teaching,Surgery,Pneumonia,31.6,133,78,51,3,71129,4,0
+P1137,2026-06,49,Female,Jos Teaching,Emergency,Pneumonia,16.0,128,76,35,4,99628,4,0
+P1138,2026-04,33,Female,Jos Teaching,Internal Medicine,Malaria,23.5,108,110,42,5,109346,4,0
+P1139,2026-05,10,Female,Zonkwa General,Surgery,Malaria,26.6,135,149,78,6,133269,4,0
+P1140,2026-03,43,Female,Abuja Clinic,Paediatrics,Malaria,25.6,128,130,125,2,54037,4,0
+P1141,2026-08,32,Female,Jos Teaching,Maternity,Maternal Care,27.4,152,190,20,2,64819,4,0
+P1142,2026-08,20,Male,Jos Teaching,Maternity,Pneumonia,32.2,108,128,45,2,64851,5,0
+P1143,2026-03,59,Female,Jos Teaching,Outpatient,Hypertension,29.6,123,103,32,0,15171,3,1
+P1144,2026-05,24,Female,Kaduna Central,Outpatient,Hypertension,24.2,115,138,41,0,27626,5,0
+P1145,2026-10,45,Male,Zonkwa General,Paediatrics,Diabetes,27.1,131,90,37,1,41312,4,0
+P1146,2026-01,14,Male,Zonkwa General,Paediatrics,Asthma,29.1,114,117,66,7,160334,4,0
+P1147,2026-06,54,Female,Zonkwa General,Emergency,Infection,25.8,137,102,74,0,31631,4,1
+P1148,2026-09,12,Female,Kano Specialist,Maternity,Injury,21.2,85,74,64,3,84232,4,0
+P1149,2026-01,26,Male,Jos Teaching,Paediatrics,Hypertension,20.1,127,137,53,6,133484,5,0
+P1150,2026-09,43,Female,Jos Teaching,Emergency,Malaria,28.5,128,112,97,2,52793,4,1
+P1151,2026-05,17,Female,Zonkwa General,Paediatrics,Asthma,28.2,85,105,57,4,101181,4,0
+P1152,2026-01,41,Female,Abuja Clinic,Internal Medicine,Malaria,22.2,126,68,36,1,48288,4,0
+P1153,2026-09,73,Female,Kaduna Central,Outpatient,Malaria,22.4,135,108,90,0,29812,4,1
+P1154,2026-04,64,Male,Kano Specialist,Internal Medicine,Diabetes,21.3,113,88,84,2,53510,3,0
+P1155,2026-09,36,Male,Zonkwa General,Outpatient,Hypertension,27.9,137,91,14,0,30498,4,0
+P1156,2026-09,23,Male,Kaduna Central,Outpatient,Pneumonia,30.5,102,146,105,0,15610,3,0
+P1157,2026-01,68,Female,Kaduna Central,Paediatrics,Injury,21.7,176,78,85,3,72906,3,1
+P1158,2026-05,34,Female,Zonkwa General,Maternity,Malaria,20.8,106,69,42,7,153058,2,0
+P1159,2026-08,25,Female,Kaduna Central,Maternity,Maternal Care,20.0,102,129,154,0,37005,5,0
+P1160,2026-06,64,Female,Kaduna Central,Maternity,Asthma,27.6,140,172,80,7,154442,4,1
+P1161,2026-02,54,Female,Zonkwa General,Paediatrics,Diabetes,25.7,124,98,27,0,28952,4,0
+P1162,2026-07,51,Female,Zonkwa General,Internal Medicine,Infection,24.5,131,131,53,5,123823,4,0
+P1163,2026-01,41,Male,Abuja Clinic,Maternity,Hypertension,19.8,121,64,89,6,126398,3,0
+P1164,2026-01,42,Female,Kaduna Central,Maternity,Maternal Care,14,93,101,87,0,23843,3,0
+P1165,2026-10,61,Male,Kano Specialist,Maternity,Hypertension,34.5,136,174,28,2,49508,3,0
+P1166,2026-06,43,Female,Jos Teaching,Emergency,Asthma,23.8,133,117,70,6,138020,5,0
+P1167,2026-06,87,Female,Zonkwa General,Outpatient,Pneumonia,20.8,129,124,82,0,13794,5,1
+P1168,2026-06,62,Male,Jos Teaching,Outpatient,Injury,26.2,133,103,70,0,23759,2,1
+P1169,2026-01,59,Female,Kaduna Central,Surgery,Hypertension,24.9,115,142,5,8,158857,4,0
+P1170,2026-03,25,Female,Abuja Clinic,Emergency,Diabetes,28.5,117,102,87,2,55803,4,0
+P1171,2026-03,27,Male,Jos Teaching,Surgery,Diabetes,23.0,117,78,36,3,80626,3,0
+P1172,2026-04,45,Female,Zonkwa General,Emergency,Asthma,21.7,122,96,27,3,70859,3,0
+P1173,2026-12,42,Female,Kaduna Central,Paediatrics,Pneumonia,25.4,139,104,53,2,47676,3,1
+P1174,2026-03,1,Female,Kano Specialist,Maternity,Diabetes,24.3,125,85,39,4,101150,4,0
+P1175,2026-11,12,Male,Jos Teaching,Surgery,Injury,29.5,97,133,21,3,77788,3,0
+P1176,2026-05,57,Female,Kano Specialist,Surgery,Injury,27.9,121,83,92,6,136078,4,1
+P1177,2026-03,21,Female,Zonkwa General,Outpatient,Hypertension,28.1,142,121,38,0,23606,3,0
+P1178,2026-01,51,Female,Jos Teaching,Paediatrics,Malaria,30.1,133,103,75,4,88698,2,0
+P1179,2026-09,37,Female,Jos Teaching,Surgery,Pneumonia,21.1,106,133,107,1,48667,4,1
+P1180,2026-09,1,Male,Kano Specialist,Emergency,Injury,26.7,100,135,107,1,35104,3,0
+P1181,2026-02,11,Female,Kano Specialist,Paediatrics,Hypertension,29.2,116,86,39,5,106658,5,0
+P1182,2026-05,40,Male,Zonkwa General,Emergency,Pneumonia,26.4,111,74,132,7,144160,4,0
+P1183,2026-01,40,Male,Kano Specialist,Surgery,Malaria,33.0,151,79,95,7,154639,3,1
+P1184,2026-06,45,Male,Kaduna Central,Emergency,Hypertension,28.8,106,101,64,1,29395,3,0
+P1185,2026-08,44,Female,Kano Specialist,Surgery,Hypertension,25.5,119,142,84,1,35166,4,0
+P1186,2026-10,20,Male,Abuja Clinic,Internal Medicine,Diabetes,29.1,122,98,43,5,105038,4,0
+P1187,2026-02,80,Female,Abuja Clinic,Internal Medicine,Injury,28.8,137,79,40,6,133724,4,0
+P1188,2026-04,2,Male,Zonkwa General,Emergency,Hypertension,25.4,92,78,90,2,62472,4,0
+P1189,2026-02,43,Male,Zonkwa General,Maternity,Pneumonia,35.5,114,185,99,5,108674,5,0
+P1190,2026-11,5,Female,Kaduna Central,Internal Medicine,Hypertension,24.9,105,140,102,3,81406,4,0
+P1191,2026-05,13,Male,Kaduna Central,Paediatrics,Pneumonia,25.2,110,116,50,1,51789,5,0
+P1192,2026-08,28,Male,Zonkwa General,Emergency,Injury,24.6,121,116,31,3,71436,4,0
+P1193,2026-03,47,Female,Abuja Clinic,Outpatient,Infection,21.1,116,82,67,0,26787,4,0
+P1194,2026-12,57,Female,Zonkwa General,Emergency,Asthma,21.3,85,88,85,6,143360,3,0
+P1195,2026-06,19,Male,Jos Teaching,Outpatient,Pneumonia,31.2,98,136,112,0,23571,4,0
+P1196,2026-08,69,Female,Jos Teaching,Paediatrics,Injury,16.6,148,111,92,8,168953,4,1
+P1197,2026-11,3,Female,Kaduna Central,Maternity,Injury,24.1,96,100,76,2,69121,5,0
+P1198,2026-03,87,Male,Kano Specialist,Emergency,Infection,31.3,144,104,76,6,137738,4,1
+P1199,2026-01,53,Male,Kaduna Central,Surgery,Asthma,29.5,136,152,5,2,48357,4,0
+P1200,2026-05,34,Male,Jos Teaching,Emergency,Pneumonia,22.1,99,136,57,2,56049,3,0
+P1201,2026-01,50,Female,Kaduna Central,Internal Medicine,Asthma,22.3,111,131,5,3,76663,5,0
+P1202,2026-05,61,Female,Abuja Clinic,Surgery,Infection,22.7,137,105,14,6,119115,4,1
+P1203,2026-09,44,Male,Jos Teaching,Paediatrics,Infection,24.6,117,114,9,0,13403,4,0
+P1204,2026-05,39,Female,Kaduna Central,Maternity,Maternal Care,20.5,114,111,110,3,88143,4,0
+P1205,2026-09,39,Female,Jos Teaching,Maternity,Maternal Care,22.4,115,101,55,2,70660,4,0
+P1206,2026-10,53,Male,Jos Teaching,Outpatient,Injury,20.6,128,129,115,0,33515,4,0
+P1207,2026-11,84,Male,Zonkwa General,Paediatrics,Pneumonia,15.7,123,74,57,1,39023,4,0
+P1208,2026-12,50,Male,Kano Specialist,Outpatient,Injury,32.0,146,150,26,0,26398,5,1
+P1209,2026-08,15,Female,Jos Teaching,Outpatient,Hypertension,20.7,90,86,7,0,20937,5,0
+P1210,2026-05,61,Female,Kano Specialist,Surgery,Infection,23.2,133,78,64,3,68491,5,0
+P1211,2026-02,10,Female,Abuja Clinic,Emergency,Infection,26.5,118,120,37,3,70367,5,0
+P1212,2026-04,28,Female,Kaduna Central,Maternity,Maternal Care,26.2,121,126,87,6,135072,3,0
+P1213,2026-03,1,Female,Abuja Clinic,Outpatient,Infection,25.8,100,127,58,0,31400,4,0
+P1214,2026-01,23,Female,Kano Specialist,Emergency,Diabetes,19.0,113,106,59,1,32673,3,0
+P1215,2026-07,30,Female,Zonkwa General,Maternity,Maternal Care,24.5,121,116,34,7,145991,5,0
+P1216,2026-11,19,Male,Jos Teaching,Paediatrics,Infection,23.3,141,129,106,0,32955,3,0
+P1217,2026-02,24,Male,Jos Teaching,Maternity,Asthma,30.1,124,128,139,2,63588,4,0
+P1218,2026-03,37,Female,Kaduna Central,Emergency,Diabetes,26.4,108,112,115,4,88392,5,0
+P1219,2026-12,28,Female,Kaduna Central,Maternity,Maternal Care,16.4,87,91,40,1,30888,4,0
+P1220,2026-08,53,Male,Jos Teaching,Paediatrics,Infection,32.1,170,95,5,0,17790,5,0
+P1221,2026-04,31,Female,Kano Specialist,Outpatient,Diabetes,23.0,127,89,77,0,16744,4,0
+P1222,2026-11,28,Female,Zonkwa General,Internal Medicine,Pneumonia,17.1,111,76,8,0,18309,4,1
+P1223,2026-08,33,Female,Jos Teaching,Emergency,Pneumonia,20.5,123,106,107,1,53419,4,0
+P1224,2026-08,55,Female,Abuja Clinic,Maternity,Infection,27.6,122,152,32,6,122351,5,1
+P1225,2026-11,3,Male,Jos Teaching,Outpatient,Hypertension,17.2,93,74,31,0,33146,4,0
+P1226,2026-04,41,Female,Abuja Clinic,Internal Medicine,Hypertension,23.3,113,82,71,0,32316,4,0
+P1227,2026-07,27,Female,Zonkwa General,Maternity,Diabetes,23.6,137,159,85,2,50703,4,0
+P1228,2026-10,4,Female,Kano Specialist,Internal Medicine,Pneumonia,22.6,99,119,46,0,27540,5,0
+P1229,2026-04,45,Male,Abuja Clinic,Maternity,Hypertension,30.5,109,118,59,0,23240,3,1
+P1230,2026-08,81,Male,Kano Specialist,Maternity,Infection,19.5,120,106,99,5,120671,2,1
+P1231,2026-12,41,Female,Zonkwa General,Maternity,Infection,26.5,127,60,60,1,39111,5,0
+P1232,2026-07,73,Female,Zonkwa General,Outpatient,Malaria,27.9,118,151,101,0,35833,4,0
+P1233,2026-10,19,Female,Kaduna Central,Emergency,Asthma,25.4,94,121,15,0,31000,4,0
+P1234,2026-01,23,Female,Jos Teaching,Maternity,Maternal Care,32.2,124,153,120,1,39913,4,0
+P1235,2026-02,21,Female,Kaduna Central,Maternity,Maternal Care,21.0,112,145,5,5,103089,4,1
+P1236,2026-04,30,Male,Kaduna Central,Internal Medicine,Hypertension,22.9,109,130,32,0,15713,5,1
+P1237,2026-04,24,Male,Zonkwa General,Emergency,Infection,34.8,149,129,73,4,105424,4,1
+P1238,2026-07,80,Male,Zonkwa General,Paediatrics,Malaria,19.7,157,126,56,2,50483,4,1
+P1239,2026-04,39,Female,Zonkwa General,Maternity,Maternal Care,24.7,102,84,75,7,155739,3,1
+P1240,2026-02,44,Female,Kaduna Central,Surgery,Diabetes,29.1,98,129,87,0,20722,4,1
+P1241,2026-07,45,Female,Abuja Clinic,Surgery,Diabetes,32.9,120,98,50,5,119379,5,1
+P1242,2026-12,50,Male,Abuja Clinic,Internal Medicine,Hypertension,33.2,147,78,145,3,87336,3,0
+P1243,2026-06,65,Male,Kaduna Central,Emergency,Pneumonia,27.2,136,104,101,2,73027,4,1
+P1244,2026-06,49,Female,Kaduna Central,Maternity,Diabetes,23.6,173,115,98,2,63626,4,0
+P1245,2026-10,60,Female,Jos Teaching,Outpatient,Malaria,18.3,133,116,83,0,18797,5,1
+P1246,2026-05,65,Female,Kano Specialist,Maternity,Asthma,27.5,135,138,30,7,137121,4,1
+P1247,2026-08,56,Male,Jos Teaching,Paediatrics,Infection,29.4,113,157,60,4,93804,3,0
+P1248,2026-01,52,Female,Kano Specialist,Outpatient,Infection,26.3,123,119,28,0,27304,4,1
+P1249,2026-02,41,Female,Zonkwa General,Emergency,Malaria,27.5,101,92,78,1,43007,4,0
+P1250,2026-06,14,Female,Kano Specialist,Internal Medicine,Infection,24.4,126,127,76,2,62226,4,0
+P1251,2026-09,49,Male,Kaduna Central,Paediatrics,Pneumonia,31.7,143,82,145,4,101922,3,0
+P1252,2026-11,27,Female,Zonkwa General,Emergency,Malaria,32.7,142,123,24,7,148916,4,0
+P1253,2026-03,13,Male,Zonkwa General,Emergency,Hypertension,21.2,99,147,64,4,96960,3,0
+P1254,2026-08,69,Male,Zonkwa General,Paediatrics,Hypertension,21.0,129,105,66,4,84526,5,1
+P1255,2026-02,38,Female,Kano Specialist,Maternity,Maternal Care,18.6,100,94,54,0,11383,3,0
+P1256,2026-12,65,Female,Jos Teaching,Surgery,Hypertension,25.8,145,74,48,0,10019,4,1
+P1257,2026-08,63,Female,Zonkwa General,Maternity,Malaria,24.8,156,140,76,1,41983,3,0
+P1258,2026-07,42,Male,Zonkwa General,Internal Medicine,Hypertension,19.6,124,129,39,0,34132,4,0
+P1259,2026-06,56,Male,Zonkwa General,Emergency,Pneumonia,14,121,60,69,3,71671,5,1
+P1260,2026-05,33,Male,Jos Teaching,Surgery,Hypertension,14,123,82,119,3,80876,5,0
+P1261,2026-03,1,Female,Zonkwa General,Emergency,Infection,29.7,114,158,26,5,120642,4,0
+P1262,2026-10,71,Male,Jos Teaching,Emergency,Hypertension,26.4,142,150,65,0,29759,3,1
+P1263,2026-02,41,Female,Abuja Clinic,Emergency,Malaria,24.3,102,60,5,6,129274,4,0
+P1264,2026-04,50,Female,Kaduna Central,Outpatient,Infection,22.6,156,81,8,0,22749,4,0
+P1265,2026-08,56,Female,Zonkwa General,Surgery,Malaria,24.3,134,83,102,4,89972,4,0
+P1266,2026-10,22,Female,Jos Teaching,Maternity,Injury,30.5,133,130,75,6,124418,3,0
+P1267,2026-12,21,Female,Abuja Clinic,Paediatrics,Infection,22.2,107,91,96,4,86737,4,1
+P1268,2026-09,18,Male,Kaduna Central,Paediatrics,Infection,30.2,104,125,90,6,143286,3,0
+P1269,2026-11,31,Male,Abuja Clinic,Surgery,Diabetes,26.5,119,116,36,1,47422,3,0
+P1270,2026-07,54,Male,Abuja Clinic,Surgery,Malaria,24.5,148,121,95,4,95451,4,1
+P1271,2026-05,25,Male,Jos Teaching,Maternity,Diabetes,23.4,155,101,123,2,66375,3,0
+P1272,2026-01,25,Female,Zonkwa General,Paediatrics,Asthma,23.0,118,135,61,2,48517,4,0
+P1273,2026-04,39,Female,Zonkwa General,Maternity,Maternal Care,25.9,124,68,115,0,16137,4,0
+P1274,2026-12,59,Male,Kano Specialist,Emergency,Diabetes,26.3,133,106,109,5,107785,4,1
+P1275,2026-04,7,Male,Zonkwa General,Paediatrics,Asthma,33.7,122,131,61,4,91405,5,0
+P1276,2026-10,42,Male,Abuja Clinic,Emergency,Infection,33.3,111,152,81,2,67899,3,0
+P1277,2026-02,60,Female,Abuja Clinic,Paediatrics,Diabetes,26.5,140,114,59,6,129057,3,0
+P1278,2026-10,8,Male,Jos Teaching,Maternity,Injury,20.8,88,103,40,5,109811,4,0
+P1279,2026-02,28,Female,Kaduna Central,Maternity,Maternal Care,23.1,85,60,68,2,70390,3,0
+P1280,2026-04,31,Male,Zonkwa General,Maternity,Injury,26.0,116,131,90,0,29223,4,0
+P1281,2026-05,25,Female,Abuja Clinic,Maternity,Maternal Care,19.3,87,117,94,5,121404,4,0
+P1282,2026-07,45,Female,Jos Teaching,Emergency,Asthma,26.3,114,128,60,8,163377,4,0
+P1283,2026-05,44,Male,Abuja Clinic,Paediatrics,Injury,17.8,143,105,64,3,76493,3,0
+P1284,2026-04,39,Female,Abuja Clinic,Surgery,Asthma,26.3,85,119,103,1,42228,3,0
+P1285,2026-10,37,Male,Zonkwa General,Outpatient,Injury,29.6,120,134,103,0,19620,4,0
+P1286,2026-07,40,Male,Zonkwa General,Outpatient,Hypertension,24.7,128,125,125,0,28675,3,0
+P1287,2026-02,30,Male,Kano Specialist,Outpatient,Hypertension,20.2,106,103,89,0,28054,5,1
+P1288,2026-08,43,Male,Kaduna Central,Emergency,Malaria,21.9,137,122,104,3,70349,4,0
+P1289,2026-02,45,Male,Kaduna Central,Paediatrics,Asthma,14,129,64,79,5,104794,5,1
+P1290,2026-09,25,Female,Abuja Clinic,Maternity,Maternal Care,24.3,92,121,55,0,28356,3,1
+P1291,2026-06,66,Female,Kano Specialist,Maternity,Diabetes,24.2,142,60,44,0,18553,4,0
+P1292,2026-02,27,Female,Kano Specialist,Maternity,Maternal Care,27.0,110,88,79,4,89502,4,0
+P1293,2026-04,62,Male,Jos Teaching,Maternity,Infection,22.4,110,104,51,0,19656,4,1
+P1294,2026-02,20,Female,Zonkwa General,Paediatrics,Malaria,19.6,117,143,13,2,56107,4,0
+P1295,2026-04,10,Female,Jos Teaching,Emergency,Injury,33.2,110,120,120,4,102669,4,0
+P1296,2026-12,27,Female,Zonkwa General,Maternity,Asthma,25.0,148,109,105,0,14465,3,1
+P1297,2026-05,19,Male,Kano Specialist,Surgery,Hypertension,27.3,102,119,88,8,157272,3,0
+P1298,2026-01,43,Male,Kaduna Central,Internal Medicine,Infection,22.3,112,87,52,0,31409,4,0
+P1299,2026-09,3,Male,Jos Teaching,Outpatient,Hypertension,28.0,122,69,64,0,30944,3,0
+P1300,2026-08,29,Female,Jos Teaching,Internal Medicine,Malaria,20.5,155,60,71,4,91156,4,0
+P1301,2026-09,34,Female,Jos Teaching,Internal Medicine,Injury,25.9,118,89,80,4,102611,3,0
+P1302,2026-10,45,Female,Kaduna Central,Surgery,Diabetes,37.9,133,113,30,0,14849,5,1
+P1303,2026-04,15,Female,Jos Teaching,Internal Medicine,Pneumonia,24.4,113,116,67,3,64749,5,0
+P1304,2026-11,40,Male,Abuja Clinic,Paediatrics,Injury,32.4,155,80,62,1,41136,3,0
+P1305,2026-09,55,Male,Kano Specialist,Outpatient,Injury,28.9,139,90,87,0,21943,3,0
+P1306,2026-09,21,Female,Jos Teaching,Surgery,Malaria,19.8,110,72,77,0,17469,3,0
+P1307,2026-01,55,Male,Kaduna Central,Internal Medicine,Malaria,32.3,139,150,63,3,73660,2,0
+P1308,2026-07,18,Female,Kaduna Central,Maternity,Maternal Care,21.1,111,92,5,5,101215,5,0
+P1309,2026-08,56,Male,Kano Specialist,Maternity,Hypertension,23.2,104,153,12,3,65775,4,0
+P1310,2026-07,9,Male,Abuja Clinic,Surgery,Malaria,29.9,110,114,73,0,17549,4,0
+P1311,2026-09,48,Male,Abuja Clinic,Outpatient,Infection,26.2,109,72,53,0,28658,5,0
+P1312,2026-07,18,Female,Kaduna Central,Maternity,Maternal Care,20.9,122,109,99,5,121447,4,1
+P1313,2026-03,32,Female,Abuja Clinic,Maternity,Maternal Care,26.0,133,74,6,1,36159,5,0
+P1314,2026-08,34,Female,Kano Specialist,Surgery,Diabetes,32.3,118,98,97,4,107016,4,0
+P1315,2026-09,64,Male,Abuja Clinic,Maternity,Diabetes,29.0,141,100,34,0,12371,3,1
+P1316,2026-12,21,Female,Kano Specialist,Paediatrics,Diabetes,28.2,135,78,70,4,91461,4,0
+P1317,2026-09,39,Female,Jos Teaching,Maternity,Maternal Care,20.8,112,127,80,1,48139,5,1
+P1318,2026-05,66,Male,Kaduna Central,Paediatrics,Malaria,26.3,135,94,46,2,60892,3,0
+P1319,2026-05,54,Male,Zonkwa General,Paediatrics,Diabetes,32.4,158,101,120,0,15715,3,1
+P1320,2026-09,40,Female,Kano Specialist,Outpatient,Infection,25.1,131,80,81,0,23467,4,0
+P1321,2026-11,38,Male,Kaduna Central,Surgery,Hypertension,28.2,136,128,65,0,16692,4,1
+P1322,2026-03,9,Female,Kano Specialist,Internal Medicine,Pneumonia,28.3,141,93,5,5,99275,3,0
+P1323,2026-05,46,Male,Kaduna Central,Internal Medicine,Malaria,28.3,126,86,5,6,126922,5,0
+P1324,2026-06,33,Female,Jos Teaching,Surgery,Infection,21.9,98,117,80,8,163624,4,1
+P1325,2026-02,59,Female,Kaduna Central,Paediatrics,Diabetes,28.0,134,98,105,4,95088,5,1
+P1326,2026-12,54,Male,Zonkwa General,Outpatient,Hypertension,26.2,118,112,125,0,21389,3,0
+P1327,2026-01,1,Female,Zonkwa General,Maternity,Injury,23.6,85,96,58,6,132993,4,0
+P1328,2026-11,60,Male,Jos Teaching,Maternity,Pneumonia,14,107,74,87,7,147242,3,0
+P1329,2026-06,29,Female,Kano Specialist,Maternity,Malaria,26.4,102,117,63,4,93515,3,0
+P1330,2026-06,52,Male,Zonkwa General,Outpatient,Diabetes,24.9,126,169,82,0,27447,3,1
+P1331,2026-02,26,Female,Jos Teaching,Internal Medicine,Hypertension,26.6,113,119,73,4,105421,2,0
+P1332,2026-12,54,Male,Abuja Clinic,Internal Medicine,Injury,25.5,154,120,68,3,72381,3,0
+P1333,2026-10,77,Male,Kaduna Central,Internal Medicine,Diabetes,34.5,152,115,45,7,137750,3,1
+P1334,2026-06,75,Female,Kano Specialist,Emergency,Hypertension,25.6,124,153,134,1,52812,3,0
+P1335,2026-03,19,Female,Jos Teaching,Maternity,Maternal Care,23.8,112,109,51,1,46086,4,0
+P1336,2026-05,54,Male,Kaduna Central,Internal Medicine,Pneumonia,26.3,116,62,160,5,124783,3,0
+P1337,2026-07,53,Female,Jos Teaching,Outpatient,Hypertension,29.2,134,166,37,0,29520,4,1
+P1338,2026-03,7,Female,Jos Teaching,Emergency,Asthma,18.1,85,173,35,1,39169,5,0
+P1339,2026-08,22,Female,Jos Teaching,Maternity,Maternal Care,31.2,136,125,100,4,102927,4,0
+P1340,2026-08,38,Male,Kaduna Central,Surgery,Hypertension,18.2,106,83,66,2,69393,3,0
+P1341,2026-01,25,Female,Zonkwa General,Internal Medicine,Asthma,18.5,99,132,134,3,83441,2,1
+P1342,2026-05,46,Female,Kano Specialist,Maternity,Malaria,26.3,149,112,53,4,94937,5,1
+P1343,2026-04,41,Male,Jos Teaching,Outpatient,Malaria,26.9,109,79,10,0,18483,4,0
+P1344,2026-04,33,Female,Kaduna Central,Internal Medicine,Malaria,26.8,100,62,70,2,64527,3,1
+P1345,2026-03,31,Male,Kaduna Central,Outpatient,Diabetes,26.7,115,85,90,0,11812,3,0
+P1346,2026-05,66,Male,Jos Teaching,Maternity,Infection,22.4,151,106,84,3,66881,3,1
+P1347,2026-02,42,Male,Zonkwa General,Internal Medicine,Malaria,33.6,140,111,35,5,114583,5,0
+P1348,2026-07,19,Female,Abuja Clinic,Emergency,Hypertension,28.5,124,135,112,2,53993,3,0
+P1349,2026-10,65,Female,Kano Specialist,Emergency,Hypertension,29.7,106,105,55,0,13687,4,1
+P1350,2026-03,35,Female,Kano Specialist,Maternity,Maternal Care,18.1,104,117,34,0,12446,4,0
+P1351,2026-09,21,Female,Zonkwa General,Maternity,Infection,28.7,89,101,45,2,65744,5,0
+P1352,2026-09,30,Male,Jos Teaching,Outpatient,Asthma,20.4,141,123,26,0,32711,4,0
+P1353,2026-04,26,Female,Jos Teaching,Outpatient,Pneumonia,20.8,97,60,17,0,13775,4,1
+P1354,2026-06,40,Male,Kano Specialist,Paediatrics,Pneumonia,23.8,85,132,20,9,194082,5,0
+P1355,2026-12,38,Female,Kaduna Central,Internal Medicine,Diabetes,25.6,133,110,143,5,108019,4,0
+P1356,2026-09,52,Male,Kaduna Central,Outpatient,Pneumonia,22.9,134,138,29,0,20152,5,1
+P1357,2026-08,25,Male,Kaduna Central,Outpatient,Malaria,20.5,133,102,130,0,26237,4,0
+P1358,2026-11,33,Female,Kaduna Central,Outpatient,Malaria,17.0,85,124,93,0,14145,3,0
+P1359,2026-12,41,Female,Jos Teaching,Outpatient,Pneumonia,30.8,149,111,132,0,22320,4,0
+P1360,2026-09,45,Female,Jos Teaching,Outpatient,Hypertension,26.0,116,130,92,0,24979,3,1
+P1361,2026-06,31,Male,Abuja Clinic,Paediatrics,Malaria,19.8,128,105,58,1,47365,4,1
+P1362,2026-04,30,Male,Kaduna Central,Maternity,Infection,32.4,142,113,74,5,119557,4,0
+P1363,2026-02,39,Male,Abuja Clinic,Outpatient,Pneumonia,26.9,131,147,119,0,17572,3,1
+P1364,2026-12,26,Female,Kano Specialist,Maternity,Maternal Care,24.0,108,69,61,4,101908,4,0
+P1365,2026-07,63,Male,Zonkwa General,Outpatient,Asthma,23.1,153,76,40,0,16186,3,1
+P1366,2026-09,6,Female,Kano Specialist,Internal Medicine,Infection,22.0,112,96,56,4,90285,4,0
+P1367,2026-12,50,Female,Zonkwa General,Internal Medicine,Hypertension,32.5,151,139,29,1,42459,4,1
+P1368,2026-12,41,Male,Kano Specialist,Paediatrics,Infection,20.6,97,121,45,0,30631,4,0
+P1369,2026-02,48,Female,Kano Specialist,Paediatrics,Infection,28.6,130,77,101,3,75226,3,0
+P1370,2026-05,46,Male,Kaduna Central,Maternity,Malaria,27.0,95,80,137,1,42676,4,0
+P1371,2026-05,55,Female,Kano Specialist,Maternity,Injury,18.1,140,114,127,3,79136,4,1
+P1372,2026-05,42,Female,Zonkwa General,Maternity,Injury,19.1,137,128,114,4,103680,4,0
+P1373,2026-11,69,Female,Kaduna Central,Paediatrics,Asthma,26.6,106,119,127,1,38485,4,0
+P1374,2026-02,70,Female,Jos Teaching,Emergency,Hypertension,31.0,125,117,51,4,105957,4,1
+P1375,2026-08,35,Male,Zonkwa General,Maternity,Pneumonia,17.3,143,78,138,0,35811,4,0
+P1376,2026-01,21,Female,Abuja Clinic,Emergency,Pneumonia,19.5,100,80,26,0,22505,4,0
+P1377,2026-04,1,Female,Abuja Clinic,Outpatient,Infection,19.4,102,73,83,0,11431,5,0
+P1378,2026-11,64,Female,Kano Specialist,Internal Medicine,Diabetes,29.1,105,172,95,1,30991,4,0
+P1379,2026-02,48,Female,Zonkwa General,Internal Medicine,Hypertension,25.4,122,128,20,0,28598,4,0
+P1380,2026-07,85,Female,Abuja Clinic,Outpatient,Hypertension,22.3,142,113,68,0,22223,4,0
+P1381,2026-03,15,Male,Kaduna Central,Outpatient,Diabetes,19.3,93,72,67,0,30844,3,0
+P1382,2026-10,70,Female,Zonkwa General,Outpatient,Diabetes,29.0,162,120,41,0,26751,4,1
+P1383,2026-08,30,Male,Abuja Clinic,Maternity,Pneumonia,25.6,107,110,101,0,13644,4,0
+P1384,2026-04,18,Female,Jos Teaching,Paediatrics,Infection,23.4,111,87,44,3,66993,4,0
+P1385,2026-08,38,Male,Kano Specialist,Emergency,Pneumonia,29.5,114,60,31,1,47892,2,0
+P1386,2026-04,10,Male,Kano Specialist,Surgery,Injury,27.8,97,113,65,2,53700,5,0
+P1387,2026-06,31,Female,Jos Teaching,Outpatient,Malaria,20.0,92,69,180,0,37166,4,0
+P1388,2026-06,18,Female,Kano Specialist,Outpatient,Injury,27.7,118,177,5,0,29698,5,0
+P1389,2026-02,43,Male,Kaduna Central,Outpatient,Hypertension,21.5,117,84,27,0,9286,3,0
+P1390,2026-05,22,Female,Jos Teaching,Maternity,Maternal Care,31.6,123,123,98,2,55431,4,0
+P1391,2026-02,41,Female,Kaduna Central,Maternity,Maternal Care,21.9,116,130,47,4,102399,4,0
+P1392,2026-11,22,Male,Kano Specialist,Internal Medicine,Hypertension,31.8,134,106,37,3,87102,5,1
+P1393,2026-03,1,Male,Jos Teaching,Paediatrics,Infection,34.1,108,137,63,3,70048,3,1
+P1394,2026-12,42,Female,Jos Teaching,Emergency,Infection,31.0,145,137,81,6,139566,3,1
+P1395,2026-02,18,Male,Kaduna Central,Paediatrics,Infection,28.2,117,127,24,3,69034,5,0
+P1396,2026-10,58,Female,Kano Specialist,Paediatrics,Infection,22.2,115,102,114,4,107441,5,0
+P1397,2026-11,27,Female,Abuja Clinic,Maternity,Maternal Care,22.2,128,163,36,0,17080,4,0
+P1398,2026-05,18,Female,Kaduna Central,Maternity,Maternal Care,25.8,94,60,141,0,36936,3,0
+P1399,2026-08,47,Male,Kano Specialist,Paediatrics,Asthma,25.8,101,93,35,3,73542,4,0
+P1400,2026-12,32,Female,Kano Specialist,Paediatrics,Injury,24.6,114,108,57,1,34806,4,0
+P1401,2026-11,68,Male,Abuja Clinic,Surgery,Diabetes,26.7,155,101,103,5,120775,3,1
+P1402,2026-04,25,Female,Kano Specialist,Emergency,Infection,24.5,105,94,81,4,90932,4,0
+P1403,2026-05,37,Female,Jos Teaching,Maternity,Maternal Care,24.3,92,142,32,4,105977,4,0
+P1404,2026-10,78,Male,Zonkwa General,Internal Medicine,Asthma,23.0,112,107,36,5,124113,5,0
+P1405,2026-01,9,Male,Jos Teaching,Maternity,Infection,19.7,96,130,60,6,140551,4,0
+P1406,2026-12,12,Female,Zonkwa General,Outpatient,Malaria,20.6,93,127,105,0,31061,3,0
+P1407,2026-02,17,Male,Zonkwa General,Emergency,Diabetes,25.5,113,134,36,6,142398,5,0
+P1408,2026-03,54,Male,Kano Specialist,Outpatient,Injury,26.1,118,130,5,0,8532,3,1
+P1409,2026-03,52,Male,Abuja Clinic,Maternity,Hypertension,26.0,143,137,5,1,37857,5,0
+P1410,2026-08,30,Female,Abuja Clinic,Maternity,Maternal Care,28.6,107,97,52,0,28278,3,0
+P1411,2026-05,84,Female,Jos Teaching,Surgery,Pneumonia,20.6,151,88,46,5,112834,4,0
+P1412,2026-03,19,Female,Jos Teaching,Maternity,Maternal Care,27.8,106,131,125,5,111148,4,1
+P1413,2026-10,45,Female,Abuja Clinic,Maternity,Pneumonia,29.7,129,109,69,6,143055,3,0
+P1414,2026-05,6,Male,Kaduna Central,Surgery,Malaria,15.8,85,109,55,3,83289,4,0
+P1415,2026-05,48,Female,Abuja Clinic,Internal Medicine,Infection,24.3,130,97,55,11,218637,4,1
+P1416,2026-12,42,Male,Zonkwa General,Emergency,Diabetes,27.5,106,104,99,5,126823,5,0
+P1417,2026-04,44,Female,Zonkwa General,Surgery,Malaria,27.5,133,121,5,7,134526,4,0
+P1418,2026-01,51,Male,Abuja Clinic,Paediatrics,Infection,31.3,146,103,32,0,23267,4,0
+P1419,2026-03,51,Male,Zonkwa General,Maternity,Malaria,29.0,143,148,68,4,106795,3,0
+P1420,2026-03,22,Male,Zonkwa General,Outpatient,Malaria,26.5,140,122,59,0,25382,5,0
+P1421,2026-12,59,Female,Abuja Clinic,Emergency,Diabetes,31.4,133,123,73,1,37405,4,1
+P1422,2026-03,26,Female,Abuja Clinic,Maternity,Maternal Care,20.2,91,115,105,0,13839,3,0
+P1423,2026-06,55,Female,Abuja Clinic,Surgery,Diabetes,26.2,114,127,98,4,103087,3,0
+P1424,2026-04,41,Male,Kano Specialist,Surgery,Asthma,21.0,140,74,80,5,115990,2,0
+P1425,2026-12,17,Female,Zonkwa General,Emergency,Hypertension,26.2,115,60,47,7,160218,4,0
+P1426,2026-03,16,Female,Kaduna Central,Paediatrics,Infection,20.6,104,103,47,2,65139,5,0
+P1427,2026-07,41,Female,Jos Teaching,Maternity,Maternal Care,30.8,112,99,65,5,108784,4,0
+P1428,2026-11,41,Female,Kano Specialist,Emergency,Asthma,29.9,133,125,88,6,138889,4,0
+P1429,2026-01,25,Female,Kaduna Central,Outpatient,Pneumonia,26.1,129,88,132,0,30272,3,0
+P1430,2026-06,38,Male,Kano Specialist,Emergency,Infection,27.7,126,135,27,1,37343,5,1
+P1431,2026-10,48,Male,Jos Teaching,Maternity,Diabetes,31.3,116,141,86,9,187009,4,0
+P1432,2026-02,50,Male,Kano Specialist,Paediatrics,Diabetes,27.3,143,126,94,5,121571,3,1
+P1433,2026-07,56,Female,Jos Teaching,Outpatient,Asthma,29.9,147,131,118,0,17688,2,1
+P1434,2026-10,24,Male,Abuja Clinic,Outpatient,Pneumonia,22.9,87,111,85,0,33160,4,0
+P1435,2026-02,39,Female,Kaduna Central,Maternity,Maternal Care,22.2,118,132,38,0,33239,5,0
+P1436,2026-03,55,Female,Kano Specialist,Emergency,Pneumonia,24.3,120,108,51,4,94233,4,0
+P1437,2026-05,37,Female,Kano Specialist,Internal Medicine,Diabetes,19.6,128,68,5,1,29607,4,0
+P1438,2026-07,28,Male,Jos Teaching,Maternity,Malaria,14.6,135,84,5,3,78665,4,0
+P1439,2026-07,42,Female,Kano Specialist,Maternity,Maternal Care,22.3,119,71,5,6,140623,5,0
+P1440,2026-03,51,Female,Kano Specialist,Outpatient,Diabetes,26.9,136,154,37,0,15477,5,1
+P1441,2026-10,41,Female,Zonkwa General,Maternity,Asthma,17.1,108,123,101,8,178978,3,0
+P1442,2026-04,43,Male,Abuja Clinic,Outpatient,Asthma,23.5,105,86,40,0,27607,3,1
+P1443,2026-06,51,Male,Abuja Clinic,Paediatrics,Malaria,25.4,126,60,61,2,70950,4,0
+P1444,2026-09,52,Male,Kaduna Central,Outpatient,Malaria,24.4,132,111,39,0,27576,4,0
+P1445,2026-03,1,Female,Jos Teaching,Paediatrics,Diabetes,21.9,85,91,57,0,35061,5,0
+P1446,2026-04,24,Female,Jos Teaching,Outpatient,Pneumonia,26.3,130,85,105,0,28048,3,0
+P1447,2026-02,11,Male,Kaduna Central,Internal Medicine,Injury,29.1,121,140,65,6,121037,4,1
+P1448,2026-06,64,Female,Zonkwa General,Outpatient,Diabetes,29.6,152,60,60,0,25508,4,0
+P1449,2026-02,40,Female,Abuja Clinic,Maternity,Maternal Care,31.8,121,109,30,5,113044,4,0
+P1450,2026-03,39,Female,Jos Teaching,Emergency,Hypertension,17.8,132,60,65,4,97168,4,0
+P1451,2026-12,35,Female,Jos Teaching,Maternity,Injury,20.1,105,96,118,1,54188,4,0
+P1452,2026-02,42,Male,Kano Specialist,Paediatrics,Injury,22.7,94,90,40,1,42287,4,1
+P1453,2026-03,63,Female,Kano Specialist,Maternity,Pneumonia,19.6,113,91,61,1,48357,4,0
+P1454,2026-10,52,Male,Jos Teaching,Outpatient,Injury,25.5,87,144,45,0,25673,5,0
+P1455,2026-05,39,Male,Abuja Clinic,Maternity,Asthma,25.1,99,89,81,1,45920,4,1
+P1456,2026-09,62,Male,Abuja Clinic,Emergency,Infection,25.4,165,66,59,4,85860,5,0
+P1457,2026-01,18,Female,Kano Specialist,Maternity,Maternal Care,24.9,114,88,24,0,14560,5,0
+P1458,2026-01,64,Female,Abuja Clinic,Outpatient,Diabetes,26.2,135,78,91,0,29477,4,1
+P1459,2026-01,59,Male,Jos Teaching,Maternity,Hypertension,25.0,131,131,33,4,91318,5,0
+P1460,2026-07,26,Female,Jos Teaching,Surgery,Infection,20.1,107,150,109,3,74111,5,0
+P1461,2026-10,41,Male,Kaduna Central,Maternity,Malaria,26.4,125,92,93,2,54381,3,0
+P1462,2026-09,87,Male,Kano Specialist,Paediatrics,Hypertension,26.3,122,90,78,6,128760,3,0
+P1463,2026-04,48,Male,Kaduna Central,Internal Medicine,Hypertension,22.4,122,136,21,6,139382,4,0
+P1464,2026-06,47,Male,Kano Specialist,Maternity,Diabetes,27.3,98,70,43,4,100025,5,0
+P1465,2026-06,26,Male,Kano Specialist,Outpatient,Malaria,19.3,128,110,87,0,25773,4,0
+P1466,2026-11,30,Male,Zonkwa General,Outpatient,Diabetes,25.4,119,111,145,0,28204,4,0
+P1467,2026-02,23,Male,Abuja Clinic,Paediatrics,Asthma,18.4,100,74,106,1,37834,3,0
+P1468,2026-10,21,Male,Zonkwa General,Emergency,Asthma,24.2,105,125,108,5,126601,4,1
+P1469,2026-05,47,Female,Kaduna Central,Emergency,Infection,25.6,154,152,137,0,31357,3,0
+P1470,2026-03,23,Female,Kano Specialist,Maternity,Maternal Care,18.8,117,130,97,7,148124,4,0
+P1471,2026-10,43,Male,Kano Specialist,Paediatrics,Hypertension,23.6,124,131,43,1,42407,3,1
+P1472,2026-12,42,Female,Zonkwa General,Maternity,Maternal Care,26.0,136,130,8,2,59434,5,0
+P1473,2026-09,55,Male,Kano Specialist,Outpatient,Asthma,28.5,116,131,70,0,18082,4,0
+P1474,2026-08,59,Male,Kaduna Central,Emergency,Pneumonia,25.4,155,174,16,2,50377,4,1
+P1475,2026-11,47,Male,Abuja Clinic,Outpatient,Infection,19.7,124,116,43,0,15668,4,1
+P1476,2026-09,41,Female,Zonkwa General,Maternity,Maternal Care,29.8,133,165,67,2,50198,3,0
+P1477,2026-10,60,Female,Kano Specialist,Maternity,Injury,17.7,124,64,77,5,111250,5,0
+P1478,2026-06,43,Female,Jos Teaching,Surgery,Asthma,33.1,151,95,5,6,135452,3,1
+P1479,2026-02,33,Female,Kaduna Central,Maternity,Maternal Care,25.1,122,149,28,2,62824,3,0
+P1480,2026-10,14,Male,Zonkwa General,Maternity,Asthma,21.3,85,126,22,3,84834,3,0
+P1481,2026-12,42,Female,Zonkwa General,Maternity,Maternal Care,28.1,118,104,33,0,28729,4,1
+P1482,2026-02,48,Male,Jos Teaching,Internal Medicine,Infection,25.8,125,68,119,0,22565,3,0
+P1483,2026-02,35,Male,Abuja Clinic,Emergency,Malaria,31.7,116,60,50,3,70753,5,0
+P1484,2026-09,9,Female,Abuja Clinic,Surgery,Hypertension,28.4,133,134,49,2,60194,4,0
+P1485,2026-12,30,Female,Zonkwa General,Surgery,Infection,25.9,113,130,54,8,175678,4,0
+P1486,2026-07,80,Female,Abuja Clinic,Emergency,Infection,19.2,122,80,106,7,145482,4,1
+P1487,2026-11,21,Male,Jos Teaching,Internal Medicine,Malaria,25.1,95,104,5,2,68649,4,0
+P1488,2026-08,37,Female,Kaduna Central,Surgery,Malaria,22.7,119,155,97,5,123058,4,0
+P1489,2026-02,24,Female,Abuja Clinic,Internal Medicine,Malaria,18.8,96,76,103,5,112859,4,1
+P1490,2026-09,47,Female,Abuja Clinic,Internal Medicine,Pneumonia,25.9,99,142,121,1,43262,4,0
+P1491,2026-01,34,Female,Zonkwa General,Maternity,Maternal Care,24.2,103,104,97,3,83723,3,0
+P1492,2026-07,21,Male,Kano Specialist,Emergency,Asthma,33.2,111,127,24,0,24929,3,0
+P1493,2026-08,30,Female,Abuja Clinic,Emergency,Asthma,25.3,158,74,31,6,132212,3,0
+P1494,2026-07,48,Male,Abuja Clinic,Internal Medicine,Injury,25.5,163,107,53,6,126522,5,0
+P1495,2026-11,50,Male,Kaduna Central,Emergency,Hypertension,20.0,104,118,57,5,113701,3,0
+P1496,2026-01,40,Male,Kaduna Central,Emergency,Pneumonia,23.8,111,71,129,8,173105,3,1
+P1497,2026-10,47,Female,Kano Specialist,Maternity,Asthma,19.7,125,61,42,5,101151,2,0
+P1498,2026-08,21,Female,Zonkwa General,Surgery,Diabetes,27.2,88,107,56,6,128722,4,0
+P1499,2026-09,20,Female,Jos Teaching,Maternity,Infection,28.4,131,60,86,9,177366,4,0
+P1500,2026-02,45,Male,Kaduna Central,Internal Medicine,Pneumonia,17.6,112,108,22,3,69615,3,0
+P1501,2026-01,31,Male,Zonkwa General,Surgery,Pneumonia,25.8,132,101,65,3,85004,4,0
+P1502,2026-05,76,Male,Jos Teaching,Outpatient,Injury,19.4,144,90,78,0,12414,4,0
+P1503,2026-05,44,Female,Kaduna Central,Outpatient,Malaria,24.2,121,77,60,0,12254,4,1
+P1504,2026-11,32,Male,Jos Teaching,Emergency,Pneumonia,19.9,121,117,77,0,31441,3,1
+P1505,2026-12,40,Female,Zonkwa General,Internal Medicine,Diabetes,25.0,102,68,74,3,73340,3,0
+P1506,2026-01,20,Female,Zonkwa General,Maternity,Maternal Care,20.6,138,93,71,1,51577,4,0
+P1507,2026-01,27,Male,Kaduna Central,Emergency,Malaria,28.7,123,99,62,2,59566,4,1
+P1508,2026-07,11,Female,Kaduna Central,Outpatient,Malaria,27.1,87,81,71,0,13136,5,0
+P1509,2026-03,26,Female,Kano Specialist,Emergency,Infection,23.7,100,106,103,4,102571,4,0
+P1510,2026-03,37,Male,Jos Teaching,Outpatient,Infection,31.4,143,147,73,0,17611,3,1
+P1511,2026-06,33,Female,Jos Teaching,Internal Medicine,Infection,29.9,109,96,65,8,177863,4,0
+P1512,2026-08,42,Female,Kaduna Central,Paediatrics,Diabetes,17.7,85,64,125,5,111024,2,0
+P1513,2026-02,67,Female,Kano Specialist,Outpatient,Asthma,31.5,115,135,89,0,12064,4,0
+P1514,2026-10,47,Male,Zonkwa General,Emergency,Malaria,21.7,115,120,8,1,48418,4,1
+P1515,2026-05,49,Male,Kaduna Central,Maternity,Pneumonia,30.9,150,102,99,4,84749,5,0
+P1516,2026-10,21,Female,Kano Specialist,Maternity,Maternal Care,23.2,117,134,97,1,32859,5,0
+P1517,2026-09,47,Male,Kano Specialist,Internal Medicine,Injury,29.2,130,149,84,0,15518,4,0
+P1518,2026-02,56,Female,Jos Teaching,Emergency,Asthma,23.7,140,82,63,4,86109,3,0
+P1519,2026-04,18,Female,Abuja Clinic,Emergency,Asthma,22.7,124,108,60,0,34332,3,0
+P1520,2026-03,12,Male,Kano Specialist,Outpatient,Asthma,21.4,103,105,61,0,29251,5,0
+P1521,2026-12,33,Male,Zonkwa General,Paediatrics,Diabetes,24.9,117,120,73,3,65396,3,0
+P1522,2026-12,27,Female,Kaduna Central,Outpatient,Malaria,28.1,140,115,20,0,22015,5,0
+P1523,2026-02,13,Female,Jos Teaching,Emergency,Hypertension,26.7,117,118,67,2,71353,4,0
+P1524,2026-10,27,Female,Abuja Clinic,Outpatient,Pneumonia,31.8,114,88,43,0,33968,4,0
+P1525,2026-05,32,Female,Kano Specialist,Surgery,Asthma,16.7,100,136,98,5,103251,3,0
+P1526,2026-08,78,Male,Zonkwa General,Internal Medicine,Pneumonia,28.2,115,134,60,1,31549,4,1
+P1527,2026-04,40,Female,Jos Teaching,Maternity,Maternal Care,24.7,141,108,5,1,47981,5,0
+P1528,2026-10,55,Male,Kano Specialist,Outpatient,Injury,25.3,116,121,32,0,28351,5,0
+P1529,2026-11,49,Male,Abuja Clinic,Paediatrics,Diabetes,22.7,123,88,38,2,50083,4,0
+P1530,2026-03,15,Female,Jos Teaching,Internal Medicine,Diabetes,30.7,106,78,61,4,95254,2,0
+P1531,2026-07,22,Female,Kano Specialist,Maternity,Maternal Care,29.3,91,123,6,8,159523,4,0
+P1532,2026-02,55,Female,Kaduna Central,Maternity,Diabetes,14.7,85,70,57,3,66555,4,0
+P1533,2026-01,14,Male,Jos Teaching,Maternity,Malaria,19.3,95,148,6,6,121905,4,0
+P1534,2026-03,52,Male,Kaduna Central,Emergency,Hypertension,27.3,140,117,76,7,141206,5,1
+P1535,2026-06,1,Male,Kano Specialist,Emergency,Hypertension,19.3,113,122,61,6,142538,3,1
+P1536,2026-07,51,Female,Kano Specialist,Internal Medicine,Asthma,24.0,130,131,28,8,173895,3,0
+P1537,2026-11,27,Female,Jos Teaching,Emergency,Hypertension,33.0,125,123,7,3,86262,4,0
+P1538,2026-06,72,Male,Kano Specialist,Outpatient,Injury,39.7,186,118,60,0,34958,3,0
+P1539,2026-07,5,Female,Abuja Clinic,Paediatrics,Malaria,16.3,93,79,31,1,31500,5,0
+P1540,2026-08,36,Male,Jos Teaching,Paediatrics,Infection,26.8,92,104,72,1,50585,4,0
+P1541,2026-03,43,Female,Kaduna Central,Maternity,Malaria,16.1,133,95,37,0,19743,3,1
+P1542,2026-03,60,Male,Kano Specialist,Emergency,Injury,18.8,144,60,5,1,47079,4,1
+P1543,2026-05,43,Male,Kano Specialist,Outpatient,Asthma,22.5,117,140,55,0,31263,4,0
+P1544,2026-07,8,Female,Jos Teaching,Internal Medicine,Infection,25.9,88,120,74,3,72344,5,0
+P1545,2026-09,24,Male,Jos Teaching,Surgery,Diabetes,30.1,117,81,54,7,149436,3,1
+P1546,2026-05,59,Female,Kaduna Central,Maternity,Hypertension,27.8,135,141,125,2,72796,4,1
+P1547,2026-04,52,Female,Abuja Clinic,Internal Medicine,Malaria,33.3,129,164,61,3,67732,4,0
+P1548,2026-10,11,Male,Kaduna Central,Emergency,Pneumonia,34.1,172,134,109,0,13981,3,0
+P1549,2026-12,68,Female,Zonkwa General,Emergency,Asthma,28.9,157,97,77,4,86320,3,1
+P1550,2026-01,26,Male,Kaduna Central,Emergency,Injury,27.0,112,135,62,2,54946,2,0
+P1551,2026-06,18,Female,Kano Specialist,Maternity,Maternal Care,28.8,112,104,95,2,70939,4,0
+P1552,2026-08,52,Female,Jos Teaching,Surgery,Infection,24.6,128,124,94,3,79375,3,1
+P1553,2026-11,41,Female,Abuja Clinic,Surgery,Diabetes,25.7,131,120,16,1,34875,3,0
+P1554,2026-05,41,Female,Kano Specialist,Paediatrics,Pneumonia,33.9,142,110,58,4,104396,4,0
+P1555,2026-03,33,Male,Jos Teaching,Paediatrics,Malaria,19.4,135,97,50,1,40951,4,0
+P1556,2026-07,35,Female,Jos Teaching,Paediatrics,Malaria,26.1,106,93,35,1,28052,5,0
+P1557,2026-12,22,Male,Abuja Clinic,Emergency,Hypertension,28.1,118,165,93,2,52374,4,0
+P1558,2026-11,41,Female,Kano Specialist,Paediatrics,Diabetes,24.7,124,122,54,0,18615,5,0
+P1559,2026-04,46,Female,Kaduna Central,Internal Medicine,Pneumonia,23.4,112,90,90,1,39477,5,1
+P1560,2026-12,21,Female,Kano Specialist,Emergency,Pneumonia,27.0,118,132,47,2,58598,3,0
+P1561,2026-02,25,Female,Jos Teaching,Maternity,Maternal Care,20.7,107,107,71,3,73888,4,0
+P1562,2026-02,27,Female,Jos Teaching,Paediatrics,Injury,26.4,111,72,72,1,31382,5,0
+P1563,2026-06,72,Male,Zonkwa General,Emergency,Pneumonia,19.5,109,67,49,3,76293,5,1
+P1564,2026-06,16,Male,Zonkwa General,Outpatient,Injury,28.7,117,99,121,0,26695,4,0
+P1565,2026-05,16,Female,Kaduna Central,Maternity,Infection,29.0,126,143,80,5,116951,4,0
+P1566,2026-03,11,Female,Kaduna Central,Paediatrics,Pneumonia,23.7,118,116,107,3,75995,4,0
+P1567,2026-07,5,Male,Abuja Clinic,Internal Medicine,Diabetes,23.0,109,111,89,3,80334,3,0
+P1568,2026-11,46,Male,Abuja Clinic,Emergency,Injury,30.0,124,121,5,5,113870,5,1
+P1569,2026-09,25,Female,Zonkwa General,Maternity,Injury,18.2,111,82,79,5,121062,3,0
+P1570,2026-06,76,Female,Jos Teaching,Maternity,Injury,28.1,134,100,94,4,92270,5,0
+P1571,2026-01,39,Female,Zonkwa General,Paediatrics,Injury,24.4,85,78,125,1,53341,4,0
+P1572,2026-02,28,Male,Abuja Clinic,Emergency,Infection,21.7,98,98,63,6,119425,4,0
+P1573,2026-04,71,Male,Zonkwa General,Outpatient,Infection,26.1,155,123,32,0,32419,5,1
+P1574,2026-08,78,Female,Kaduna Central,Paediatrics,Hypertension,25.6,112,125,20,0,14186,4,1
+P1575,2026-03,52,Male,Kano Specialist,Emergency,Asthma,26.3,139,83,56,3,78160,4,0
+P1576,2026-01,37,Female,Kaduna Central,Outpatient,Diabetes,24.7,85,153,58,0,19040,4,1
+P1577,2026-02,55,Male,Kaduna Central,Emergency,Injury,16.3,110,60,87,3,71837,2,0
+P1578,2026-03,6,Male,Kaduna Central,Internal Medicine,Malaria,27.6,106,128,91,7,146803,3,0
+P1579,2026-01,47,Female,Zonkwa General,Paediatrics,Asthma,26.0,111,108,109,0,37140,3,0
+P1580,2026-12,21,Female,Jos Teaching,Maternity,Maternal Care,23.5,108,83,50,2,70841,3,0
+P1581,2026-10,39,Female,Jos Teaching,Outpatient,Hypertension,26.4,113,94,40,0,11549,5,0
+P1582,2026-10,23,Female,Abuja Clinic,Maternity,Maternal Care,22.4,114,83,39,4,100774,5,0
+P1583,2026-07,23,Female,Jos Teaching,Surgery,Injury,28.5,118,113,63,0,11231,4,0
+P1584,2026-04,58,Female,Zonkwa General,Surgery,Malaria,28.9,160,152,30,8,162358,4,0
+P1585,2026-01,36,Female,Zonkwa General,Surgery,Diabetes,30.9,139,101,73,5,108937,4,0
+P1586,2026-01,19,Female,Kano Specialist,Maternity,Maternal Care,32.1,142,122,96,1,43105,5,0
+P1587,2026-04,7,Male,Zonkwa General,Internal Medicine,Pneumonia,21.0,102,75,85,2,52748,3,0
+P1588,2026-01,32,Female,Jos Teaching,Maternity,Pneumonia,31.1,147,128,8,7,145242,5,0
+P1589,2026-05,38,Female,Kaduna Central,Emergency,Diabetes,20.5,117,128,77,6,128184,5,0
+P1590,2026-02,72,Male,Jos Teaching,Outpatient,Asthma,21.3,118,118,46,0,15764,4,0
+P1591,2026-09,25,Female,Abuja Clinic,Maternity,Maternal Care,24.6,106,60,104,2,61222,4,0
+P1592,2026-10,37,Female,Kaduna Central,Internal Medicine,Injury,27.1,145,144,65,3,88908,5,1
+P1593,2026-06,9,Male,Kano Specialist,Outpatient,Malaria,27.5,133,149,85,0,21813,4,0
+P1594,2026-11,45,Female,Jos Teaching,Emergency,Hypertension,23.0,145,153,85,0,26674,4,1
+P1595,2026-11,30,Male,Zonkwa General,Outpatient,Hypertension,23.6,104,101,85,0,29084,3,0
+P1596,2026-04,44,Female,Jos Teaching,Maternity,Infection,19.2,101,94,21,0,16523,4,0
+P1597,2026-01,37,Female,Kaduna Central,Maternity,Maternal Care,27.5,121,75,73,2,57849,5,0
+P1598,2026-07,16,Male,Jos Teaching,Internal Medicine,Pneumonia,19.0,113,62,95,3,81457,4,0
+P1599,2026-11,63,Female,Jos Teaching,Internal Medicine,Asthma,23.1,137,86,54,2,70313,4,0
+P1600,2026-03,14,Male,Jos Teaching,Outpatient,Diabetes,30.6,131,166,81,0,32987,4,0
+P1601,2026-02,55,Male,Zonkwa General,Paediatrics,Injury,23.1,138,145,101,1,35595,4,0
+P1602,2026-08,24,Male,Kano Specialist,Emergency,Diabetes,18.4,91,60,33,0,22751,5,1
+P1603,2026-01,31,Female,Jos Teaching,Maternity,Maternal Care,27.1,123,118,90,0,31736,5,0
+P1604,2026-02,52,Female,Zonkwa General,Surgery,Pneumonia,22.9,134,89,52,2,53360,5,0
+P1605,2026-02,36,Female,Kaduna Central,Paediatrics,Diabetes,25.3,98,115,52,5,124602,3,0
+P1606,2026-08,55,Male,Zonkwa General,Paediatrics,Injury,23.6,153,96,33,5,108212,4,1
+P1607,2026-07,19,Male,Zonkwa General,Internal Medicine,Pneumonia,27.3,110,92,80,2,68267,5,1
+P1608,2026-02,27,Male,Kaduna Central,Internal Medicine,Injury,21.7,148,92,31,2,51683,5,0
+P1609,2026-12,17,Male,Kano Specialist,Surgery,Infection,26.3,145,89,65,0,18825,3,0
+P1610,2026-08,30,Female,Abuja Clinic,Maternity,Hypertension,16.2,112,116,91,4,102141,4,0
+P1611,2026-08,44,Female,Zonkwa General,Emergency,Asthma,28.5,113,100,62,5,109283,3,1
+P1612,2026-12,65,Female,Abuja Clinic,Surgery,Asthma,17.8,135,116,67,2,71618,5,1
+P1613,2026-01,53,Female,Abuja Clinic,Maternity,Diabetes,29.4,140,142,61,2,46545,3,0
+P1614,2026-10,30,Male,Kano Specialist,Internal Medicine,Infection,24.8,105,142,95,3,66865,5,1
+P1615,2026-05,26,Female,Abuja Clinic,Maternity,Malaria,23.4,103,152,27,0,25634,5,0
+P1616,2026-11,31,Male,Abuja Clinic,Outpatient,Malaria,21.5,123,68,54,0,21674,4,0
+P1617,2026-05,27,Male,Zonkwa General,Paediatrics,Injury,25.1,100,158,30,3,66055,3,0
+P1618,2026-09,3,Female,Zonkwa General,Emergency,Infection,24.0,85,109,50,2,47343,4,0
+P1619,2026-08,11,Male,Kano Specialist,Emergency,Pneumonia,20.1,122,72,78,7,151040,4,0
+P1620,2026-02,26,Female,Abuja Clinic,Paediatrics,Infection,23.2,112,96,20,5,103244,4,0
+P1621,2026-04,49,Male,Jos Teaching,Paediatrics,Asthma,26.0,106,111,26,1,37836,3,0
+P1622,2026-09,22,Female,Abuja Clinic,Paediatrics,Pneumonia,17.7,95,82,55,2,62705,4,0
+P1623,2026-05,18,Female,Kano Specialist,Maternity,Maternal Care,28.6,97,98,56,5,118623,4,0
+P1624,2026-02,11,Female,Abuja Clinic,Surgery,Infection,28.3,128,116,69,4,88096,2,0
+P1625,2026-03,15,Female,Zonkwa General,Paediatrics,Diabetes,25.6,92,74,30,0,27610,4,0
+P1626,2026-05,54,Female,Abuja Clinic,Outpatient,Hypertension,30.8,102,132,101,0,17663,4,0
+P1627,2026-05,24,Female,Jos Teaching,Outpatient,Pneumonia,27.1,124,107,76,0,32002,2,0
+P1628,2026-06,34,Male,Jos Teaching,Maternity,Injury,24.5,85,131,54,2,60551,4,0
+P1629,2026-12,54,Female,Zonkwa General,Maternity,Asthma,23.2,117,116,71,6,142586,3,1
+P1630,2026-10,18,Female,Abuja Clinic,Paediatrics,Asthma,23.9,98,66,37,6,142338,4,0
+P1631,2026-02,34,Male,Kano Specialist,Internal Medicine,Diabetes,30.3,112,116,66,7,156270,3,0
+P1632,2026-02,57,Male,Abuja Clinic,Emergency,Malaria,24.3,136,135,24,2,58136,4,0
+P1633,2026-03,47,Male,Zonkwa General,Surgery,Asthma,29.3,104,82,140,3,89219,3,0
+P1634,2026-11,22,Female,Abuja Clinic,Internal Medicine,Asthma,23.0,125,116,147,3,87535,4,0
+P1635,2026-01,25,Female,Abuja Clinic,Outpatient,Injury,24.4,116,118,68,0,14653,3,0
+P1636,2026-06,45,Female,Zonkwa General,Paediatrics,Asthma,24.4,135,112,32,1,49577,3,0
+P1637,2026-05,47,Female,Zonkwa General,Emergency,Malaria,20.3,119,72,38,0,21773,4,1
+P1638,2026-08,62,Female,Zonkwa General,Outpatient,Infection,24.6,135,83,56,0,33315,5,0
+P1639,2026-04,47,Male,Zonkwa General,Emergency,Asthma,25.2,140,138,5,2,58123,5,0
+P1640,2026-09,36,Male,Kano Specialist,Maternity,Malaria,32.5,162,109,77,1,32974,3,0
+P1641,2026-07,26,Female,Zonkwa General,Maternity,Maternal Care,29.2,114,124,83,5,116511,4,0
+P1642,2026-11,16,Male,Jos Teaching,Maternity,Hypertension,21.2,120,124,28,2,49540,4,0
+P1643,2026-08,1,Female,Jos Teaching,Surgery,Injury,29.6,146,100,57,1,46931,4,0
+P1644,2026-04,27,Male,Jos Teaching,Paediatrics,Diabetes,23.6,92,78,79,0,35785,3,0
+P1645,2026-04,30,Male,Jos Teaching,Surgery,Infection,23.8,99,126,136,1,37097,4,0
+P1646,2026-10,81,Male,Zonkwa General,Surgery,Hypertension,28.3,137,145,62,0,14610,4,1
+P1647,2026-02,40,Female,Kano Specialist,Maternity,Malaria,21.2,99,69,72,5,110872,3,0
+P1648,2026-08,36,Female,Jos Teaching,Maternity,Hypertension,18.4,114,105,83,7,158146,4,0
+P1649,2026-03,20,Female,Jos Teaching,Surgery,Injury,19.8,85,82,78,4,83492,2,0
+P1650,2026-07,13,Female,Jos Teaching,Emergency,Diabetes,35.4,125,178,144,4,89112,3,0
+P1651,2026-01,27,Male,Jos Teaching,Outpatient,Malaria,19.7,85,82,75,0,32590,3,1
+P1652,2026-11,58,Female,Jos Teaching,Paediatrics,Injury,16.1,141,64,78,0,32155,4,0
+P1653,2026-02,53,Female,Zonkwa General,Maternity,Asthma,24.2,120,104,77,5,116879,3,0
+P1654,2026-04,23,Male,Kaduna Central,Emergency,Malaria,19.7,108,87,54,5,124984,4,0
+P1655,2026-04,13,Female,Kano Specialist,Outpatient,Hypertension,22.0,89,80,78,0,17144,4,0
+P1656,2026-08,51,Male,Abuja Clinic,Maternity,Asthma,16.8,118,88,60,6,135915,4,0
+P1657,2026-11,43,Female,Kaduna Central,Maternity,Malaria,23.2,105,80,119,0,35306,3,1
+P1658,2026-05,7,Male,Abuja Clinic,Emergency,Pneumonia,22.2,112,95,33,2,51630,4,0
+P1659,2026-08,37,Female,Kano Specialist,Surgery,Malaria,21.8,134,138,92,7,161217,5,0
+P1660,2026-01,43,Male,Jos Teaching,Outpatient,Hypertension,20.7,123,92,25,0,28262,4,0
+P1661,2026-10,27,Female,Kano Specialist,Maternity,Maternal Care,33.5,136,137,123,3,90245,3,0
+P1662,2026-09,34,Female,Zonkwa General,Internal Medicine,Injury,22.9,123,142,44,3,86189,5,0
+P1663,2026-07,63,Female,Abuja Clinic,Internal Medicine,Malaria,23.0,140,121,40,2,59930,4,1
+P1664,2026-01,41,Female,Zonkwa General,Maternity,Maternal Care,22.4,125,134,45,1,44420,4,0
+P1665,2026-12,64,Male,Kaduna Central,Paediatrics,Infection,20.5,134,95,112,9,197394,3,1
+P1666,2026-02,22,Male,Kaduna Central,Outpatient,Hypertension,27.8,147,127,92,0,29280,4,1
+P1667,2026-11,55,Female,Zonkwa General,Maternity,Injury,25.4,154,137,97,11,215087,4,0
+P1668,2026-12,47,Male,Kaduna Central,Internal Medicine,Infection,28.1,117,114,57,1,30138,5,0
+P1669,2026-04,16,Female,Zonkwa General,Internal Medicine,Hypertension,23.5,111,93,73,1,42722,3,0
+P1670,2026-01,53,Male,Zonkwa General,Paediatrics,Injury,21.4,131,120,66,1,29085,4,0
+P1671,2026-01,33,Female,Zonkwa General,Maternity,Maternal Care,28.8,91,173,67,2,48040,4,0
+P1672,2026-05,26,Female,Kaduna Central,Maternity,Diabetes,27.0,114,60,107,5,122722,3,0
+P1673,2026-10,35,Female,Kaduna Central,Surgery,Hypertension,26.6,122,105,15,4,85779,4,0
+P1674,2026-03,25,Male,Jos Teaching,Maternity,Infection,17.9,101,65,93,0,13085,5,0
+P1675,2026-11,47,Male,Zonkwa General,Emergency,Infection,20.2,144,71,66,1,33131,5,0
+P1676,2026-12,25,Female,Kano Specialist,Maternity,Maternal Care,26.0,108,105,109,3,79116,3,0
+P1677,2026-10,30,Female,Kano Specialist,Maternity,Maternal Care,27.6,119,134,119,2,59078,4,0
+P1678,2026-05,32,Female,Kaduna Central,Paediatrics,Injury,20.8,121,76,31,4,102222,4,0
+P1679,2026-11,54,Male,Zonkwa General,Emergency,Pneumonia,16.3,160,69,89,9,188017,4,1
+P1680,2026-06,41,Female,Abuja Clinic,Paediatrics,Hypertension,32.2,129,127,20,2,53177,4,1
+P1681,2026-06,50,Male,Abuja Clinic,Maternity,Asthma,29.1,138,109,122,4,100200,5,0
+P1682,2026-07,23,Male,Jos Teaching,Emergency,Hypertension,23.0,114,60,36,1,37281,4,0
+P1683,2026-11,22,Female,Kano Specialist,Paediatrics,Injury,29.3,105,121,94,1,42735,3,0
+P1684,2026-02,35,Male,Zonkwa General,Emergency,Pneumonia,24.8,144,102,101,0,20047,4,0
+P1685,2026-12,10,Female,Zonkwa General,Surgery,Diabetes,29.2,115,93,66,4,98337,4,0
+P1686,2026-04,44,Female,Abuja Clinic,Surgery,Asthma,31.6,132,136,47,3,76816,5,0
+P1687,2026-09,21,Male,Jos Teaching,Paediatrics,Diabetes,24.7,130,138,41,3,84995,3,0
+P1688,2026-04,44,Female,Jos Teaching,Emergency,Hypertension,26.9,126,195,109,4,90100,3,0
+P1689,2026-06,36,Female,Abuja Clinic,Maternity,Hypertension,20.7,103,99,61,2,57196,3,0
+P1690,2026-09,54,Female,Kaduna Central,Paediatrics,Infection,19.2,113,125,54,2,50233,5,0
+P1691,2026-03,43,Male,Zonkwa General,Maternity,Pneumonia,23.7,113,107,5,3,77517,4,0
+P1692,2026-08,25,Female,Jos Teaching,Paediatrics,Malaria,25.6,131,98,52,6,136381,4,1
+P1693,2026-08,23,Female,Jos Teaching,Maternity,Maternal Care,19.3,87,108,86,3,75188,4,0
+P1694,2026-07,36,Male,Kaduna Central,Maternity,Injury,22.6,91,108,28,3,81770,5,0
+P1695,2026-06,21,Male,Kaduna Central,Outpatient,Malaria,25.1,129,119,16,0,21863,5,0
+P1696,2026-04,15,Male,Kaduna Central,Internal Medicine,Asthma,21.8,101,65,36,4,104344,5,0
+P1697,2026-10,41,Male,Kaduna Central,Surgery,Asthma,18.3,95,66,23,4,91195,5,0
+P1698,2026-05,39,Female,Abuja Clinic,Outpatient,Injury,24.3,129,101,5,0,11523,4,0
+P1699,2026-08,37,Female,Kaduna Central,Maternity,Maternal Care,22.5,154,100,71,3,87745,3,0
+P1700,2026-03,76,Female,Jos Teaching,Outpatient,Asthma,24.3,152,94,102,0,35513,2,1
+P1701,2026-11,16,Male,Jos Teaching,Emergency,Diabetes,26.3,119,99,17,4,91487,3,0
+P1702,2026-07,1,Male,Abuja Clinic,Emergency,Malaria,23.7,106,97,11,3,86937,5,0
+P1703,2026-07,34,Female,Kaduna Central,Maternity,Maternal Care,24.2,103,116,57,7,158505,2,0
+P1704,2026-03,24,Male,Zonkwa General,Outpatient,Injury,25.5,110,70,52,0,22669,4,0
+P1705,2026-07,41,Female,Kano Specialist,Maternity,Maternal Care,19.9,123,118,55,1,52828,3,0
+P1706,2026-08,40,Male,Zonkwa General,Emergency,Asthma,15.6,99,90,99,3,79556,4,0
+P1707,2026-05,20,Female,Kaduna Central,Maternity,Maternal Care,21.4,116,90,83,7,154106,3,1
+P1708,2026-09,19,Male,Zonkwa General,Emergency,Pneumonia,22.3,114,126,28,2,55549,5,0
+P1709,2026-09,3,Female,Kaduna Central,Paediatrics,Pneumonia,23.8,105,65,20,2,46791,5,0
+P1710,2026-04,53,Male,Kaduna Central,Internal Medicine,Pneumonia,32.1,159,126,105,0,31152,5,1
+P1711,2026-03,40,Female,Abuja Clinic,Surgery,Infection,31.8,104,164,21,4,84428,5,0
+P1712,2026-07,42,Male,Kaduna Central,Surgery,Asthma,29.3,127,121,81,7,153366,3,0
+P1713,2026-11,59,Female,Kano Specialist,Surgery,Infection,17.9,93,60,41,6,119119,3,0
+P1714,2026-04,72,Female,Jos Teaching,Outpatient,Asthma,34.9,147,165,68,0,22312,4,0
+P1715,2026-03,59,Female,Jos Teaching,Maternity,Asthma,21.8,103,62,5,4,83357,3,1
+P1716,2026-07,30,Male,Kano Specialist,Paediatrics,Injury,19.0,116,106,60,2,68902,5,0
+P1717,2026-12,26,Female,Jos Teaching,Surgery,Diabetes,24.6,122,83,20,0,17858,5,0
+P1718,2026-05,50,Female,Zonkwa General,Internal Medicine,Diabetes,29.7,130,112,32,0,23042,4,1
+P1719,2026-11,46,Female,Abuja Clinic,Emergency,Pneumonia,21.8,117,72,84,6,141687,4,0
+P1720,2026-10,42,Female,Jos Teaching,Paediatrics,Diabetes,24.3,131,84,87,2,48246,4,0
+P1721,2026-10,77,Female,Abuja Clinic,Outpatient,Diabetes,20.8,139,127,25,0,13964,4,1
+P1722,2026-11,26,Female,Abuja Clinic,Maternity,Maternal Care,22.8,131,68,38,1,36713,5,0
+P1723,2026-09,1,Male,Kano Specialist,Internal Medicine,Hypertension,21.6,86,73,65,2,69062,4,0
+P1724,2026-10,58,Female,Jos Teaching,Paediatrics,Hypertension,26.2,129,115,52,3,80789,5,0
+P1725,2026-01,35,Male,Abuja Clinic,Outpatient,Pneumonia,19.3,112,75,73,0,11473,4,0
+P1726,2026-10,20,Female,Jos Teaching,Outpatient,Injury,23.8,102,147,40,0,20535,4,1
+P1727,2026-01,14,Female,Jos Teaching,Outpatient,Injury,29.5,92,152,99,0,27965,4,0
+P1728,2026-04,38,Female,Kaduna Central,Emergency,Infection,22.3,112,106,19,5,121908,5,1
+P1729,2026-06,1,Male,Kano Specialist,Internal Medicine,Infection,24.3,113,93,50,5,120125,3,0
+P1730,2026-11,40,Female,Kano Specialist,Maternity,Maternal Care,17.4,123,60,85,3,72544,2,0
+P1731,2026-08,51,Female,Kano Specialist,Internal Medicine,Infection,27.4,129,103,75,4,105134,4,0
+P1732,2026-05,28,Male,Kano Specialist,Internal Medicine,Asthma,29.1,126,94,63,5,102204,4,0
+P1733,2026-07,20,Female,Kano Specialist,Outpatient,Malaria,19.3,112,126,35,0,26892,4,0
+P1734,2026-05,12,Male,Jos Teaching,Paediatrics,Infection,20.6,85,82,96,6,140403,4,0
+P1735,2026-07,57,Male,Abuja Clinic,Maternity,Infection,21.7,121,171,11,4,81149,3,0
+P1736,2026-06,50,Female,Kano Specialist,Surgery,Infection,26.3,133,139,27,0,25405,3,0
+P1737,2026-10,60,Female,Zonkwa General,Surgery,Infection,25.6,152,153,50,3,74860,4,0
+P1738,2026-06,1,Male,Zonkwa General,Internal Medicine,Pneumonia,21.3,101,120,5,9,181569,4,0
+P1739,2026-05,27,Female,Abuja Clinic,Surgery,Injury,30.0,125,121,93,1,53547,4,0
+P1740,2026-10,60,Male,Kano Specialist,Surgery,Hypertension,30.2,155,100,60,0,12485,3,1
+P1741,2026-02,44,Female,Kaduna Central,Outpatient,Hypertension,20.3,130,60,5,0,18025,5,0
+P1742,2026-10,13,Male,Kaduna Central,Internal Medicine,Asthma,26.2,101,76,68,11,212828,4,0
+P1743,2026-01,22,Female,Kaduna Central,Outpatient,Diabetes,24.2,85,128,18,0,29881,5,0
+P1744,2026-07,12,Female,Jos Teaching,Emergency,Pneumonia,21.4,89,113,106,6,122794,5,0
+P1745,2026-03,38,Male,Kano Specialist,Outpatient,Diabetes,28.8,93,148,115,0,35503,4,1
+P1746,2026-08,36,Female,Zonkwa General,Emergency,Infection,30.6,124,141,39,3,83688,4,0
+P1747,2026-06,47,Male,Abuja Clinic,Maternity,Hypertension,26.1,127,113,78,5,111082,5,1
+P1748,2026-10,4,Male,Zonkwa General,Maternity,Injury,25.8,98,82,92,4,108270,4,0
+P1749,2026-05,36,Female,Kano Specialist,Maternity,Maternal Care,32.6,131,80,27,3,72865,4,0
+P1750,2026-11,28,Female,Zonkwa General,Maternity,Maternal Care,31.6,134,135,144,7,157760,3,0
+P1751,2026-06,29,Female,Kaduna Central,Surgery,Asthma,26.5,107,112,67,5,124640,4,0
+P1752,2026-10,30,Male,Jos Teaching,Maternity,Pneumonia,26.2,125,104,125,0,20001,4,0
+P1753,2026-04,27,Female,Kaduna Central,Maternity,Maternal Care,28.6,121,144,50,3,81312,4,1
+P1754,2026-04,16,Female,Jos Teaching,Emergency,Infection,26.9,111,111,79,4,100686,4,0
+P1755,2026-09,15,Female,Jos Teaching,Paediatrics,Hypertension,28.3,107,107,38,1,37389,5,0
+P1756,2026-06,61,Female,Jos Teaching,Paediatrics,Malaria,28.0,150,94,54,7,142032,3,0
+P1757,2026-11,34,Male,Kaduna Central,Emergency,Diabetes,22.1,119,116,5,3,73181,4,0
+P1758,2026-07,36,Male,Zonkwa General,Outpatient,Asthma,24.9,113,106,57,0,13658,4,0
+P1759,2026-05,51,Female,Kaduna Central,Emergency,Injury,22.0,130,118,30,6,127669,5,1
+P1760,2026-12,43,Female,Zonkwa General,Outpatient,Malaria,37.3,133,140,152,0,15599,4,0
+P1761,2026-06,43,Female,Jos Teaching,Maternity,Asthma,23.2,127,136,82,6,131693,4,0
+P1762,2026-04,35,Female,Zonkwa General,Outpatient,Asthma,20.4,142,84,36,0,25843,3,0
+P1763,2026-01,57,Male,Abuja Clinic,Surgery,Injury,25.7,122,80,46,4,100954,4,0
+P1764,2026-10,51,Male,Abuja Clinic,Internal Medicine,Pneumonia,24.0,123,139,43,1,35323,3,0
+P1765,2026-07,66,Female,Zonkwa General,Maternity,Injury,29.6,139,128,23,6,129035,4,0
+P1766,2026-04,47,Female,Abuja Clinic,Surgery,Injury,16.1,111,108,71,1,47898,4,0
+P1767,2026-07,27,Male,Abuja Clinic,Maternity,Injury,23.7,91,83,103,2,68888,3,0
+P1768,2026-08,56,Male,Zonkwa General,Internal Medicine,Diabetes,21.0,118,152,36,0,14379,4,0
+P1769,2026-05,54,Female,Abuja Clinic,Outpatient,Injury,32.1,130,100,57,0,31885,4,1
+P1770,2026-10,61,Male,Jos Teaching,Outpatient,Malaria,23.2,135,99,45,0,30735,4,0
+P1771,2026-08,25,Female,Kaduna Central,Maternity,Maternal Care,22.6,95,148,109,1,38383,4,1
+P1772,2026-02,72,Male,Abuja Clinic,Outpatient,Malaria,26.2,130,110,66,0,30744,4,1
+P1773,2026-05,18,Female,Zonkwa General,Surgery,Injury,27.4,112,73,136,8,163877,3,0
+P1774,2026-05,38,Female,Zonkwa General,Maternity,Maternal Care,24.6,130,60,33,5,112606,5,0
+P1775,2026-11,47,Female,Zonkwa General,Paediatrics,Asthma,33.0,152,123,27,2,66961,5,1
+P1776,2026-04,55,Male,Kano Specialist,Internal Medicine,Infection,28.9,143,119,64,2,66223,3,1
+P1777,2026-10,42,Female,Zonkwa General,Maternity,Maternal Care,26.4,118,101,69,1,47932,5,0
+P1778,2026-08,44,Female,Zonkwa General,Outpatient,Asthma,28.1,126,136,46,0,16561,4,0
+P1779,2026-05,33,Female,Kaduna Central,Maternity,Asthma,26.4,124,134,81,2,50226,4,0
+P1780,2026-03,40,Male,Jos Teaching,Surgery,Hypertension,25.4,124,97,36,8,154706,5,0
+P1781,2026-05,57,Male,Kaduna Central,Paediatrics,Injury,39.7,118,134,51,2,52612,4,1
+P1782,2026-07,36,Male,Jos Teaching,Maternity,Asthma,34.5,173,63,70,5,116464,3,1
+P1783,2026-02,26,Male,Kaduna Central,Surgery,Pneumonia,28.9,113,155,94,6,123561,4,0
+P1784,2026-03,40,Female,Kano Specialist,Surgery,Malaria,27.3,139,109,5,4,97264,3,0
+P1785,2026-02,28,Male,Kaduna Central,Emergency,Diabetes,27.7,105,93,42,8,173588,3,0
+P1786,2026-02,42,Male,Abuja Clinic,Paediatrics,Asthma,29.7,136,100,105,4,105078,3,1
+P1787,2026-01,38,Female,Abuja Clinic,Internal Medicine,Hypertension,28.3,85,131,108,4,92101,4,1
+P1788,2026-06,52,Male,Abuja Clinic,Emergency,Injury,27.0,141,105,105,4,94789,4,1
+P1789,2026-10,62,Male,Kaduna Central,Emergency,Diabetes,22.5,121,98,52,2,55121,3,0
+P1790,2026-01,1,Male,Abuja Clinic,Paediatrics,Asthma,23.7,85,99,5,0,27560,5,0
+P1791,2026-03,39,Female,Abuja Clinic,Maternity,Maternal Care,27.7,120,88,96,7,161577,3,0
+P1792,2026-11,47,Male,Kano Specialist,Outpatient,Injury,26.4,119,123,92,0,21315,3,1
+P1793,2026-03,55,Male,Zonkwa General,Emergency,Malaria,19.9,139,92,11,0,31391,3,1
+P1794,2026-03,35,Female,Kaduna Central,Emergency,Injury,19.9,126,60,5,3,62452,4,0
+P1795,2026-03,26,Female,Kano Specialist,Emergency,Diabetes,25.5,122,117,77,4,100645,4,0
+P1796,2026-08,37,Female,Zonkwa General,Maternity,Maternal Care,21.8,110,110,65,3,68395,3,0
+P1797,2026-04,43,Female,Kaduna Central,Internal Medicine,Pneumonia,34.4,133,129,101,0,26556,4,1
+P1798,2026-08,32,Female,Abuja Clinic,Emergency,Asthma,30.2,141,79,5,2,45157,4,0
+P1799,2026-05,54,Female,Kano Specialist,Emergency,Hypertension,29.0,109,70,57,1,39189,4,1
+P1800,2026-03,30,Female,Kano Specialist,Internal Medicine,Asthma,20.5,115,60,81,1,45949,3,1
+P1801,2026-01,18,Female,Abuja Clinic,Emergency,Pneumonia,15.9,101,60,107,1,37729,3,0
+P1802,2026-04,43,Female,Zonkwa General,Internal Medicine,Hypertension,26.2,149,100,9,3,75549,5,0
+P1803,2026-09,33,Female,Kano Specialist,Maternity,Maternal Care,24.6,123,67,44,7,141873,3,0
+P1804,2026-02,23,Male,Abuja Clinic,Surgery,Malaria,23.4,98,123,104,3,78890,4,0
+P1805,2026-02,32,Female,Kano Specialist,Maternity,Maternal Care,29.4,129,106,49,5,113665,4,0
+P1806,2026-10,31,Female,Kano Specialist,Outpatient,Pneumonia,21.4,99,113,117,0,33656,3,0
+P1807,2026-04,25,Male,Abuja Clinic,Maternity,Infection,26.8,109,125,5,0,16409,4,0
+P1808,2026-04,45,Female,Kano Specialist,Emergency,Hypertension,28.4,121,115,89,4,96612,3,0
+P1809,2026-01,28,Male,Abuja Clinic,Maternity,Asthma,28.4,103,128,68,0,16111,4,0
+P1810,2026-06,39,Female,Zonkwa General,Maternity,Maternal Care,26.2,111,91,126,1,35604,3,0
+P1811,2026-05,35,Male,Zonkwa General,Emergency,Injury,17.4,133,75,20,2,64468,4,0
+P1812,2026-04,44,Male,Abuja Clinic,Emergency,Infection,26.8,100,96,92,2,60987,3,0
+P1813,2026-01,46,Female,Zonkwa General,Paediatrics,Diabetes,28.2,105,125,61,3,76180,4,0
+P1814,2026-04,48,Male,Jos Teaching,Emergency,Malaria,25.1,136,118,66,5,116605,4,0
+P1815,2026-12,41,Female,Kaduna Central,Internal Medicine,Diabetes,23.3,99,76,79,4,92360,4,0
+P1816,2026-03,35,Male,Jos Teaching,Maternity,Asthma,23.4,136,102,128,3,76480,4,0
+P1817,2026-09,21,Female,Zonkwa General,Outpatient,Hypertension,31.3,115,60,80,0,20534,3,0
+P1818,2026-04,51,Male,Abuja Clinic,Outpatient,Malaria,25.5,121,92,121,0,35754,5,0
+P1819,2026-02,15,Male,Abuja Clinic,Paediatrics,Injury,24.0,95,80,107,0,31137,3,0
+P1820,2026-03,42,Male,Jos Teaching,Paediatrics,Malaria,26.6,120,114,62,2,68604,4,0
+P1821,2026-06,52,Male,Abuja Clinic,Emergency,Infection,23.0,118,101,85,2,49746,3,0
+P1822,2026-10,31,Female,Jos Teaching,Maternity,Maternal Care,21.8,118,130,123,5,103626,5,0
+P1823,2026-04,49,Female,Kano Specialist,Paediatrics,Pneumonia,19.9,112,108,54,3,78491,5,1
+P1824,2026-02,22,Male,Jos Teaching,Paediatrics,Pneumonia,30.5,133,138,118,2,66865,4,0
+P1825,2026-05,65,Male,Jos Teaching,Maternity,Hypertension,28.0,129,119,106,4,85233,4,0
+P1826,2026-06,51,Female,Abuja Clinic,Internal Medicine,Injury,17.5,114,118,112,0,17214,1,1
+P1827,2026-07,42,Male,Zonkwa General,Maternity,Pneumonia,16.5,115,76,38,3,77980,3,0
+P1828,2026-03,12,Female,Kano Specialist,Outpatient,Asthma,24.6,100,60,100,0,25542,4,0
+P1829,2026-08,21,Female,Abuja Clinic,Maternity,Maternal Care,19.3,121,126,104,0,35456,3,0
+P1830,2026-03,39,Female,Kano Specialist,Internal Medicine,Malaria,20.5,103,105,116,3,76508,4,0
+P1831,2026-12,7,Male,Zonkwa General,Emergency,Diabetes,28.0,113,88,20,3,85712,4,0
+P1832,2026-01,12,Male,Abuja Clinic,Maternity,Infection,26.5,104,133,93,3,87010,3,0
+P1833,2026-12,30,Male,Jos Teaching,Paediatrics,Diabetes,23.5,117,83,20,0,27392,4,1
+P1834,2026-09,23,Female,Abuja Clinic,Internal Medicine,Infection,19.1,122,111,66,0,10782,3,0
+P1835,2026-09,81,Female,Kaduna Central,Emergency,Asthma,33.7,141,121,44,4,106425,4,1
+P1836,2026-04,73,Male,Jos Teaching,Emergency,Diabetes,31.4,137,91,39,3,74555,4,1
+P1837,2026-12,28,Male,Jos Teaching,Paediatrics,Diabetes,22.3,159,111,89,2,51286,4,0
+P1838,2026-05,30,Male,Jos Teaching,Emergency,Pneumonia,19.1,132,149,51,8,169611,5,0
+P1839,2026-12,15,Female,Kaduna Central,Surgery,Pneumonia,33.0,144,107,12,1,34845,4,1
+P1840,2026-09,32,Female,Zonkwa General,Maternity,Hypertension,22.4,128,88,64,4,85936,4,0
+P1841,2026-07,29,Female,Abuja Clinic,Maternity,Maternal Care,31.4,114,117,61,3,74852,3,0
+P1842,2026-02,52,Male,Jos Teaching,Paediatrics,Asthma,36.2,151,114,52,0,29947,4,0
+P1843,2026-09,14,Female,Kaduna Central,Paediatrics,Injury,24.0,121,117,98,2,51616,4,0
+P1844,2026-06,50,Male,Kano Specialist,Paediatrics,Pneumonia,23.6,118,153,93,2,65293,2,0
+P1845,2026-06,41,Male,Jos Teaching,Internal Medicine,Hypertension,27.8,112,95,46,4,89685,5,0
+P1846,2026-02,36,Female,Zonkwa General,Maternity,Injury,23.0,123,60,77,0,28755,4,0
+P1847,2026-09,55,Male,Abuja Clinic,Surgery,Pneumonia,15.5,151,87,70,4,87963,4,1
+P1848,2026-09,25,Male,Abuja Clinic,Paediatrics,Pneumonia,24.9,121,73,106,5,112064,4,0
+P1849,2026-03,1,Female,Abuja Clinic,Surgery,Pneumonia,30.3,111,114,133,0,13581,3,0
+P1850,2026-09,13,Female,Zonkwa General,Surgery,Infection,26.4,93,167,23,7,145374,5,0
+P1851,2026-03,59,Male,Kaduna Central,Outpatient,Malaria,30.3,173,118,71,0,19971,4,0
+P1852,2026-08,48,Male,Zonkwa General,Paediatrics,Malaria,27.9,116,144,96,0,14918,4,0
+P1853,2026-07,2,Male,Jos Teaching,Emergency,Infection,28.3,117,91,44,0,29658,5,0
+P1854,2026-05,15,Female,Kano Specialist,Outpatient,Asthma,20.7,127,100,51,0,32140,4,0
+P1855,2026-05,16,Female,Jos Teaching,Paediatrics,Pneumonia,29.9,126,110,89,0,31999,3,0
+P1856,2026-02,17,Male,Kano Specialist,Internal Medicine,Infection,22.8,94,102,33,4,92092,3,0
+P1857,2026-09,66,Female,Abuja Clinic,Emergency,Diabetes,26.6,134,111,99,4,90806,3,0
+P1858,2026-03,5,Male,Abuja Clinic,Surgery,Pneumonia,25.7,119,87,64,2,65252,4,0
+P1859,2026-03,17,Male,Zonkwa General,Paediatrics,Injury,28.3,131,108,51,8,160844,5,1
+P1860,2026-10,71,Male,Zonkwa General,Internal Medicine,Injury,22.8,140,76,61,1,52052,4,0
+P1861,2026-12,28,Female,Kaduna Central,Emergency,Diabetes,25.0,132,108,93,4,84292,3,0
+P1862,2026-12,60,Male,Zonkwa General,Maternity,Diabetes,22.8,130,118,58,6,126003,4,1
+P1863,2026-10,29,Female,Jos Teaching,Paediatrics,Pneumonia,29.3,125,102,117,4,104183,3,1
+P1864,2026-04,34,Male,Kaduna Central,Surgery,Malaria,26.4,108,140,5,5,107331,5,0
+P1865,2026-07,59,Female,Kaduna Central,Surgery,Pneumonia,27.2,147,116,71,6,132520,3,1
+P1866,2026-10,52,Female,Kaduna Central,Surgery,Diabetes,31.7,134,109,70,6,133836,3,0
+P1867,2026-06,80,Male,Kano Specialist,Emergency,Pneumonia,17.2,160,112,74,3,71909,3,1
+P1868,2026-02,10,Female,Abuja Clinic,Surgery,Infection,30.5,105,98,45,5,104385,5,0
+P1869,2026-12,25,Male,Kano Specialist,Paediatrics,Malaria,19.7,109,81,79,1,45841,3,0
+P1870,2026-12,38,Female,Jos Teaching,Internal Medicine,Pneumonia,22.2,124,60,43,3,84687,4,0
+P1871,2026-01,60,Female,Zonkwa General,Surgery,Diabetes,33.7,128,135,11,3,84977,4,0
+P1872,2026-08,63,Female,Kano Specialist,Paediatrics,Diabetes,28.9,172,65,20,0,27927,4,1
+P1873,2026-08,37,Female,Kano Specialist,Maternity,Maternal Care,28.9,108,117,5,6,117017,4,0
+P1874,2026-02,34,Male,Jos Teaching,Internal Medicine,Malaria,20.8,148,154,24,2,57658,5,0
+P1875,2026-02,26,Female,Kaduna Central,Surgery,Diabetes,30.0,89,78,43,5,114183,4,0
+P1876,2026-10,42,Male,Abuja Clinic,Surgery,Malaria,31.1,139,117,61,1,34369,4,0
+P1877,2026-01,17,Male,Abuja Clinic,Maternity,Malaria,24.3,94,74,72,0,34836,4,0
+P1878,2026-11,25,Female,Jos Teaching,Emergency,Injury,25.6,112,100,110,5,107290,3,0
+P1879,2026-01,49,Female,Jos Teaching,Paediatrics,Pneumonia,24.9,137,68,86,3,81774,4,1
+P1880,2026-12,35,Female,Zonkwa General,Maternity,Injury,22.3,103,96,128,1,31935,4,0
+P1881,2026-11,32,Female,Kano Specialist,Internal Medicine,Asthma,21.2,96,123,5,0,24454,4,0
+P1882,2026-05,68,Male,Kano Specialist,Outpatient,Asthma,24.9,152,103,121,0,26901,5,0
+P1883,2026-11,6,Male,Jos Teaching,Maternity,Pneumonia,20.4,85,60,62,0,22052,3,0
+P1884,2026-03,12,Female,Abuja Clinic,Paediatrics,Pneumonia,16.0,85,98,55,5,121925,4,1
+P1885,2026-11,18,Male,Jos Teaching,Emergency,Asthma,25.3,139,77,16,2,52630,4,0
+P1886,2026-12,18,Female,Kaduna Central,Maternity,Maternal Care,19.7,107,60,59,4,88090,3,1
+P1887,2026-12,34,Female,Kaduna Central,Internal Medicine,Malaria,21.5,119,139,35,3,70847,3,0
+P1888,2026-01,56,Female,Kano Specialist,Surgery,Asthma,22.3,103,60,18,0,9656,4,0
+P1889,2026-09,42,Male,Kano Specialist,Emergency,Malaria,21.9,98,83,42,1,34552,5,1
+P1890,2026-08,16,Female,Jos Teaching,Paediatrics,Asthma,32.8,123,78,38,0,34372,4,0
+P1891,2026-08,44,Female,Zonkwa General,Emergency,Pneumonia,21.7,103,89,134,2,54242,4,0
+P1892,2026-09,3,Male,Kano Specialist,Outpatient,Hypertension,22.3,94,67,22,0,20351,4,0
+P1893,2026-06,27,Female,Abuja Clinic,Maternity,Malaria,28.4,129,61,32,1,42898,3,1
+P1894,2026-02,1,Male,Kano Specialist,Maternity,Pneumonia,22.4,85,125,48,0,16466,4,0
+P1895,2026-03,33,Female,Kaduna Central,Maternity,Maternal Care,28.4,111,132,52,0,18512,4,0
+P1896,2026-01,30,Male,Jos Teaching,Emergency,Asthma,19.7,108,100,28,5,106789,5,0
+P1897,2026-12,20,Female,Zonkwa General,Maternity,Maternal Care,29.3,100,126,94,4,103930,4,0
+P1898,2026-09,16,Female,Abuja Clinic,Internal Medicine,Infection,26.1,140,172,37,4,98866,5,0
+P1899,2026-06,53,Male,Kano Specialist,Emergency,Diabetes,24.0,142,112,79,1,51426,4,1
+P1900,2026-02,47,Female,Zonkwa General,Emergency,Asthma,27.9,141,91,89,4,93154,5,0
+P1901,2026-02,11,Male,Kaduna Central,Outpatient,Pneumonia,21.0,96,80,90,0,34068,3,0
+P1902,2026-11,31,Male,Kaduna Central,Paediatrics,Hypertension,22.8,108,126,57,2,66103,5,0
+P1903,2026-12,67,Male,Abuja Clinic,Emergency,Pneumonia,28.3,125,120,48,0,17410,3,1
+P1904,2026-11,42,Female,Jos Teaching,Surgery,Pneumonia,22.6,93,136,73,0,26781,4,0
+P1905,2026-02,40,Female,Jos Teaching,Surgery,Infection,20.2,118,81,130,3,73638,2,0
+P1906,2026-09,52,Female,Zonkwa General,Emergency,Malaria,26.3,146,137,62,0,30564,4,0
+P1907,2026-01,40,Male,Kano Specialist,Internal Medicine,Malaria,26.9,137,70,99,6,139771,4,0
+P1908,2026-07,27,Female,Abuja Clinic,Maternity,Maternal Care,17.2,93,64,60,1,31554,5,0
+P1909,2026-05,49,Female,Zonkwa General,Paediatrics,Hypertension,32.2,144,136,80,2,47295,4,1
+P1910,2026-11,57,Female,Zonkwa General,Maternity,Diabetes,28.2,155,118,83,7,141303,4,0
+P1911,2026-12,11,Female,Kaduna Central,Paediatrics,Pneumonia,18.4,94,74,19,1,27173,2,0
+P1912,2026-05,15,Male,Abuja Clinic,Internal Medicine,Injury,26.1,106,108,83,3,68587,4,0
+P1913,2026-10,1,Female,Kaduna Central,Paediatrics,Injury,25.3,124,110,59,1,34268,3,0
+P1914,2026-06,38,Male,Kaduna Central,Emergency,Hypertension,25.5,101,71,55,5,115686,4,0
+P1915,2026-11,52,Male,Kaduna Central,Paediatrics,Diabetes,19.9,128,97,102,3,79687,3,0
+P1916,2026-08,38,Female,Kano Specialist,Surgery,Injury,16.3,132,116,68,1,29547,3,0
+P1917,2026-12,53,Male,Zonkwa General,Emergency,Infection,24.9,99,148,81,4,92699,5,0
+P1918,2026-11,13,Male,Abuja Clinic,Maternity,Injury,15.0,105,111,64,3,79537,4,0
+P1919,2026-07,23,Female,Kaduna Central,Maternity,Maternal Care,24.1,124,60,5,3,63091,4,0
+P1920,2026-09,48,Male,Jos Teaching,Surgery,Injury,21.3,93,64,86,2,55020,4,0
+P1921,2026-03,38,Female,Jos Teaching,Paediatrics,Pneumonia,22.4,125,126,15,2,67765,4,0
+P1922,2026-01,63,Female,Kaduna Central,Paediatrics,Injury,24.5,128,121,135,5,125865,4,0
+P1923,2026-02,44,Male,Zonkwa General,Outpatient,Diabetes,24.6,132,108,79,0,30276,4,0
+P1924,2026-05,1,Female,Kano Specialist,Paediatrics,Infection,17.8,90,108,28,3,77826,5,0
+P1925,2026-07,33,Female,Kaduna Central,Outpatient,Infection,23.9,127,118,102,0,36255,3,0
+P1926,2026-12,59,Female,Abuja Clinic,Emergency,Hypertension,28.5,114,113,29,0,17130,5,1
+P1927,2026-12,48,Female,Jos Teaching,Outpatient,Infection,29.3,130,82,116,0,26219,4,0
+P1928,2026-12,53,Male,Abuja Clinic,Outpatient,Hypertension,32.3,154,132,131,0,32270,4,0
+P1929,2026-11,33,Female,Kaduna Central,Internal Medicine,Hypertension,25.6,97,117,66,5,104405,4,0
+P1930,2026-01,11,Female,Kaduna Central,Paediatrics,Pneumonia,30.2,134,133,37,3,64967,4,0
+P1931,2026-09,61,Female,Abuja Clinic,Outpatient,Diabetes,19.0,110,60,108,0,35088,2,1
+P1932,2026-06,61,Female,Jos Teaching,Internal Medicine,Hypertension,30.0,165,134,64,2,57767,4,0
+P1933,2026-05,35,Female,Zonkwa General,Maternity,Maternal Care,30.1,130,108,58,0,24114,5,0
+P1934,2026-05,13,Female,Zonkwa General,Internal Medicine,Pneumonia,24.0,110,93,31,1,34052,4,0
+P1935,2026-08,30,Female,Kaduna Central,Maternity,Maternal Care,19.4,112,102,68,8,171802,3,0
+P1936,2026-12,23,Female,Jos Teaching,Internal Medicine,Injury,23.7,100,129,33,0,33871,4,1
+P1937,2026-09,8,Female,Abuja Clinic,Paediatrics,Pneumonia,19.2,85,152,97,2,54636,4,1
+P1938,2026-03,63,Female,Abuja Clinic,Paediatrics,Malaria,22.6,132,80,68,3,86034,4,0
+P1939,2026-12,43,Male,Jos Teaching,Emergency,Pneumonia,27.4,129,100,52,1,38325,4,1
+P1940,2026-11,41,Female,Kano Specialist,Internal Medicine,Asthma,24.6,136,160,52,3,86792,5,1
+P1941,2026-11,31,Male,Jos Teaching,Emergency,Asthma,33.0,114,130,77,2,61032,3,0
+P1942,2026-08,1,Male,Kaduna Central,Maternity,Asthma,29.2,119,125,105,2,58392,2,1
+P1943,2026-02,42,Male,Jos Teaching,Emergency,Malaria,22.9,91,97,54,4,88701,4,1
+P1944,2026-07,53,Male,Jos Teaching,Outpatient,Diabetes,36.0,151,128,99,0,33716,4,0
+P1945,2026-04,25,Female,Jos Teaching,Maternity,Maternal Care,25.5,131,94,58,7,136852,4,0
+P1946,2026-04,55,Male,Kano Specialist,Outpatient,Diabetes,18.1,117,117,45,0,16069,3,0
+P1947,2026-07,42,Female,Kano Specialist,Outpatient,Pneumonia,28.6,120,114,106,0,20576,3,0
+P1948,2026-03,35,Male,Zonkwa General,Maternity,Asthma,19.7,114,130,28,5,110376,5,0
+P1949,2026-10,23,Female,Jos Teaching,Maternity,Maternal Care,33.7,119,78,5,6,131915,2,0
+P1950,2026-08,59,Female,Abuja Clinic,Surgery,Injury,17.5,121,108,11,0,9908,4,0
+P1951,2026-10,26,Female,Kaduna Central,Maternity,Maternal Care,28.5,134,60,87,7,159335,4,0
+P1952,2026-11,3,Male,Jos Teaching,Paediatrics,Asthma,33.0,98,128,107,5,116476,3,1
+P1953,2026-08,33,Male,Abuja Clinic,Surgery,Hypertension,35.1,151,132,106,5,115091,2,1
+P1954,2026-01,20,Male,Kano Specialist,Internal Medicine,Malaria,25.5,109,96,59,0,22954,3,0
+P1955,2026-10,38,Female,Kano Specialist,Outpatient,Pneumonia,29.2,124,174,5,0,8811,5,0
+P1956,2026-12,31,Female,Kaduna Central,Maternity,Maternal Care,19.1,125,98,40,3,72260,4,0
+P1957,2026-03,65,Male,Abuja Clinic,Emergency,Diabetes,20.3,153,65,127,7,161443,4,1
+P1958,2026-09,19,Male,Zonkwa General,Paediatrics,Injury,27.7,106,121,64,0,29335,4,0
+P1959,2026-01,39,Female,Abuja Clinic,Internal Medicine,Pneumonia,32.5,124,143,131,4,89870,3,0
+P1960,2026-12,47,Male,Jos Teaching,Emergency,Pneumonia,28.8,131,161,31,6,128717,5,1
+P1961,2026-05,31,Female,Abuja Clinic,Maternity,Maternal Care,23.9,140,156,64,1,35483,3,0
+P1962,2026-02,27,Male,Zonkwa General,Internal Medicine,Pneumonia,26.4,121,125,59,0,34699,5,0
+P1963,2026-11,54,Female,Abuja Clinic,Emergency,Asthma,22.2,123,125,29,4,85613,3,0
+P1964,2026-08,67,Male,Kano Specialist,Surgery,Malaria,15.3,122,60,40,0,21866,4,0
+P1965,2026-05,22,Female,Jos Teaching,Maternity,Maternal Care,20.5,85,67,28,4,82021,5,0
+P1966,2026-08,30,Male,Abuja Clinic,Paediatrics,Injury,21.6,109,96,84,6,129456,4,0
+P1967,2026-10,42,Female,Kaduna Central,Maternity,Maternal Care,22.6,110,103,67,2,47739,4,1
+P1968,2026-04,33,Male,Kaduna Central,Internal Medicine,Injury,22.1,126,78,63,3,75449,4,0
+P1969,2026-11,26,Female,Zonkwa General,Maternity,Pneumonia,21.1,116,86,5,7,156190,4,0
+P1970,2026-11,1,Female,Abuja Clinic,Maternity,Malaria,28.6,91,120,70,3,78608,4,0
+P1971,2026-08,60,Male,Kaduna Central,Maternity,Hypertension,27.9,113,98,54,5,109226,4,0
+P1972,2026-12,42,Male,Abuja Clinic,Paediatrics,Injury,29.8,120,117,29,3,82281,4,0
+P1973,2026-10,13,Male,Zonkwa General,Surgery,Malaria,28.5,112,67,43,5,100269,3,0
+P1974,2026-01,33,Male,Zonkwa General,Internal Medicine,Pneumonia,24.9,118,123,114,0,28327,4,0
+P1975,2026-07,26,Male,Zonkwa General,Outpatient,Hypertension,19.3,108,119,68,0,20823,4,0
+P1976,2026-08,17,Female,Jos Teaching,Outpatient,Hypertension,25.5,111,151,43,0,19630,4,0
+P1977,2026-12,38,Male,Kano Specialist,Surgery,Asthma,24.7,151,143,63,0,27053,3,0
+P1978,2026-04,39,Male,Jos Teaching,Emergency,Injury,16.2,130,108,34,4,83861,4,0
+P1979,2026-02,24,Female,Jos Teaching,Maternity,Maternal Care,24.9,110,171,38,4,101901,5,0
+P1980,2026-09,25,Male,Zonkwa General,Internal Medicine,Hypertension,18.9,109,71,105,0,34397,3,0
+P1981,2026-08,29,Female,Abuja Clinic,Maternity,Maternal Care,23.3,126,60,81,3,85583,4,0
+P1982,2026-04,59,Female,Zonkwa General,Surgery,Asthma,14.0,111,132,105,3,68330,2,0
+P1983,2026-10,54,Female,Zonkwa General,Maternity,Diabetes,16.8,116,103,38,0,17455,5,0
+P1984,2026-04,22,Female,Kaduna Central,Maternity,Maternal Care,22.1,112,109,73,3,85928,3,0
+P1985,2026-08,30,Female,Kano Specialist,Emergency,Pneumonia,27.3,126,111,63,3,86530,4,0
+P1986,2026-05,1,Male,Jos Teaching,Maternity,Asthma,23.0,89,60,80,3,75147,3,0
+P1987,2026-06,55,Female,Jos Teaching,Surgery,Hypertension,28.9,159,164,94,0,25423,4,1
+P1988,2026-12,45,Female,Abuja Clinic,Emergency,Hypertension,31.5,120,145,61,3,85295,4,0
+P1989,2026-11,56,Female,Kaduna Central,Internal Medicine,Injury,29.9,120,108,46,3,80198,3,1
+P1990,2026-02,59,Female,Abuja Clinic,Internal Medicine,Injury,26.1,132,114,91,0,12004,3,0
+P1991,2026-01,30,Male,Zonkwa General,Paediatrics,Diabetes,27.7,104,100,59,2,67508,3,1
+P1992,2026-02,2,Male,Kano Specialist,Surgery,Infection,24.7,91,115,101,5,108143,4,0
+P1993,2026-01,66,Male,Jos Teaching,Internal Medicine,Malaria,20.2,127,80,36,1,28879,4,0
+P1994,2026-10,42,Female,Kaduna Central,Maternity,Injury,26.8,95,125,47,5,101245,4,0
+P1995,2026-07,31,Female,Jos Teaching,Maternity,Maternal Care,24.0,98,129,69,4,94373,3,0
+P1996,2026-04,42,Male,Jos Teaching,Surgery,Infection,24.4,107,60,109,6,133118,3,1
+P1997,2026-09,34,Female,Jos Teaching,Outpatient,Malaria,23.8,155,60,86,0,20596,2,0
+P1998,2026-12,12,Male,Jos Teaching,Emergency,Malaria,25.7,110,111,36,7,152513,2,0
+P1999,2026-10,7,Male,Zonkwa General,Internal Medicine,Diabetes,30.6,106,102,108,3,78171,3,0
+P2000,2026-10,40,Female,Kano Specialist,Surgery,Hypertension,29.8,144,106,67,4,89923,5,0

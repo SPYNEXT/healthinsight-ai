@@ -1,0 +1,59 @@
+{
+  "project": "HealthInsight AI \u2013 Healthcare Intelligence Platform",
+  "synthetic": true,
+  "records": 2000,
+  "readmission_rate_pct": 22.75,
+  "avg_wait_minutes": 64.2,
+  "avg_length_of_stay_days": 2.69,
+  "avg_satisfaction": 3.82,
+  "total_cost_ngn": 143461881,
+  "high_risk_patients": 321,
+  "model": {
+    "type": "Logistic regression (pure Python, gradient descent)",
+    "test_auc": 0.696,
+    "weights": [
+      -2.7169,
+      3.1063,
+      0.5181,
+      0.6377,
+      -0.1128,
+      0.7247
+    ]
+  },
+  "by_department": {
+    "Emergency": {
+      "patients": 315,
+      "readmission_pct": 33.97
+    },
+    "Outpatient": {
+      "patients": 291,
+      "readmission_pct": 21.99
+    },
+    "Maternity": {
+      "patients": 554,
+      "readmission_pct": 16.61
+    },
+    "Paediatrics": {
+      "patients": 296,
+      "readmission_pct": 25.0
+    },
+    "Surgery": {
+      "patients": 269,
+      "readmission_pct": 21.93
+    },
+    "Internal Medicine": {
+      "patients": 275,
+      "readmission_pct": 21.45
+    }
+  },
+  "by_condition": {
+    "Diabetes": 233,
+    "Injury": 265,
+    "Hypertension": 263,
+    "Maternal Care": 258,
+    "Malaria": 244,
+    "Asthma": 237,
+    "Pneumonia": 246,
+    "Infection": 254
+  }
+}
