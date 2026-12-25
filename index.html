@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HealthInsight AI – Healthcare Intelligence Platform</title>
+<style>body{font-family:system-ui,Arial,sans-serif;margin:0;background:#f1f5f9;color:#0f172a}header{background:linear-gradient(135deg,#0f766e,#0369a1);color:#fff;padding:28px}main{max-width:1000px;margin:auto;padding:20px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}.card{background:#fff;border-radius:14px;padding:18px;box-shadow:0 2px 10px #0001}.big{font-size:30px;font-weight:800;color:#0f766e}label{display:block;margin:10px 0 4px;font-size:14px}input,select{width:100%;padding:9px;border:1px solid #cbd5e1;border-radius:8px}button{margin-top:14px;background:#0f766e;color:#fff;border:0;padding:12px 18px;border-radius:9px;font-weight:700;cursor:pointer}#result{font-size:22px;font-weight:800;margin-top:14px}.bar{height:22px;background:#0ea5a4;border-radius:6px;margin:4px 0 12px}</style></head>
+<body><header><h1>HealthInsight AI</h1><p>Healthcare Intelligence Platform · Synthetic sample data · By Yashim Ibrahim</p></header>
+<main><section class="grid">
+<div class="card"><div class="big">2,000</div>Patients</div>
+<div class="card"><div class="big">22.75%</div>30-day readmission</div>
+<div class="card"><div class="big">64.2 min</div>Average wait</div>
+<div class="card"><div class="big">321</div>High-risk flagged</div>
+<div class="card"><div class="big">0.696</div>AI model test AUC</div>
+</section>
+<section class="card" style="margin-top:16px"><h2>Readmission by Department</h2><div id="dept"></div></section>
+<section class="card" style="margin-top:16px"><h2>AI Readmission Risk Calculator</h2>
+<p>Demo model only — not medical advice.</p>
+<label>Age</label><input id="age" type="number" value="55">
+<label>BMI</label><input id="bmi" type="number" value="29">
+<label>Systolic BP</label><input id="bp" type="number" value="150">
+<label>Glucose</label><input id="glu" type="number" value="170">
+<label>Department</label><select id="deptSel"><option>Emergency</option><option>Outpatient</option><option>Maternity</option><option>Paediatrics</option><option>Surgery</option><option>Internal Medicine</option></select>
+<button onclick="calc()">Calculate risk</button><div id="result"></div></section>
+<p><a href="https://github.com/SPYNEXT/healthinsight-ai">View code & data on GitHub</a></p></main>
+<script>
+const dept={"Emergency": {"patients": 315, "readmission_pct": 33.97}, "Outpatient": {"patients": 291, "readmission_pct": 21.99}, "Maternity": {"patients": 554, "readmission_pct": 16.61}, "Paediatrics": {"patients": 296, "readmission_pct": 25.0}, "Surgery": {"patients": 269, "readmission_pct": 21.93}, "Internal Medicine": {"patients": 275, "readmission_pct": 21.45}};const mx=Math.max(...Object.values(dept).map(v=>v.readmission_pct));
+document.getElementById('dept').innerHTML=Object.entries(dept).map(([k,v])=>`<div>${k} — ${v.readmission_pct}% (${v.patients} patients)</div><div class="bar" style="width:${v.readmission_pct/mx*100}%"></div>`).join('');
+const W=[-2.7169, 3.1063, 0.5181, 0.6377, -0.1128, 0.7247];
+function calc(){const age=+document.getElementById('age').value,bmi=+document.getElementById('bmi').value,bp=+document.getElementById('bp').value,glu=+document.getElementById('glu').value,em=document.getElementById('deptSel').value==='Emergency'?1:0;
+const x=[1,age/100,Math.max(0,bmi-25)/10,Math.max(0,bp-130)/50,Math.max(0,glu-140)/100,em];
+const z=x.reduce((a,v,i)=>a+v*W[i],0),p=1/(1+Math.exp(-z));
+const band=p>=0.35?'High':p>=0.18?'Medium':'Low';
+document.getElementById('result').textContent='Risk score: '+(p*100).toFixed(1)+'% — '+band+' risk';}
+</script></body></html>
